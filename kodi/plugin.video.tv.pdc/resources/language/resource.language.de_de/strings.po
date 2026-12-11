@@ -577,6 +577,10 @@ msgctxt "#30237"
 msgid "Show the account status. Sign in or out in the add-on settings (context menu)."
 msgstr "Zeigt den Kontostatus. An- und Abmelden in den Add-on-Einstellungen (Kontextmenü)."
 
-msgctxt "#30238"
-msgid "Unofficial PDC.tv add-on %s by IDzOR, free and open source (GPL-3.0).[CR]github.com/IDzOR/plugin.video.tv.pdc"
-msgstr "Inoffizielles PDC.tv-Add-on %s von IDzOR, kostenlos und Open Source (GPL-3.0).[CR]github.com/IDzOR/plugin.video.tv.pdc"
+msgctxt "#30240"
+msgid "About"
+msgstr "Über das Add-on"
+
+msgctxt "#30241"
+msgid "PDC.tv %s (unofficial add-on)"
+msgstr "PDC.tv %s (inoffizielles Add-on)"

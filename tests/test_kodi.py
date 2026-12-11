@@ -583,12 +583,20 @@ class TestKodiRoutesAndPlayback(unittest.TestCase):
             self.assertTrue(os.path.isfile(sess_file))
             self.assertFalse(os.path.isfile(os.path.join(self.tmpdir, 'signin.lock')))
 
-            # Root menu: unified status labels and an info text with author/version on every item
+            # Root menu: unified status labels and a short description on every item (no footer)
             stub.directory_items.clear()
             mod.run(['plugin://plugin.video.tv.pdc/', '1', ''], client=client)
             self.assertEqual(stub.directory_items[7][1].label, 'Account Status: Unpaid account (Freemium)')
             for _, li, _ in stub.directory_items:
-                self.assertIn('github.com/IDzOR/plugin.video.tv.pdc', li._tag.fields.get('plot', ''))
+                plot = li._tag.fields.get('plot', '')
+                self.assertTrue(plot)
+                self.assertNotIn('github', plot)
+
+            # Settings > About: version, GitHub and web in a two-line dialog
+            mod.run(['plugin://plugin.video.tv.pdc/', '-1', '?action=about'], client=client)
+            heading, text = stub.ok_dialogs[-1]
+            self.assertIn('unofficial add-on', heading)
+            self.assertEqual(text, 'github.com/IDzOR/plugin.video.tv.pdc[CR]www.idzor.eu')
         finally:
             stub.uninstall()
 

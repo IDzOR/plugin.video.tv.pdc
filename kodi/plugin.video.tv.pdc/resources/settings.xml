@@ -170,5 +170,16 @@
                 </setting>
             </group>
         </category>
+        <category id="about" label="30240" help="">
+            <group id="1">
+                <setting id="about" type="action" label="30240" help="">
+                    <level>0</level>
+                    <data>RunPlugin(plugin://$ID/?action=about)</data>
+                    <control type="button" format="action">
+                        <close>false</close>
+                    </control>
+                </setting>
+            </group>
+        </category>
     </section>
 </settings>

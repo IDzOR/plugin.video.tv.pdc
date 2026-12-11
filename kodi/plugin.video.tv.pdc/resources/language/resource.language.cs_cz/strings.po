@@ -577,6 +577,10 @@ msgctxt "#30237"
 msgid "Show the account status. Sign in or out in the add-on settings (context menu)."
 msgstr "Zobrazí stav účtu. Přihlášení a odhlášení najdete v nastavení doplňku (kontextové menu)."
 
-msgctxt "#30238"
-msgid "Unofficial PDC.tv add-on %s by IDzOR, free and open source (GPL-3.0).[CR]github.com/IDzOR/plugin.video.tv.pdc"
-msgstr "Neoficiální doplněk PDC.tv %s od IDzOR, zdarma a open source (GPL-3.0).[CR]github.com/IDzOR/plugin.video.tv.pdc"
+msgctxt "#30240"
+msgid "About"
+msgstr "O doplňku"
+
+msgctxt "#30241"
+msgid "PDC.tv %s (unofficial add-on)"
+msgstr "PDC.tv %s (neoficiální doplněk)"

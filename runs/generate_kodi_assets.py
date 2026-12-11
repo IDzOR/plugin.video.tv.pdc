@@ -113,7 +113,7 @@ def make_icon():
     # Subtle radial-like accent frame
     draw.rounded_rectangle((12, 12, size - 12, size - 12), radius=56, fill=(16, 24, 40), outline=(218, 165, 32), width=6)
     _draw_dartboard(draw, size // 2, 212, 155, alpha_scale=1.0)
-    # Clean bottom banner: "PDC.tv" with a thin "UNOFFICIAL" line of the same width underneath
+    # Clean bottom banner: "PDC.tv" with a thin, centred "UNOFFICIAL ADD-ON" line underneath
     top, bottom = 376, 480
     draw.rounded_rectangle((46, top, size - 46, bottom), radius=18, fill=(10, 15, 26), outline=(218, 165, 32), width=3)
     font = _load_font(54)
@@ -124,12 +124,12 @@ def make_icon():
     title_top = top + 17
     draw.text((left - bbox[0], title_top - bbox[1]), text, fill=(248, 250, 252), font=font)
     sub_font = _load_thin_font(21)
-    sub = 'UNOFFICIAL'
+    sub = 'UNOFFICIAL ADD-ON'
     sb = draw.textbbox((0, 0), sub, font=sub_font)
     sub_top = title_top + (bbox[3] - bbox[1]) + 12
-    t_l, t_r = _ink_span(text, font, 0.0, x0=100)
-    ink_left = left - bbox[0] + (t_l - 100)
-    _draw_tracked(draw, sub, sub_font, ink_left, sub_top - sb[1], t_r - t_l, (226, 232, 240))
+    s_l, s_r = _ink_span(sub, sub_font, 3.0, x0=100)  # light letter spacing, centred
+    sub_w = s_r - s_l
+    _draw_tracked(draw, sub, sub_font, (size - sub_w) / 2.0, sub_top - sb[1], sub_w, (226, 232, 240))
     out = os.path.join(ADDON_DIR, 'icon.png')
     img.save(out, 'PNG')
     return out

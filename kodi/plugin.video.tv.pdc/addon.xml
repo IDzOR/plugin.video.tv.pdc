@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<addon id="plugin.video.tv.pdc" name="PDC.tv (Unofficial)" version="0.2.3" provider-name="IDzOR">
+<addon id="plugin.video.tv.pdc" name="PDC.tv" version="0.2.3" provider-name="IDzOR">
     <requires>
         <import addon="xbmc.python" version="3.0.0"/>
         <import addon="inputstream.adaptive" optional="true"/>
@@ -32,7 +32,7 @@
 - New default access filter "By my account" shows only what your account can play.
 - Videos you cannot play yet show a short explanation instead of Kodi's "Playback failed" message.
 - The paid tier badge is now [PREMIUM].
-- The add-on identifies itself as an unofficial Kodi client and is listed as "PDC.tv (Unofficial)". New icon.
+- The add-on identifies itself as an unofficial Kodi client. New icon marked "Unofficial add-on".
 
 v0.2.2 (2026-12-10)
 - First standalone release for Kodi 19 and later.</news>

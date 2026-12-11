@@ -211,7 +211,7 @@ class TestKodiMetadataAndLocalization(unittest.TestCase):
         py_compile.compile(os.path.join(KODI_DIR, 'service.py'), doraise=True)
         addon_root = ET.parse(os.path.join(KODI_DIR, 'addon.xml')).getroot()
         self.assertEqual(addon_root.attrib['id'], ADDON_ID)
-        self.assertEqual(addon_root.attrib['name'], 'PDC.tv (Unofficial)')
+        self.assertEqual(addon_root.attrib['name'], 'PDC.tv')
         from pdc_core import compat as _compat
         self.assertIn('/%s ' % addon_root.attrib['version'], _compat.DEFAULT_UA)  # honest UA tracks the release
         self.assertTrue(os.path.isfile(os.path.join(KODI_DIR, 'icon.png')))

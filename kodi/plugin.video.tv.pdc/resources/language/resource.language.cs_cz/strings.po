@@ -1,0 +1,522 @@
+# Kodi Media Center language file
+# Addon Name: PDC.tv
+# Addon id: plugin.video.tv.pdc
+msgid ""
+msgstr ""
+"Language: cs_CZ\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
+
+msgctxt "#30001"
+msgid "Account"
+msgstr "Účet"
+
+msgctxt "#30002"
+msgid "General"
+msgstr "Obecné"
+
+msgctxt "#30003"
+msgid "Playback"
+msgstr "Přehrávání"
+
+msgctxt "#30010"
+msgid "PDC.tv Email"
+msgstr "E-mail účtu PDC.tv"
+
+msgctxt "#30011"
+msgid "PDC.tv Password"
+msgstr "Heslo účtu PDC.tv"
+
+msgctxt "#30012"
+msgid "Check account status"
+msgstr "Zkontrolovat stav účtu"
+
+msgctxt "#30013"
+msgid "Sign out and clear credentials"
+msgstr "Odhlásit se a vymazat přihlašovací údaje"
+
+msgctxt "#30014"
+msgid "Sign in"
+msgstr "Přihlásit se"
+
+msgctxt "#30020"
+msgid "Content access filter"
+msgstr "Filtr obsahu podle přístupu"
+
+msgctxt "#30021"
+msgid "All videos"
+msgstr "Všechna videa"
+
+msgctxt "#30022"
+msgid "Free only"
+msgstr "Jen Free"
+
+msgctxt "#30023"
+msgid "PDCTV only"
+msgstr "Jen PDCTV"
+
+msgctxt "#30024"
+msgid "Default sort order"
+msgstr "Výchozí řazení seznamů"
+
+msgctxt "#30025"
+msgid "Items per page"
+msgstr "Počet položek na stránku"
+
+msgctxt "#30026"
+msgid "Preferred video quality"
+msgstr "Preferovaná kvalita videa"
+
+msgctxt "#30027"
+msgid "Auto (adaptive / highest)"
+msgstr "Automaticky (adaptivní / nejvyšší)"
+
+msgctxt "#30028"
+msgid "Ask every time"
+msgstr "Vždy se zeptat"
+
+msgctxt "#30029"
+msgid "Use InputStream Adaptive (recommended)"
+msgstr "Použít InputStream Adaptive (doporučeno)"
+
+msgctxt "#30030"
+msgid "Country for broadcast availability"
+msgstr "Země pro dostupnost přenosů"
+
+msgctxt "#30031"
+msgid "Freemium only"
+msgstr "Jen Freemium"
+
+msgctxt "#30032"
+msgid "Access badges"
+msgstr "Štítky přístupu"
+
+msgctxt "#30033"
+msgid "Text ([FREE] / [FREEMIUM] / [PDCTV])"
+msgstr "Textové ([FREE] / [FREEMIUM] / [PDCTV])"
+
+msgctxt "#30034"
+msgid "Compact (colored [*])"
+msgstr "Kompaktní (barevné [*])"
+
+msgctxt "#30035"
+msgid "Hidden"
+msgstr "Skryté"
+
+msgctxt "#30040"
+msgid "Newest first"
+msgstr "Nejnovější"
+
+msgctxt "#30041"
+msgid "Oldest first"
+msgstr "Nejstarší"
+
+msgctxt "#30042"
+msgid "Longest first"
+msgstr "Nejdelší"
+
+msgctxt "#30043"
+msgid "Shortest first"
+msgstr "Nejkratší"
+
+msgctxt "#30044"
+msgid "Title A-Z"
+msgstr "Abecedně A–Z"
+
+msgctxt "#30045"
+msgid "Title Z-A"
+msgstr "Abecedně Z–A"
+
+msgctxt "#30050"
+msgid "25"
+msgstr "25"
+
+msgctxt "#30051"
+msgid "50"
+msgstr "50"
+
+msgctxt "#30052"
+msgid "100"
+msgstr "100"
+
+msgctxt "#30053"
+msgid "1080p"
+msgstr "1080p"
+
+msgctxt "#30054"
+msgid "720p"
+msgstr "720p"
+
+msgctxt "#30055"
+msgid "480p"
+msgstr "480p"
+
+msgctxt "#30060"
+msgid "Czechia (CZ)"
+msgstr "Česko (CZ)"
+
+msgctxt "#30061"
+msgid "Slovakia (SK)"
+msgstr "Slovensko (SK)"
+
+msgctxt "#30062"
+msgid "United Kingdom (GB)"
+msgstr "Velká Británie (GB)"
+
+msgctxt "#30063"
+msgid "Ireland (IE)"
+msgstr "Irsko (IE)"
+
+msgctxt "#30064"
+msgid "Germany (DE)"
+msgstr "Německo (DE)"
+
+msgctxt "#30065"
+msgid "Austria (AT)"
+msgstr "Rakousko (AT)"
+
+msgctxt "#30066"
+msgid "Switzerland (CH)"
+msgstr "Švýcarsko (CH)"
+
+msgctxt "#30067"
+msgid "Netherlands (NL)"
+msgstr "Nizozemsko (NL)"
+
+msgctxt "#30068"
+msgid "Belgium (BE)"
+msgstr "Belgie (BE)"
+
+msgctxt "#30069"
+msgid "Poland (PL)"
+msgstr "Polsko (PL)"
+
+msgctxt "#30070"
+msgid "Hungary (HU)"
+msgstr "Maďarsko (HU)"
+
+msgctxt "#30071"
+msgid "France (FR)"
+msgstr "Francie (FR)"
+
+msgctxt "#30072"
+msgid "Spain (ES)"
+msgstr "Španělsko (ES)"
+
+msgctxt "#30073"
+msgid "Italy (IT)"
+msgstr "Itálie (IT)"
+
+msgctxt "#30074"
+msgid "Denmark (DK)"
+msgstr "Dánsko (DK)"
+
+msgctxt "#30075"
+msgid "Sweden (SE)"
+msgstr "Švédsko (SE)"
+
+msgctxt "#30076"
+msgid "Norway (NO)"
+msgstr "Norsko (NO)"
+
+msgctxt "#30077"
+msgid "Finland (FI)"
+msgstr "Finsko (FI)"
+
+msgctxt "#30078"
+msgid "United States (US)"
+msgstr "USA (US)"
+
+msgctxt "#30079"
+msgid "Canada (CA)"
+msgstr "Kanada (CA)"
+
+msgctxt "#30080"
+msgid "Australia (AU)"
+msgstr "Austrálie (AU)"
+
+msgctxt "#30081"
+msgid "New Zealand (NZ)"
+msgstr "Nový Zéland (NZ)"
+
+msgctxt "#30082"
+msgid "Japan (JP)"
+msgstr "Japonsko (JP)"
+
+msgctxt "#30083"
+msgid "Other (Rest of World)"
+msgstr "Ostatní (zbytek světa)"
+
+msgctxt "#30100"
+msgid "Live & Schedule"
+msgstr "Živě & Rozpis"
+
+msgctxt "#30101"
+msgid "Categories"
+msgstr "Kategorie"
+
+msgctxt "#30102"
+msgid "Latest Videos"
+msgstr "Nejnovější videa"
+
+msgctxt "#30103"
+msgid "Full Matches & Long Videos (30+ min)"
+msgstr "Celé zápasy a dlouhá videa (30+ min)"
+
+msgctxt "#30104"
+msgid "By Year"
+msgstr "Podle roku"
+
+msgctxt "#30105"
+msgid "By Player (PDC Rankings)"
+msgstr "Podle hráčů (TOP PDC žebříček)"
+
+msgctxt "#30106"
+msgid "Search"
+msgstr "Vyhledávání"
+
+msgctxt "#30107"
+msgid "Account Status"
+msgstr "Stav účtu"
+
+msgctxt "#30108"
+msgid "Account Status: %s"
+msgstr "Stav účtu: %s"
+
+msgctxt "#30109"
+msgid "[Access: %s]"
+msgstr "[Přístup: %s]"
+
+msgctxt "#30110"
+msgid "[Sort: %s]"
+msgstr "[Řazení: %s]"
+
+msgctxt "#30111"
+msgid "Next Page (%d/%d)"
+msgstr "Další strana (%d/%d)"
+
+msgctxt "#30112"
+msgid "%d and older"
+msgstr "%d a starší"
+
+msgctxt "#30113"
+msgid "New Search..."
+msgstr "Nové vyhledávání…"
+
+msgctxt "#30114"
+msgid "Clear Search History"
+msgstr "Vymazat historii hledání"
+
+msgctxt "#30115"
+msgid "Search PDC.tv"
+msgstr "Hledat na PDC.tv"
+
+msgctxt "#30116"
+msgid "All Live Channels / Boards (%d)"
+msgstr "Všechny kanály a boardy (%d)"
+
+msgctxt "#30117"
+msgid "Broadcast Schedule (%d)"
+msgstr "Rozpis přenosů (%d)"
+
+msgctxt "#30118"
+msgid "[LIVE]"
+msgstr "[ŽIVĚ]"
+
+msgctxt "#30119"
+msgid "[OFFLINE]"
+msgstr "[OFFLINE]"
+
+msgctxt "#30120"
+msgid "[NOW]"
+msgstr "[NYNÍ]"
+
+msgctxt "#30121"
+msgid "[SOON]"
+msgstr "[BRZY]"
+
+msgctxt "#30122"
+msgid "[ENDED]"
+msgstr "[UKONČENO]"
+
+msgctxt "#30123"
+msgid "[GEOBLOCKED]"
+msgstr "[GEOBLOKOVÁNO]"
+
+msgctxt "#30124"
+msgid "Select Sort Order"
+msgstr "Vyberte řazení"
+
+msgctxt "#30125"
+msgid "Select Video Quality"
+msgstr "Vyberte kvalitu videa"
+
+msgctxt "#30126"
+msgid "Change Sort Order"
+msgstr "Změnit řazení"
+
+msgctxt "#30127"
+msgid "No videos found."
+msgstr "Nebyla nalezena žádná videa."
+
+msgctxt "#30128"
+msgid "No live broadcasts are currently active."
+msgstr "Momentálně neběží žádný aktivní živý přenos."
+
+msgctxt "#30129"
+msgid "Select Access Filter"
+msgstr "Vyberte filtr přístupu"
+
+msgctxt "#30130"
+msgid "No account (Free)"
+msgstr "Bez účtu (Free)"
+
+msgctxt "#30131"
+msgid "Unpaid account"
+msgstr "Neplacený účet"
+
+msgctxt "#30132"
+msgid "Paid account"
+msgstr "Placený účet"
+
+msgctxt "#30133"
+msgid "No account (not signed in)"
+msgstr "Bez účtu (nepřihlášen)"
+
+msgctxt "#30134"
+msgid "Access: %s"
+msgstr "Přístup: %s"
+
+msgctxt "#30135"
+msgid "Published: %s"
+msgstr "Publikováno: %s"
+
+msgctxt "#30136"
+msgid "Categories: %s"
+msgstr "Kategorie: %s"
+
+msgctxt "#30137"
+msgid "Tags: %s"
+msgstr "Štítky: %s"
+
+msgctxt "#30138"
+msgid "Availability (%s): Available"
+msgstr "Dostupnost (%s): Dostupné"
+
+msgctxt "#30139"
+msgid "Availability (%s): Geoblocked"
+msgstr "Dostupnost (%s): Geoblokováno"
+
+msgctxt "#30140"
+msgid "Search Player..."
+msgstr "Vyhledat hráče…"
+
+msgctxt "#30141"
+msgid "Change Access Filter"
+msgstr "Změnit filtr přístupu"
+
+msgctxt "#30150"
+msgid "Highlights"
+msgstr "Sestřihy"
+
+msgctxt "#30151"
+msgid "Full Replays"
+msgstr "Celé záznamy"
+
+msgctxt "#30152"
+msgid "Nine-Dart Finishes"
+msgstr "Zavření na 9 šipek"
+
+msgctxt "#30153"
+msgid "Interviews"
+msgstr "Rozhovory"
+
+msgctxt "#30154"
+msgid "Classic Matches"
+msgstr "Klasické zápasy"
+
+msgctxt "#30155"
+msgid "The Darts Show"
+msgstr "The Darts Show"
+
+msgctxt "#30156"
+msgid "Special Features"
+msgstr "Speciály"
+
+msgctxt "#30157"
+msgid "Featured"
+msgstr "Doporučené"
+
+msgctxt "#30160"
+msgid "Stream: %s"
+msgstr "Stream: %s"
+
+msgctxt "#30162"
+msgid "Subtitles: %s"
+msgstr "Titulky: %s"
+
+msgctxt "#30200"
+msgid "This video requires an unpaid PDC.tv account. Enter your email and password in add-on settings."
+msgstr "Toto video vyžaduje přihlášení. Zadejte e-mail a heslo v nastavení doplňku (pro většinu VOD videí stačí neplacený účet PDC.tv)."
+
+msgctxt "#30201"
+msgid "This video requires a paid PDCTV account."
+msgstr "Toto video vyžaduje placený účet PDCTV."
+
+msgctxt "#30202"
+msgid "This broadcast is not available in your country (geoblocked)."
+msgstr "Tento přenos není ve vaší zemi dostupný (geoblokace vysílacích práv)."
+
+msgctxt "#30203"
+msgid "Concurrent stream limit reached (PDCTV allows watching on 1 device at a time)."
+msgstr "Překročen limit souběžných přehrávání (PDCTV povoluje sledování na 1 zařízení současně)."
+
+msgctxt "#30204"
+msgid "This PDC.tv account has been blocked."
+msgstr "Účet PDC.tv je zablokován."
+
+msgctxt "#30205"
+msgid "Video is currently unavailable (%s)."
+msgstr "Video momentálně nelze přehrát (%s)."
+
+msgctxt "#30206"
+msgid "Sign-in failed: %s"
+msgstr "Přihlášení selhalo: %s"
+
+msgctxt "#30207"
+msgid "Network or API error: %s"
+msgstr "Chyba sítě nebo API: %s"
+
+msgctxt "#30208"
+msgid "Saved login session has been cleared."
+msgstr "Uložené přihlášení bylo vymazáno."
+
+msgctxt "#30209"
+msgid "Account: %s[CR]Status: %s[CR]Entitlements: %s"
+msgstr "Účet: %s[CR]Stav: %s[CR]Oprávnění: %s"
+
+msgctxt "#30210"
+msgid "Open add-on settings to sign in?"
+msgstr "Otevřít nastavení doplňku pro přihlášení?"
+
+msgctxt "#30211"
+msgid "This broadcast is scheduled for %s."
+msgstr "Tento přenos je naplánován na %s."
+
+msgctxt "#30212"
+msgid "Account Settings"
+msgstr "Nastavení účtu"
+
+msgctxt "#30213"
+msgid "Signed in"
+msgstr "Přihlášeno"
+
+msgctxt "#30214"
+msgid "Signed in: %s (%s / %s)"
+msgstr "Přihlášeno: %s (%s / %s)"
+
+msgctxt "#30215"
+msgid "Enter your email and password first."
+msgstr "Nejprve zadejte e-mail a heslo."

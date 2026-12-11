@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<addon id="plugin.video.tv.pdc" name="PDC.tv" version="0.2.2" provider-name="IDzOR">
+    <requires>
+        <import addon="xbmc.python" version="3.0.0"/>
+        <import addon="inputstream.adaptive" optional="true"/>
+    </requires>
+    <extension point="xbmc.python.pluginsource" library="default.py">
+        <provides>video</provides>
+    </extension>
+    <extension point="xbmc.service" library="service.py"/>
+    <extension point="xbmc.addon.metadata">
+        <summary lang="en_GB">Watch PDC.tv darts videos, highlights, full replays and live streams</summary>
+        <summary lang="cs_CZ">Sledování videí, sestřihů, záznamů a živých přenosů z PDC.tv</summary>
+        <summary lang="sk_SK">Sledovanie videí, zostrihov, záznamov a živých prenosov z PDC.tv</summary>
+        <summary lang="de_DE">PDC.tv Darts-Videos, Highlights, volle Wiederholungen und Livestreams</summary>
+        <summary lang="nl_NL">Bekijk PDC.tv darts-video's, hoogtepunten, volledige herhalingen en livestreams</summary>
+        <description lang="en_GB">Unofficial Kodi video add-on for PDC.tv. Browse categories, PDC ranked players, years, full replays, broadcast schedule and search across the PDC video archive. Works without an account for Free clips, with an unpaid account for Freemium VOD, and with a paid PDCTV account for live streams and full session replays.</description>
+        <description lang="cs_CZ">Neoficiální video doplněk pro PDC.tv. Nabízí kategorie, TOP hráče dle žebříčku PDC, výběr podle roku, celé zápasy, rozpis přenosů, serverové řazení a vyhledávání. Bez účtu přehraje Free ukázky, s neplaceným účtem Freemium VOD archiv a s placeným účtem PDCTV i živé přenosy a celé záznamy.</description>
+        <description lang="sk_SK">Neoficiálny video doplnok pre PDC.tv. Ponúka kategórie, TOP hráčov podľa rebríčka PDC, výber podľa roka, celé zápasy, rozpis prenosov, serverové radenie a vyhľadávanie. Bez účtu prehrá Free ukážky, s neplateným účtom Freemium VOD archív a s plateným účtom PDCTV aj živé prenosy a celé záznamy.</description>
+        <description lang="de_DE">Inoffizielles Kodi-Video-Add-on für PDC.tv. Durchsuche Kategorien, PDC-Ranglistenspieler, Jahre, volle Wiederholungen, Sendeplan und das PDC-Videoarchiv. Funktioniert ohne Konto für Free-Clips, mit kostenlosem Konto für Freemium-VOD und mit kostenpflichtigem PDCTV-Abo für Livestreams und komplette Sessions.</description>
+        <description lang="nl_NL">Onofficiële Kodi-video-add-on voor PDC.tv. Blader door categorieën, PDC-ranglijstspelers, jaren, volledige herhalingen, uitzendschema en zoek in het PDC-videoarchief. Werkt zonder account voor Free-clips, met een gratis account voor Freemium-VOD en met een betaald PDCTV-account voor livestreams en volledige sessies.</description>
+        <disclaimer lang="en_GB">This add-on is not officially affiliated with or endorsed by the Professional Darts Corporation (PDC). All streams are accessed directly from official PDC.tv servers using your own account.</disclaimer>
+        <disclaimer lang="cs_CZ">Tento doplněk není oficiálně spojen s organizací Professional Darts Corporation (PDC). Veškerý obsah se načítá přímo z oficiálních serverů PDC.tv pod vaším vlastním účtem.</disclaimer>
+        <disclaimer lang="sk_SK">Tento doplnok nie je oficiálne spojený s organizáciou Professional Darts Corporation (PDC). Všetok obsah sa načítava priamo z oficiálnych serverov PDC.tv pod vaším vlastným účtom.</disclaimer>
+        <disclaimer lang="de_DE">Dieses Add-on steht in keiner offiziellen Verbindung zur Professional Darts Corporation (PDC). Alle Streams werden direkt von den offiziellen PDC.tv-Servern über dein eigenes Konto abgerufen.</disclaimer>
+        <disclaimer lang="nl_NL">Deze add-on is niet officieel verbonden aan of goedgekeurd door de Professional Darts Corporation (PDC). Alle streams worden rechtstreeks opgehaald van de officiële PDC.tv-servers via uw eigen account.</disclaimer>
+        <platform>all</platform>
+        <license>GPL-3.0-only</license>
+        <website>https://www.pdc.tv/videos</website>
+        <news>v0.2.2 (2026-12-10)
+- First standalone release for Kodi 19 and later.
+- Browse live streams, the schedule and the video archive. Filter by access tier and use your own PDC.tv account for Freemium or subscription content.
+- Choose playback quality. The Info panel shows a stream summary, subtitles when available, and availability and access details.
+- Available in English, Czech, Slovak, German and Dutch.</news>
+        <assets>
+            <icon>icon.png</icon>
+            <fanart>fanart.jpg</fanart>
+        </assets>
+    </extension>
+</addon>

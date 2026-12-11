@@ -1,0 +1,522 @@
+# Kodi Media Center language file
+# Addon Name: PDC.tv
+# Addon id: plugin.video.tv.pdc
+msgid ""
+msgstr ""
+"Language: de_DE\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgctxt "#30001"
+msgid "Account"
+msgstr "Konto"
+
+msgctxt "#30002"
+msgid "General"
+msgstr "Allgemein"
+
+msgctxt "#30003"
+msgid "Playback"
+msgstr "Wiedergabe"
+
+msgctxt "#30010"
+msgid "PDC.tv Email"
+msgstr "PDC.tv E-Mail"
+
+msgctxt "#30011"
+msgid "PDC.tv Password"
+msgstr "PDC.tv Passwort"
+
+msgctxt "#30012"
+msgid "Check account status"
+msgstr "Kontostatus prüfen"
+
+msgctxt "#30013"
+msgid "Sign out and clear credentials"
+msgstr "Abmelden und Zugangsdaten löschen"
+
+msgctxt "#30014"
+msgid "Sign in"
+msgstr "Anmelden"
+
+msgctxt "#30020"
+msgid "Content access filter"
+msgstr "Inhaltsfilter nach Zugang"
+
+msgctxt "#30021"
+msgid "All videos"
+msgstr "Alle Videos"
+
+msgctxt "#30022"
+msgid "Free only"
+msgstr "Nur Free"
+
+msgctxt "#30023"
+msgid "PDCTV only"
+msgstr "Nur PDCTV"
+
+msgctxt "#30024"
+msgid "Default sort order"
+msgstr "Standard-Sortierung"
+
+msgctxt "#30025"
+msgid "Items per page"
+msgstr "Einträge pro Seite"
+
+msgctxt "#30026"
+msgid "Preferred video quality"
+msgstr "Bevorzugte Videoqualität"
+
+msgctxt "#30027"
+msgid "Auto (adaptive / highest)"
+msgstr "Automatisch (adaptiv / höchste)"
+
+msgctxt "#30028"
+msgid "Ask every time"
+msgstr "Jedes Mal fragen"
+
+msgctxt "#30029"
+msgid "Use InputStream Adaptive (recommended)"
+msgstr "InputStream Adaptive verwenden (empfohlen)"
+
+msgctxt "#30030"
+msgid "Country for broadcast availability"
+msgstr "Land für Übertragungsverfügbarkeit"
+
+msgctxt "#30031"
+msgid "Freemium only"
+msgstr "Nur Freemium"
+
+msgctxt "#30032"
+msgid "Access badges"
+msgstr "Zugangs-Badges"
+
+msgctxt "#30033"
+msgid "Text ([FREE] / [FREEMIUM] / [PDCTV])"
+msgstr "Text ([FREE] / [FREEMIUM] / [PDCTV])"
+
+msgctxt "#30034"
+msgid "Compact (colored [*])"
+msgstr "Kompakt (farbiges [*])"
+
+msgctxt "#30035"
+msgid "Hidden"
+msgstr "Ausgeblendet"
+
+msgctxt "#30040"
+msgid "Newest first"
+msgstr "Neueste zuerst"
+
+msgctxt "#30041"
+msgid "Oldest first"
+msgstr "Älteste zuerst"
+
+msgctxt "#30042"
+msgid "Longest first"
+msgstr "Längste zuerst"
+
+msgctxt "#30043"
+msgid "Shortest first"
+msgstr "Kürzeste zuerst"
+
+msgctxt "#30044"
+msgid "Title A-Z"
+msgstr "Titel A–Z"
+
+msgctxt "#30045"
+msgid "Title Z-A"
+msgstr "Titel Z–A"
+
+msgctxt "#30050"
+msgid "25"
+msgstr "25"
+
+msgctxt "#30051"
+msgid "50"
+msgstr "50"
+
+msgctxt "#30052"
+msgid "100"
+msgstr "100"
+
+msgctxt "#30053"
+msgid "1080p"
+msgstr "1080p"
+
+msgctxt "#30054"
+msgid "720p"
+msgstr "720p"
+
+msgctxt "#30055"
+msgid "480p"
+msgstr "480p"
+
+msgctxt "#30060"
+msgid "Czechia (CZ)"
+msgstr "Tschechien (CZ)"
+
+msgctxt "#30061"
+msgid "Slovakia (SK)"
+msgstr "Slowakei (SK)"
+
+msgctxt "#30062"
+msgid "United Kingdom (GB)"
+msgstr "Vereinigtes Königreich (GB)"
+
+msgctxt "#30063"
+msgid "Ireland (IE)"
+msgstr "Irland (IE)"
+
+msgctxt "#30064"
+msgid "Germany (DE)"
+msgstr "Deutschland (DE)"
+
+msgctxt "#30065"
+msgid "Austria (AT)"
+msgstr "Österreich (AT)"
+
+msgctxt "#30066"
+msgid "Switzerland (CH)"
+msgstr "Schweiz (CH)"
+
+msgctxt "#30067"
+msgid "Netherlands (NL)"
+msgstr "Niederlande (NL)"
+
+msgctxt "#30068"
+msgid "Belgium (BE)"
+msgstr "Belgien (BE)"
+
+msgctxt "#30069"
+msgid "Poland (PL)"
+msgstr "Polen (PL)"
+
+msgctxt "#30070"
+msgid "Hungary (HU)"
+msgstr "Ungarn (HU)"
+
+msgctxt "#30071"
+msgid "France (FR)"
+msgstr "Frankreich (FR)"
+
+msgctxt "#30072"
+msgid "Spain (ES)"
+msgstr "Spanien (ES)"
+
+msgctxt "#30073"
+msgid "Italy (IT)"
+msgstr "Italien (IT)"
+
+msgctxt "#30074"
+msgid "Denmark (DK)"
+msgstr "Dänemark (DK)"
+
+msgctxt "#30075"
+msgid "Sweden (SE)"
+msgstr "Schweden (SE)"
+
+msgctxt "#30076"
+msgid "Norway (NO)"
+msgstr "Norwegen (NO)"
+
+msgctxt "#30077"
+msgid "Finland (FI)"
+msgstr "Finnland (FI)"
+
+msgctxt "#30078"
+msgid "United States (US)"
+msgstr "USA (US)"
+
+msgctxt "#30079"
+msgid "Canada (CA)"
+msgstr "Kanada (CA)"
+
+msgctxt "#30080"
+msgid "Australia (AU)"
+msgstr "Australien (AU)"
+
+msgctxt "#30081"
+msgid "New Zealand (NZ)"
+msgstr "Neuseeland (NZ)"
+
+msgctxt "#30082"
+msgid "Japan (JP)"
+msgstr "Japan (JP)"
+
+msgctxt "#30083"
+msgid "Other (Rest of World)"
+msgstr "Andere (Rest der Welt)"
+
+msgctxt "#30100"
+msgid "Live & Schedule"
+msgstr "Live & Sendeplan"
+
+msgctxt "#30101"
+msgid "Categories"
+msgstr "Kategorien"
+
+msgctxt "#30102"
+msgid "Latest Videos"
+msgstr "Neueste Videos"
+
+msgctxt "#30103"
+msgid "Full Matches & Long Videos (30+ min)"
+msgstr "Ganze Spiele & lange Videos (30+ Min.)"
+
+msgctxt "#30104"
+msgid "By Year"
+msgstr "Nach Jahr"
+
+msgctxt "#30105"
+msgid "By Player (PDC Rankings)"
+msgstr "Nach Spieler (PDC-Weltrangliste)"
+
+msgctxt "#30106"
+msgid "Search"
+msgstr "Suche"
+
+msgctxt "#30107"
+msgid "Account Status"
+msgstr "Kontostatus"
+
+msgctxt "#30108"
+msgid "Account Status: %s"
+msgstr "Kontostatus: %s"
+
+msgctxt "#30109"
+msgid "[Access: %s]"
+msgstr "[Zugang: %s]"
+
+msgctxt "#30110"
+msgid "[Sort: %s]"
+msgstr "[Sortierung: %s]"
+
+msgctxt "#30111"
+msgid "Next Page (%d/%d)"
+msgstr "Nächste Seite (%d/%d)"
+
+msgctxt "#30112"
+msgid "%d and older"
+msgstr "%d und älter"
+
+msgctxt "#30113"
+msgid "New Search..."
+msgstr "Neue Suche…"
+
+msgctxt "#30114"
+msgid "Clear Search History"
+msgstr "Suchverlauf löschen"
+
+msgctxt "#30115"
+msgid "Search PDC.tv"
+msgstr "Auf PDC.tv suchen"
+
+msgctxt "#30116"
+msgid "All Live Channels / Boards (%d)"
+msgstr "Alle Kanäle & Boards (%d)"
+
+msgctxt "#30117"
+msgid "Broadcast Schedule (%d)"
+msgstr "Sendeplan (%d)"
+
+msgctxt "#30118"
+msgid "[LIVE]"
+msgstr "[LIVE]"
+
+msgctxt "#30119"
+msgid "[OFFLINE]"
+msgstr "[OFFLINE]"
+
+msgctxt "#30120"
+msgid "[NOW]"
+msgstr "[JETZT]"
+
+msgctxt "#30121"
+msgid "[SOON]"
+msgstr "[BALD]"
+
+msgctxt "#30122"
+msgid "[ENDED]"
+msgstr "[BEENDET]"
+
+msgctxt "#30123"
+msgid "[GEOBLOCKED]"
+msgstr "[GEOBLOCKIERT]"
+
+msgctxt "#30124"
+msgid "Select Sort Order"
+msgstr "Sortierung wählen"
+
+msgctxt "#30125"
+msgid "Select Video Quality"
+msgstr "Videoqualität wählen"
+
+msgctxt "#30126"
+msgid "Change Sort Order"
+msgstr "Sortierung ändern"
+
+msgctxt "#30127"
+msgid "No videos found."
+msgstr "Keine Videos gefunden."
+
+msgctxt "#30128"
+msgid "No live broadcasts are currently active."
+msgstr "Derzeit läuft keine Live-Übertragung."
+
+msgctxt "#30129"
+msgid "Select Access Filter"
+msgstr "Zugangsfilter wählen"
+
+msgctxt "#30130"
+msgid "No account (Free)"
+msgstr "Ohne Konto (Free)"
+
+msgctxt "#30131"
+msgid "Unpaid account"
+msgstr "Kostenloses Konto"
+
+msgctxt "#30132"
+msgid "Paid account"
+msgstr "Bezahltes Konto"
+
+msgctxt "#30133"
+msgid "No account (not signed in)"
+msgstr "Ohne Konto (nicht angemeldet)"
+
+msgctxt "#30134"
+msgid "Access: %s"
+msgstr "Zugang: %s"
+
+msgctxt "#30135"
+msgid "Published: %s"
+msgstr "Veröffentlicht: %s"
+
+msgctxt "#30136"
+msgid "Categories: %s"
+msgstr "Kategorien: %s"
+
+msgctxt "#30137"
+msgid "Tags: %s"
+msgstr "Tags: %s"
+
+msgctxt "#30138"
+msgid "Availability (%s): Available"
+msgstr "Verfügbarkeit (%s): Verfügbar"
+
+msgctxt "#30139"
+msgid "Availability (%s): Geoblocked"
+msgstr "Verfügbarkeit (%s): Geoblockiert"
+
+msgctxt "#30140"
+msgid "Search Player..."
+msgstr "Spieler suchen…"
+
+msgctxt "#30141"
+msgid "Change Access Filter"
+msgstr "Zugangsfilter ändern"
+
+msgctxt "#30150"
+msgid "Highlights"
+msgstr "Highlights"
+
+msgctxt "#30151"
+msgid "Full Replays"
+msgstr "Volle Wiederholungen"
+
+msgctxt "#30152"
+msgid "Nine-Dart Finishes"
+msgstr "Nine-Darter"
+
+msgctxt "#30153"
+msgid "Interviews"
+msgstr "Interviews"
+
+msgctxt "#30154"
+msgid "Classic Matches"
+msgstr "Klassiker"
+
+msgctxt "#30155"
+msgid "The Darts Show"
+msgstr "The Darts Show"
+
+msgctxt "#30156"
+msgid "Special Features"
+msgstr "Specials"
+
+msgctxt "#30157"
+msgid "Featured"
+msgstr "Empfohlen"
+
+msgctxt "#30160"
+msgid "Stream: %s"
+msgstr "Stream: %s"
+
+msgctxt "#30162"
+msgid "Subtitles: %s"
+msgstr "Untertitel: %s"
+
+msgctxt "#30200"
+msgid "This video requires an unpaid PDC.tv account. Enter your email and password in add-on settings."
+msgstr "Für dieses Video ist ein kostenloses PDC.tv-Konto erforderlich. Gib E-Mail und Passwort in den Add-on-Einstellungen ein."
+
+msgctxt "#30201"
+msgid "This video requires a paid PDCTV account."
+msgstr "Für dieses Video ist ein kostenpflichtiges PDCTV-Konto erforderlich."
+
+msgctxt "#30202"
+msgid "This broadcast is not available in your country (geoblocked)."
+msgstr "Diese Übertragung ist in deinem Land nicht verfügbar (Geoblocking)."
+
+msgctxt "#30203"
+msgid "Concurrent stream limit reached (PDCTV allows watching on 1 device at a time)."
+msgstr "Limit für gleichzeitige Streams erreicht (PDCTV erlaubt 1 Gerät gleichzeitig)."
+
+msgctxt "#30204"
+msgid "This PDC.tv account has been blocked."
+msgstr "Dieses PDC.tv-Konto wurde gesperrt."
+
+msgctxt "#30205"
+msgid "Video is currently unavailable (%s)."
+msgstr "Video derzeit nicht verfügbar (%s)."
+
+msgctxt "#30206"
+msgid "Sign-in failed: %s"
+msgstr "Anmeldung fehlgeschlagen: %s"
+
+msgctxt "#30207"
+msgid "Network or API error: %s"
+msgstr "Netzwerk- oder API-Fehler: %s"
+
+msgctxt "#30208"
+msgid "Saved login session has been cleared."
+msgstr "Gespeicherte Anmeldung wurde gelöscht."
+
+msgctxt "#30209"
+msgid "Account: %s[CR]Status: %s[CR]Entitlements: %s"
+msgstr "Konto: %s[CR]Status: %s[CR]Berechtigungen: %s"
+
+msgctxt "#30210"
+msgid "Open add-on settings to sign in?"
+msgstr "Add-on-Einstellungen zum Anmelden öffnen?"
+
+msgctxt "#30211"
+msgid "This broadcast is scheduled for %s."
+msgstr "Diese Übertragung ist geplant für %s."
+
+msgctxt "#30212"
+msgid "Account Settings"
+msgstr "Kontoeinstellungen"
+
+msgctxt "#30213"
+msgid "Signed in"
+msgstr "Angemeldet"
+
+msgctxt "#30214"
+msgid "Signed in: %s (%s / %s)"
+msgstr "Angemeldet: %s (%s / %s)"
+
+msgctxt "#30215"
+msgid "Enter your email and password first."
+msgstr "Bitte zuerst E-Mail und Passwort eingeben."

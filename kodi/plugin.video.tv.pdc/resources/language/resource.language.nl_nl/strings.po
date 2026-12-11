@@ -1,0 +1,522 @@
+# Kodi Media Center language file
+# Addon Name: PDC.tv
+# Addon id: plugin.video.tv.pdc
+msgid ""
+msgstr ""
+"Language: nl_NL\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgctxt "#30001"
+msgid "Account"
+msgstr "Account"
+
+msgctxt "#30002"
+msgid "General"
+msgstr "Algemeen"
+
+msgctxt "#30003"
+msgid "Playback"
+msgstr "Afspelen"
+
+msgctxt "#30010"
+msgid "PDC.tv Email"
+msgstr "PDC.tv E-mailadres"
+
+msgctxt "#30011"
+msgid "PDC.tv Password"
+msgstr "PDC.tv Wachtwoord"
+
+msgctxt "#30012"
+msgid "Check account status"
+msgstr "Accountstatus controleren"
+
+msgctxt "#30013"
+msgid "Sign out and clear credentials"
+msgstr "Uitloggen en inloggegevens wissen"
+
+msgctxt "#30014"
+msgid "Sign in"
+msgstr "Inloggen"
+
+msgctxt "#30020"
+msgid "Content access filter"
+msgstr "Inhoudsfilter op toegang"
+
+msgctxt "#30021"
+msgid "All videos"
+msgstr "Alle video's"
+
+msgctxt "#30022"
+msgid "Free only"
+msgstr "Alleen Free"
+
+msgctxt "#30023"
+msgid "PDCTV only"
+msgstr "Alleen PDCTV"
+
+msgctxt "#30024"
+msgid "Default sort order"
+msgstr "Standaard sorteervolgorde"
+
+msgctxt "#30025"
+msgid "Items per page"
+msgstr "Items per pagina"
+
+msgctxt "#30026"
+msgid "Preferred video quality"
+msgstr "Voorkeursvideokwaliteit"
+
+msgctxt "#30027"
+msgid "Auto (adaptive / highest)"
+msgstr "Automatisch (adaptief / hoogste)"
+
+msgctxt "#30028"
+msgid "Ask every time"
+msgstr "Elke keer vragen"
+
+msgctxt "#30029"
+msgid "Use InputStream Adaptive (recommended)"
+msgstr "InputStream Adaptive gebruiken (aanbevolen)"
+
+msgctxt "#30030"
+msgid "Country for broadcast availability"
+msgstr "Land voor beschikbaarheid uitzendingen"
+
+msgctxt "#30031"
+msgid "Freemium only"
+msgstr "Alleen Freemium"
+
+msgctxt "#30032"
+msgid "Access badges"
+msgstr "Toegangslabels"
+
+msgctxt "#30033"
+msgid "Text ([FREE] / [FREEMIUM] / [PDCTV])"
+msgstr "Tekst ([FREE] / [FREEMIUM] / [PDCTV])"
+
+msgctxt "#30034"
+msgid "Compact (colored [*])"
+msgstr "Compact (gekleurd [*])"
+
+msgctxt "#30035"
+msgid "Hidden"
+msgstr "Verborgen"
+
+msgctxt "#30040"
+msgid "Newest first"
+msgstr "Nieuwste eerst"
+
+msgctxt "#30041"
+msgid "Oldest first"
+msgstr "Oudste eerst"
+
+msgctxt "#30042"
+msgid "Longest first"
+msgstr "Langste eerst"
+
+msgctxt "#30043"
+msgid "Shortest first"
+msgstr "Kortste eerst"
+
+msgctxt "#30044"
+msgid "Title A-Z"
+msgstr "Titel A–Z"
+
+msgctxt "#30045"
+msgid "Title Z-A"
+msgstr "Titel Z–A"
+
+msgctxt "#30050"
+msgid "25"
+msgstr "25"
+
+msgctxt "#30051"
+msgid "50"
+msgstr "50"
+
+msgctxt "#30052"
+msgid "100"
+msgstr "100"
+
+msgctxt "#30053"
+msgid "1080p"
+msgstr "1080p"
+
+msgctxt "#30054"
+msgid "720p"
+msgstr "720p"
+
+msgctxt "#30055"
+msgid "480p"
+msgstr "480p"
+
+msgctxt "#30060"
+msgid "Czechia (CZ)"
+msgstr "Tsjechië (CZ)"
+
+msgctxt "#30061"
+msgid "Slovakia (SK)"
+msgstr "Slowakije (SK)"
+
+msgctxt "#30062"
+msgid "United Kingdom (GB)"
+msgstr "Verenigd Koninkrijk (GB)"
+
+msgctxt "#30063"
+msgid "Ireland (IE)"
+msgstr "Ierland (IE)"
+
+msgctxt "#30064"
+msgid "Germany (DE)"
+msgstr "Duitsland (DE)"
+
+msgctxt "#30065"
+msgid "Austria (AT)"
+msgstr "Oostenrijk (AT)"
+
+msgctxt "#30066"
+msgid "Switzerland (CH)"
+msgstr "Zwitserland (CH)"
+
+msgctxt "#30067"
+msgid "Netherlands (NL)"
+msgstr "Nederland (NL)"
+
+msgctxt "#30068"
+msgid "Belgium (BE)"
+msgstr "België (BE)"
+
+msgctxt "#30069"
+msgid "Poland (PL)"
+msgstr "Polen (PL)"
+
+msgctxt "#30070"
+msgid "Hungary (HU)"
+msgstr "Hongarije (HU)"
+
+msgctxt "#30071"
+msgid "France (FR)"
+msgstr "Frankrijk (FR)"
+
+msgctxt "#30072"
+msgid "Spain (ES)"
+msgstr "Spanje (ES)"
+
+msgctxt "#30073"
+msgid "Italy (IT)"
+msgstr "Italië (IT)"
+
+msgctxt "#30074"
+msgid "Denmark (DK)"
+msgstr "Denemarken (DK)"
+
+msgctxt "#30075"
+msgid "Sweden (SE)"
+msgstr "Zweden (SE)"
+
+msgctxt "#30076"
+msgid "Norway (NO)"
+msgstr "Noorwegen (NO)"
+
+msgctxt "#30077"
+msgid "Finland (FI)"
+msgstr "Finland (FI)"
+
+msgctxt "#30078"
+msgid "United States (US)"
+msgstr "Verenigde Staten (US)"
+
+msgctxt "#30079"
+msgid "Canada (CA)"
+msgstr "Canada (CA)"
+
+msgctxt "#30080"
+msgid "Australia (AU)"
+msgstr "Australië (AU)"
+
+msgctxt "#30081"
+msgid "New Zealand (NZ)"
+msgstr "Nieuw-Zeeland (NZ)"
+
+msgctxt "#30082"
+msgid "Japan (JP)"
+msgstr "Japan (JP)"
+
+msgctxt "#30083"
+msgid "Other (Rest of World)"
+msgstr "Overig (rest van de wereld)"
+
+msgctxt "#30100"
+msgid "Live & Schedule"
+msgstr "Live & Schema"
+
+msgctxt "#30101"
+msgid "Categories"
+msgstr "Categorieën"
+
+msgctxt "#30102"
+msgid "Latest Videos"
+msgstr "Nieuwste video's"
+
+msgctxt "#30103"
+msgid "Full Matches & Long Videos (30+ min)"
+msgstr "Volledige wedstrijden & lange video's (30+ min)"
+
+msgctxt "#30104"
+msgid "By Year"
+msgstr "Op jaar"
+
+msgctxt "#30105"
+msgid "By Player (PDC Rankings)"
+msgstr "Op speler (PDC-ranglijst)"
+
+msgctxt "#30106"
+msgid "Search"
+msgstr "Zoeken"
+
+msgctxt "#30107"
+msgid "Account Status"
+msgstr "Accountstatus"
+
+msgctxt "#30108"
+msgid "Account Status: %s"
+msgstr "Accountstatus: %s"
+
+msgctxt "#30109"
+msgid "[Access: %s]"
+msgstr "[Toegang: %s]"
+
+msgctxt "#30110"
+msgid "[Sort: %s]"
+msgstr "[Sorteren: %s]"
+
+msgctxt "#30111"
+msgid "Next Page (%d/%d)"
+msgstr "Volgende pagina (%d/%d)"
+
+msgctxt "#30112"
+msgid "%d and older"
+msgstr "%d en ouder"
+
+msgctxt "#30113"
+msgid "New Search..."
+msgstr "Nieuwe zoekopdracht…"
+
+msgctxt "#30114"
+msgid "Clear Search History"
+msgstr "Zoekgeschiedenis wissen"
+
+msgctxt "#30115"
+msgid "Search PDC.tv"
+msgstr "Zoeken op PDC.tv"
+
+msgctxt "#30116"
+msgid "All Live Channels / Boards (%d)"
+msgstr "Alle kanalen & borden (%d)"
+
+msgctxt "#30117"
+msgid "Broadcast Schedule (%d)"
+msgstr "Uitzendschema (%d)"
+
+msgctxt "#30118"
+msgid "[LIVE]"
+msgstr "[LIVE]"
+
+msgctxt "#30119"
+msgid "[OFFLINE]"
+msgstr "[OFFLINE]"
+
+msgctxt "#30120"
+msgid "[NOW]"
+msgstr "[NU]"
+
+msgctxt "#30121"
+msgid "[SOON]"
+msgstr "[BINNENKORT]"
+
+msgctxt "#30122"
+msgid "[ENDED]"
+msgstr "[AFGELOPEN]"
+
+msgctxt "#30123"
+msgid "[GEOBLOCKED]"
+msgstr "[GEOBLOKKADE]"
+
+msgctxt "#30124"
+msgid "Select Sort Order"
+msgstr "Sorteervolgorde kiezen"
+
+msgctxt "#30125"
+msgid "Select Video Quality"
+msgstr "Videokwaliteit kiezen"
+
+msgctxt "#30126"
+msgid "Change Sort Order"
+msgstr "Sorteervolgorde wijzigen"
+
+msgctxt "#30127"
+msgid "No videos found."
+msgstr "Geen video's gevonden."
+
+msgctxt "#30128"
+msgid "No live broadcasts are currently active."
+msgstr "Er zijn momenteel geen live-uitzendingen actief."
+
+msgctxt "#30129"
+msgid "Select Access Filter"
+msgstr "Toegangsfilter kiezen"
+
+msgctxt "#30130"
+msgid "No account (Free)"
+msgstr "Zonder account (Free)"
+
+msgctxt "#30131"
+msgid "Unpaid account"
+msgstr "Gratis account"
+
+msgctxt "#30132"
+msgid "Paid account"
+msgstr "Betaald account"
+
+msgctxt "#30133"
+msgid "No account (not signed in)"
+msgstr "Zonder account (niet ingelogd)"
+
+msgctxt "#30134"
+msgid "Access: %s"
+msgstr "Toegang: %s"
+
+msgctxt "#30135"
+msgid "Published: %s"
+msgstr "Gepubliceerd: %s"
+
+msgctxt "#30136"
+msgid "Categories: %s"
+msgstr "Categorieën: %s"
+
+msgctxt "#30137"
+msgid "Tags: %s"
+msgstr "Tags: %s"
+
+msgctxt "#30138"
+msgid "Availability (%s): Available"
+msgstr "Beschikbaarheid (%s): Beschikbaar"
+
+msgctxt "#30139"
+msgid "Availability (%s): Geoblocked"
+msgstr "Beschikbaarheid (%s): Geoblokkade"
+
+msgctxt "#30140"
+msgid "Search Player..."
+msgstr "Speler zoeken…"
+
+msgctxt "#30141"
+msgid "Change Access Filter"
+msgstr "Toegangsfilter wijzigen"
+
+msgctxt "#30150"
+msgid "Highlights"
+msgstr "Hoogtepunten"
+
+msgctxt "#30151"
+msgid "Full Replays"
+msgstr "Volledige herhalingen"
+
+msgctxt "#30152"
+msgid "Nine-Dart Finishes"
+msgstr "Nine-darters"
+
+msgctxt "#30153"
+msgid "Interviews"
+msgstr "Interviews"
+
+msgctxt "#30154"
+msgid "Classic Matches"
+msgstr "Klassieke wedstrijden"
+
+msgctxt "#30155"
+msgid "The Darts Show"
+msgstr "The Darts Show"
+
+msgctxt "#30156"
+msgid "Special Features"
+msgstr "Specials"
+
+msgctxt "#30157"
+msgid "Featured"
+msgstr "Uitgelicht"
+
+msgctxt "#30160"
+msgid "Stream: %s"
+msgstr "Stream: %s"
+
+msgctxt "#30162"
+msgid "Subtitles: %s"
+msgstr "Ondertiteling: %s"
+
+msgctxt "#30200"
+msgid "This video requires an unpaid PDC.tv account. Enter your email and password in add-on settings."
+msgstr "Voor deze video is een gratis PDC.tv-account vereist. Vul uw e-mailadres en wachtwoord in bij de add-on-instellingen."
+
+msgctxt "#30201"
+msgid "This video requires a paid PDCTV account."
+msgstr "Voor deze video is een betaald PDCTV-account vereist."
+
+msgctxt "#30202"
+msgid "This broadcast is not available in your country (geoblocked)."
+msgstr "Deze uitzending is niet beschikbaar in uw land (geoblokkade)."
+
+msgctxt "#30203"
+msgid "Concurrent stream limit reached (PDCTV allows watching on 1 device at a time)."
+msgstr "Limiet voor gelijktijdige streams bereikt (PDCTV staat 1 apparaat tegelijk toe)."
+
+msgctxt "#30204"
+msgid "This PDC.tv account has been blocked."
+msgstr "Dit PDC.tv-account is geblokkeerd."
+
+msgctxt "#30205"
+msgid "Video is currently unavailable (%s)."
+msgstr "Video is momenteel niet beschikbaar (%s)."
+
+msgctxt "#30206"
+msgid "Sign-in failed: %s"
+msgstr "Inloggen mislukt: %s"
+
+msgctxt "#30207"
+msgid "Network or API error: %s"
+msgstr "Netwerk- of API-fout: %s"
+
+msgctxt "#30208"
+msgid "Saved login session has been cleared."
+msgstr "Opgeslagen inlogsessie is gewist."
+
+msgctxt "#30209"
+msgid "Account: %s[CR]Status: %s[CR]Entitlements: %s"
+msgstr "Account: %s[CR]Status: %s[CR]Rechten: %s"
+
+msgctxt "#30210"
+msgid "Open add-on settings to sign in?"
+msgstr "Add-on-instellingen openen om in te loggen?"
+
+msgctxt "#30211"
+msgid "This broadcast is scheduled for %s."
+msgstr "Deze uitzending staat gepland voor %s."
+
+msgctxt "#30212"
+msgid "Account Settings"
+msgstr "Accountinstellingen"
+
+msgctxt "#30213"
+msgid "Signed in"
+msgstr "Ingelogd"
+
+msgctxt "#30214"
+msgid "Signed in: %s (%s / %s)"
+msgstr "Ingelogd: %s (%s / %s)"
+
+msgctxt "#30215"
+msgid "Enter your email and password first."
+msgstr "Vul eerst uw e-mailadres en wachtwoord in."

@@ -1,0 +1,97 @@
+<div align="center">
+
+<img src="kodi/plugin.video.tv.pdc/icon.png" alt="PDC.tv for Kodi" width="120" height="120" />
+
+# PDC.tv for Kodi
+
+**Step up to the oche from the comfort of your couch.**  
+The ultimate unofficial PDC.tv video add-on for Kodi 19 (Matrix) and newer.
+
+[![Kodi](https://img.shields.io/badge/Kodi-19%2B%20(Matrix%20%7C%20Nexus%20%7C%20Omega)-17B2E7?style=flat-square&logo=kodi&logoColor=white)](https://kodi.tv/)
+[![Python](https://img.shields.io/badge/Python-3.x-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
+[![License](https://img.shields.io/badge/License-GPL--3.0--only-blue?style=flat-square)](LICENSE)
+[![GitHub release](https://img.shields.io/github/v/release/IDzOR/plugin.video.tv.pdc?style=flat-square&color=f0b90b)](../../releases)
+
+**English** · [Čeština](docs/README.cs.md) · [Slovenčina](docs/README.sk.md) · [Deutsch](docs/README.de.md) · [Nederlands](docs/README.nl.md)
+
+[Installation](#quick-installation) • [Features](#why-its-a-game-changer) • [Catalogue](#content-tiers-at-a-glance) • [Support](#support-the-project) • [Disclaimer](#privacy-disclaimer--licence)
+
+</div>
+
+---
+
+![PDC.tv for Kodi Banner](kodi/plugin.video.tv.pdc/fanart.jpg)
+
+Built for die-hard darts fans who demand native performance without browser bloat, **PDC.tv for Kodi** brings razor-sharp live action, massive archives, and seamless playback straight to the biggest screen in your house. Engineered with a lightweight Python architecture, direct API communication, and full HLS adaptive streaming support (with optional `InputStream Adaptive` integration), it turns your media center into a front-row seat at Ally Pally.
+
+> **Compatibility Note:** Built to standard Kodi 19+ specifications. Not every hardware device or custom Kodi fork has been tested.
+
+## Why It’s a Game-Changer
+
+* **Live Action & Full Broadcast Schedule:** Never miss a walk-on or a sudden-death leg. Browse live streams and upcoming events complete with clear access badges.
+* **Massive 8,600+ Video Archive:** Dive deep into darts history. Explore thousands of matches, highlights, interviews, and nine-dart finishes sorted by category, player, year, or instant search.
+* **Smart Access Filtering:** Instantly filter content by **All**, **Free**, **Freemium**, or **PDCTV**. Customize badge visibility to your liking—display them as crisp color-coded tags, compact markers, or turn them off completely for a clean UI.
+* **Pro-Grade Stream Control:** Lock in your preferred video resolution or let Auto mode handle the heavy lifting. Inspect underlying stream metadata directly in Kodi’s on-screen **Info** panel *(in Auto mode, the displayed profile reflects the highest tier in the HLS manifest rather than a real-time bitrate readout)*.
+
+## Content Tiers at a Glance
+
+| Badge | Account Required | VOD Catalogue | What You Get |
+| :--- | :--- | ---: | :--- |
+| `[FREE]` *(green)* | None | 197 | Selected free clips and live streams |
+| `[FREEMIUM]` *(blue)* | Free account | 6,730 | Match highlights, player interviews, and iconic nine-dart legs |
+| `[PDCTV]` *(gold)* | Paid subscription | 1,755 | Full live broadcasts and complete match replays *(subject to your regional rights)* |
+
+<sub>*Catalogue snapshot from 11 December 2026. Counts reflect individual label tags rather than cumulative totals (catalogue reported 8,683 total items). Availability and counts are subject to change by PDC.tv.*</sub>
+
+## Quick Installation
+
+1. **Download the Add-on:** Grab the latest `plugin.video.tv.pdc-0.2.2.zip` from the [**Releases**](../../releases) tab.  
+   *(Do not use GitHub's automatic "Source code" ZIP—Kodi will reject it.)*
+2. **Install in Kodi:** Open Kodi and navigate to **Add-ons → Install from zip file**, then select the downloaded archive. Enable **Unknown sources** in Kodi settings if prompted.
+3. **Sign In & Watch:** Start watching **Free** content immediately without an account. To unlock your Freemium or paid PDCTV library, open the add-on settings, enter your credentials, and select **Sign in**.
+
+## Support the Project
+
+Love watching darts on Kodi? Development, testing, and maintenance take countless hours (and plenty of coffee). If this add-on makes your match nights better, consider backing the project:
+
+<p align="left">
+  <a href="https://github.com/sponsors/IDzOR">
+    <img src="https://img.shields.io/badge/Sponsor-%E2%9D%A4%20IDzOR-ea4aaa?style=for-the-badge&logo=github" alt="Sponsor IDzOR on GitHub" />
+  </a>
+  &nbsp;
+  <a href="https://buymeacoffee.com/idzor">
+    <img src="https://img.shields.io/badge/Buy%20Me%20a%20Coffee-idzor-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black" alt="Buy Me a Coffee" />
+  </a>
+</p>
+
+<sub>*Donations support open-source add-on development only and do not grant access to paid PDC.tv streams.*</sub>
+
+## Troubleshooting & Bug Reports
+
+Spotted a bug or a weird playback glitch? Open an [**Issue**](../../issues) in this repository and include:
+
+* Your Kodi version and hardware/OS platform.
+* Clear steps to reproduce the issue.
+* **Security first:** Always strip out email addresses, passwords, session tokens, and signed playback URLs from debug logs and screenshots before posting.
+
+## Privacy, Disclaimer & Licence
+
+* **Unofficial Add-on:** This project is an independent, community-built add-on and is neither affiliated with nor endorsed by the Professional Darts Corporation.
+* **Direct & Transparent:** The add-on communicates directly with official PDC.tv endpoints without intermediate proxies. It strictly respects server-side authentication, subscription tiers, and geo-restrictions. Your credentials are stored exclusively inside your local Kodi profile. Please review the [PDC.tv Terms and Conditions](https://tv.pdc.tv/terms-and-conditions).
+* **Open Source:** The codebase is licensed under [GPL-3.0-only](LICENSE). This license applies strictly to the add-on code and does not cover PDC.tv streams, trademarks, or third-party artwork.
+
+<details>
+<summary><strong>🛠️ Build & Test From Source (For Developers)</strong></summary>
+
+<br />
+
+From the repository root, run the unit test suite and package the installable Kodi ZIP:
+
+```bash
+python3 -m unittest discover -s tests -v
+python3 runs/build_kodi_zip.py
+```
+
+The ready-to-install Kodi archive will be generated inside the `dist/` directory.
+
+</details>

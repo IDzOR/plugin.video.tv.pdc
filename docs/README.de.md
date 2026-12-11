@@ -35,11 +35,11 @@ Das inoffizielle PDC.tv-Video-Add-on für Kodi 19 (Matrix) und neuer.
 
 ## Zugriffsstufen im Überblick
 
-| Kennzeichen | Benötigtes&nbsp;Konto | Videos&nbsp;im&nbsp;Archiv | Was&nbsp;du&nbsp;bekommst |
+| Kennzeichen | Benötigtes&nbsp;Konto | Videos&nbsp;im&nbsp;Archiv | Was du bekommst |
 | :--- | :--- | ---: | :--- |
-| `[FREE]`&nbsp;*(grün)* | Kein&nbsp;Konto | 197 | Ausgewählte&nbsp;kostenlose&nbsp;Clips<br>und&nbsp;Livestreams |
-| `[FREEMIUM]`&nbsp;*(blau)* | Kostenloses&nbsp;Konto | 6.730 | Match-Highlights,&nbsp;Spielerinterviews<br>und&nbsp;legendäre&nbsp;Neun-Darter |
-| `[PREMIUM]`&nbsp;*(gold)* | Kostenpflichtiges&nbsp;Abo | 1.755 | Komplette&nbsp;Liveübertragungen<br>und&nbsp;vollständige&nbsp;Match-Aufzeichnungen<br>*(abhängig&nbsp;von&nbsp;den&nbsp;regionalen*<br>*Übertragungsrechten)* |
+| `[FREE]`&nbsp;*(grün)* | Kein&nbsp;Konto | 197 | Ausgewählte kostenlose Clips und Livestreams |
+| `[FREEMIUM]`&nbsp;*(blau)* | Kostenloses&nbsp;Konto | 6.730 | Match-Highlights, Spielerinterviews und legendäre Neun-Darter |
+| `[PREMIUM]`&nbsp;*(gold)* | Kostenpflichtiges&nbsp;Abo | 1.755 | Komplette Liveübertragungen und vollständige Match-Aufzeichnungen *(abhängig von den regionalen Übertragungsrechten)* |
 
 <sub>*Katalogstand: 11. Dezember 2026. Die Zahlen gelten je Kennzeichen und sind nicht kumulativ (der Katalog meldete insgesamt 8.683 Einträge). Verfügbarkeit und Anzahl können sich bei PDC.tv ändern.*</sub>
 

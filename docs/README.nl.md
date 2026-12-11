@@ -35,11 +35,11 @@ De onofficiële PDC.tv-video-add-on voor Kodi 19 (Matrix) en hoger.
 
 ## Toegangsniveaus in één oogopslag
 
-| Label | Vereist&nbsp;account | Video's&nbsp;in&nbsp;het&nbsp;archief | Wat&nbsp;je&nbsp;krijgt |
+| Label | Vereist&nbsp;account | Video's&nbsp;in&nbsp;het&nbsp;archief | Wat je krijgt |
 | :--- | :--- | ---: | :--- |
-| `[FREE]`&nbsp;*(groen)* | Geen&nbsp;account | 197 | Geselecteerde&nbsp;gratis&nbsp;clips<br>en&nbsp;livestreams |
-| `[FREEMIUM]`&nbsp;*(blauw)* | Gratis&nbsp;account | 6.730 | Wedstrijdhoogtepunten,&nbsp;spelersinterviews<br>en&nbsp;iconische&nbsp;negendarters |
-| `[PREMIUM]`&nbsp;*(goud)* | Betaald&nbsp;abonnement | 1.755 | Volledige&nbsp;live-uitzendingen<br>en&nbsp;complete&nbsp;wedstrijdherhalingen<br>*(afhankelijk&nbsp;van&nbsp;de&nbsp;uitzendrechten*<br>*in&nbsp;je&nbsp;regio)* |
+| `[FREE]`&nbsp;*(groen)* | Geen&nbsp;account | 197 | Geselecteerde gratis clips en livestreams |
+| `[FREEMIUM]`&nbsp;*(blauw)* | Gratis&nbsp;account | 6.730 | Wedstrijdhoogtepunten, spelersinterviews en iconische negendarters |
+| `[PREMIUM]`&nbsp;*(goud)* | Betaald&nbsp;abonnement | 1.755 | Volledige live-uitzendingen en complete wedstrijdherhalingen *(afhankelijk van de uitzendrechten in je regio)* |
 
 <sub>*Stand van de catalogus op 11 december 2026. De aantallen gelden per label en zijn niet cumulatief (de catalogus meldde in totaal 8.683 items). Beschikbaarheid en aantallen kunnen door PDC.tv worden gewijzigd.*</sub>
 

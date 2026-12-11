@@ -35,11 +35,11 @@ Neoficiálny video doplnok PDC.tv pre Kodi 19 (Matrix) a novšie.
 
 ## Úrovne prístupu v skratke
 
-| Štítok | Potrebný&nbsp;účet | Videá&nbsp;v&nbsp;archíve | Čo&nbsp;získate |
+| Štítok | Potrebný&nbsp;účet | Videá&nbsp;v&nbsp;archíve | Čo získate |
 | :--- | :--- | ---: | :--- |
-| `[FREE]`&nbsp;*(zelený)* | Bez&nbsp;účtu | 197 | Vybrané&nbsp;bezplatné&nbsp;ukážky<br>a&nbsp;živé&nbsp;prenosy |
-| `[FREEMIUM]`&nbsp;*(modrý)* | Bezplatný&nbsp;účet | 6&nbsp;730 | Zostrihy&nbsp;zápasov,&nbsp;rozhovory&nbsp;s&nbsp;hráčmi<br>a&nbsp;slávne&nbsp;deväťšípkové&nbsp;legy |
-| `[PREMIUM]`&nbsp;*(zlatý)* | Platené&nbsp;predplatné | 1&nbsp;755 | Kompletné&nbsp;živé&nbsp;prenosy<br>a&nbsp;celé&nbsp;záznamy&nbsp;zápasov<br>*(podľa&nbsp;vysielacích&nbsp;práv&nbsp;vo&nbsp;vašej&nbsp;krajine)* |
+| `[FREE]`&nbsp;*(zelený)* | Bez&nbsp;účtu | 197 | Vybrané bezplatné ukážky a živé prenosy |
+| `[FREEMIUM]`&nbsp;*(modrý)* | Bezplatný&nbsp;účet | 6&nbsp;730 | Zostrihy zápasov, rozhovory s hráčmi a slávne deväťšípkové legy |
+| `[PREMIUM]`&nbsp;*(zlatý)* | Platené&nbsp;predplatné | 1&nbsp;755 | Kompletné živé prenosy a celé záznamy zápasov *(podľa vysielacích práv vo vašej krajine)* |
 
 <sub>*Stav katalógu k 11. 12. 2026. Počty platia pre jednotlivé štítky, nie sú kumulatívne (katalóg hlásil celkom 8 683 položiek). Dostupnosť aj počty sa môžu na strane PDC.tv meniť.*</sub>
 

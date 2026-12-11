@@ -35,11 +35,11 @@ Built for die-hard darts fans who demand native performance without browser bloa
 
 ## Content Tiers at a Glance
 
-| Badge | Account&nbsp;Required | VOD&nbsp;Catalogue | What&nbsp;You&nbsp;Get |
+| Badge | Account&nbsp;Required | VOD&nbsp;Catalogue | What You Get |
 | :--- | :--- | ---: | :--- |
-| `[FREE]`&nbsp;*(green)* | None | 197 | Selected&nbsp;free&nbsp;clips<br>and&nbsp;live&nbsp;streams |
-| `[FREEMIUM]`&nbsp;*(blue)* | Free&nbsp;account | 6,730 | Match&nbsp;highlights,&nbsp;player&nbsp;interviews,<br>and&nbsp;iconic&nbsp;nine-dart&nbsp;legs |
-| `[PREMIUM]`&nbsp;*(gold)* | Paid&nbsp;subscription | 1,755 | Full&nbsp;live&nbsp;broadcasts<br>and&nbsp;complete&nbsp;match&nbsp;replays<br>*(subject&nbsp;to&nbsp;your&nbsp;regional&nbsp;rights)* |
+| `[FREE]`&nbsp;*(green)* | None | 197 | Selected free clips and live streams |
+| `[FREEMIUM]`&nbsp;*(blue)* | Free&nbsp;account | 6,730 | Match highlights, player interviews, and iconic nine-dart legs |
+| `[PREMIUM]`&nbsp;*(gold)* | Paid&nbsp;subscription | 1,755 | Full live broadcasts and complete match replays *(subject to your regional rights)* |
 
 <sub>*Catalogue snapshot from 11 December 2026. Counts reflect individual label tags rather than cumulative totals (catalogue reported 8,683 total items). Availability and counts are subject to change by PDC.tv.*</sub>
 

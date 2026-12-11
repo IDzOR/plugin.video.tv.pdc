@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="../kodi/plugin.video.tv.pdc/icon.png" alt="PDC.tv voor Kodi" width="120" height="120" />
+<img src="../icon.png" alt="PDC.tv voor Kodi" width="120" height="120" />
 
 # PDC.tv voor Kodi
 
@@ -20,7 +20,7 @@ De onofficiële PDC.tv-video-add-on voor Kodi 19 (Matrix) en hoger.
 
 ---
 
-![PDC.tv voor Kodi banner](../kodi/plugin.video.tv.pdc/fanart.jpg)
+![PDC.tv voor Kodi banner](../fanart.jpg)
 
 **PDC.tv voor Kodi** is gemaakt voor echte dartsfans die native weergave willen zonder overbodige browserrompslomp. De add-on brengt haarscherpe live-actie, enorme archieven en soepele weergave rechtstreeks naar het grootste scherm in huis. Hij is licht, geschreven in Python, praat rechtstreeks met de PDC.tv-API en ondersteunt adaptieve HLS volledig (met optioneel `InputStream Adaptive`). Zo wordt je mediacenter een plek op de eerste rij in Ally Pally.
 
@@ -45,7 +45,7 @@ De onofficiële PDC.tv-video-add-on voor Kodi 19 (Matrix) en hoger.
 
 ## Snelle installatie
 
-1. **Download de add-on:** Haal de nieuwste `plugin.video.tv.pdc-0.2.3.zip` op onder [**Releases**](../../../releases).  
+1. **Download de add-on:** Haal de nieuwste `plugin.video.tv.pdc-0.2.4.zip` op onder [**Releases**](../../../releases).  
    *(Gebruik niet het automatische „Source code“-ZIP-bestand van GitHub – Kodi weigert dat.)*
 2. **Installeer in Kodi:** Open **Add-ons → Installeren vanuit zipbestand** en kies het gedownloade archief. Sta **Onbekende bronnen** toe in de Kodi-instellingen als daarom wordt gevraagd.
 3. **Meld je aan en kijk:** **Free**-inhoud kun je meteen zonder account bekijken. Voor Freemium of de betaalde Premium-bibliotheek open je de instellingen van de add-on, vul je je gegevens in en kies je **Aanmelden**.
@@ -86,7 +86,7 @@ Een fout of vreemd afspeelgedrag gezien? Open een [**Issue**](../../../issues) i
 
 <br />
 
-Voer vanuit de hoofdmap van de repository de unittests uit en bouw het installeerbare Kodi-ZIP-bestand:
+De branch `main` bevat alleen de installeerbare add-on. Broncode, tests en buildscripts staan in de branch [`dev`](../../../tree/dev). Voer vanuit de hoofdmap daarvan de unittests uit en bouw het installeerbare Kodi-ZIP-bestand:
 
 ```bash
 python3 -m unittest discover -s tests -v

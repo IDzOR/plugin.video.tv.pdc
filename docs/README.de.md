@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="../kodi/plugin.video.tv.pdc/icon.png" alt="PDC.tv für Kodi" width="120" height="120" />
+<img src="../icon.png" alt="PDC.tv für Kodi" width="120" height="120" />
 
 # PDC.tv für Kodi
 
@@ -20,7 +20,7 @@ Das inoffizielle PDC.tv-Video-Add-on für Kodi 19 (Matrix) und neuer.
 
 ---
 
-![PDC.tv für Kodi Banner](../kodi/plugin.video.tv.pdc/fanart.jpg)
+![PDC.tv für Kodi Banner](../fanart.jpg)
 
 **PDC.tv für Kodi** ist für eingefleischte Dartsfans gemacht, die native Wiedergabe ohne Browser-Ballast wollen. Das Add-on bringt gestochen scharfe Live-Action, riesige Archive und flüssige Wiedergabe direkt auf den größten Bildschirm im Haus. Es ist schlank in Python geschrieben, spricht direkt mit der PDC.tv-API und unterstützt adaptives HLS vollständig (optional mit `InputStream Adaptive`). So wird dein Mediacenter zum Platz in der ersten Reihe im Ally Pally.
 
@@ -45,7 +45,7 @@ Das inoffizielle PDC.tv-Video-Add-on für Kodi 19 (Matrix) und neuer.
 
 ## Schnellinstallation
 
-1. **Add-on herunterladen:** Lade die neueste `plugin.video.tv.pdc-0.2.3.zip` unter [**Releases**](../../../releases) herunter.  
+1. **Add-on herunterladen:** Lade die neueste `plugin.video.tv.pdc-0.2.4.zip` unter [**Releases**](../../../releases) herunter.  
    *(Verwende nicht das automatisch erzeugte „Source code“-ZIP von GitHub – Kodi lehnt es ab.)*
 2. **In Kodi installieren:** Öffne **Add-ons → Aus ZIP-Datei installieren** und wähle das heruntergeladene Archiv. Aktiviere **Unbekannte Quellen** in den Kodi-Einstellungen, falls danach gefragt wird.
 3. **Anmelden und schauen:** **Free**-Inhalte kannst du sofort ohne Konto ansehen. Für Freemium oder die kostenpflichtige Premium-Bibliothek öffnest du die Add-on-Einstellungen, gibst deine Zugangsdaten ein und wählst **Anmelden**.
@@ -86,7 +86,7 @@ Fehler oder seltsames Wiedergabeverhalten entdeckt? Eröffne in diesem Repositor
 
 <br />
 
-Führe im Stammverzeichnis des Repositorys die Unit-Tests aus und baue das installierbare Kodi-ZIP:
+Der Branch `main` enthält nur das installierbare Add-on. Quellcode, Tests und Build-Skripte liegen im Branch [`dev`](../../../tree/dev). Führe in dessen Stammverzeichnis die Unit-Tests aus und baue das installierbare Kodi-ZIP:
 
 ```bash
 python3 -m unittest discover -s tests -v

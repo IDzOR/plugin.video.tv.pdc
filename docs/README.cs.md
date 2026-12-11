@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="../kodi/plugin.video.tv.pdc/icon.png" alt="PDC.tv pro Kodi" width="120" height="120" />
+<img src="../icon.png" alt="PDC.tv pro Kodi" width="120" height="120" />
 
 # PDC.tv pro Kodi
 
@@ -20,7 +20,7 @@ Neoficiální video doplněk PDC.tv pro Kodi 19 (Matrix) a novější.
 
 ---
 
-![Banner PDC.tv pro Kodi](../kodi/plugin.video.tv.pdc/fanart.jpg)
+![Banner PDC.tv pro Kodi](../fanart.jpg)
 
 **PDC.tv pro Kodi** je určený pro skalní fanoušky šipek, kteří chtějí nativní přehrávání bez zbytečností prohlížeče. Přináší ostré živé přenosy, rozsáhlý archiv a plynulé přehrávání přímo na největší obrazovku v domě. Doplněk je lehký, napsaný v Pythonu, komunikuje přímo s API PDC.tv a plně podporuje adaptivní HLS (s volitelným doplňkem `InputStream Adaptive`). Z obýváku tak uděláte místo v první řadě v Ally Pally.
 
@@ -45,7 +45,7 @@ Neoficiální video doplněk PDC.tv pro Kodi 19 (Matrix) a novější.
 
 ## Rychlá instalace
 
-1. **Stáhněte doplněk:** V sekci [**Releases**](../../../releases) stáhněte nejnovější `plugin.video.tv.pdc-0.2.3.zip`.  
+1. **Stáhněte doplněk:** V sekci [**Releases**](../../../releases) stáhněte nejnovější `plugin.video.tv.pdc-0.2.4.zip`.  
    *(Nepoužívejte automatický archiv „Source code“ z GitHubu – Kodi ho odmítne.)*
 2. **Nainstalujte v Kodi:** Otevřete **Doplňky → Instalovat ze souboru ZIP** a vyberte stažený archiv. Pokud vás Kodi vyzve, povolte v nastavení **Neznámé zdroje**.
 3. **Přihlaste se a sledujte:** Obsah **Free** můžete sledovat hned a bez účtu. Pro Freemium nebo placenou knihovnu Premium otevřete nastavení doplňku, zadejte své přihlašovací údaje a zvolte **Přihlásit se**.
@@ -86,7 +86,7 @@ Narazili jste na chybu nebo podivné chování přehrávání? Založte v tomto 
 
 <br />
 
-V kořeni repozitáře spusťte testy a sestavte instalační ZIP pro Kodi:
+Větev `main` obsahuje jen instalovatelný doplněk. Zdrojový kód, testy a skripty pro sestavení jsou ve větvi [`dev`](../../../tree/dev). V jejím kořeni spusťte testy a sestavte instalační ZIP pro Kodi:
 
 ```bash
 python3 -m unittest discover -s tests -v

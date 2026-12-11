@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<addon id="plugin.video.tv.pdc" name="PDC.tv" version="0.2.3" provider-name="IDzOR">
+<addon id="plugin.video.tv.pdc" name="PDC.tv" version="0.2.4" provider-name="IDzOR">
     <requires>
         <import addon="xbmc.python" version="3.0.0"/>
         <import addon="inputstream.adaptive" optional="true"/>
@@ -27,7 +27,10 @@
         <platform>all</platform>
         <license>GPL-3.0-only</license>
         <website>https://www.pdc.tv/videos</website>
-        <news>v0.2.3 (2026-12-11)
+        <news>v0.2.4 (2026-12-11)
+- Packaging only: the add-on is now published in the XBMC-Kodi CZ/SK repository with automatic updates. No functional changes.
+
+v0.2.3 (2026-12-11)
 - Your password is no longer stored: it is used once to sign in, then removed from the settings. A session token keeps you signed in.
 - New default access filter "By my account" shows only what your account can play.
 - Videos you cannot play yet show a short explanation instead of Kodi's "Playback failed" message.

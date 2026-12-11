@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="kodi/plugin.video.tv.pdc/icon.png" alt="PDC.tv for Kodi" width="120" height="120" />
+<img src="icon.png" alt="PDC.tv for Kodi" width="120" height="120" />
 
 # PDC.tv for Kodi
 
@@ -20,7 +20,7 @@ An unofficial PDC.tv video add-on for Kodi 19 (Matrix) and newer.
 
 ---
 
-![PDC.tv for Kodi Banner](kodi/plugin.video.tv.pdc/fanart.jpg)
+![PDC.tv for Kodi Banner](fanart.jpg)
 
 Built for die-hard darts fans who demand native performance without browser bloat, **PDC.tv for Kodi** brings razor-sharp live action, massive archives, and seamless playback straight to the biggest screen in your house. Engineered with a lightweight Python architecture, direct API communication, and full HLS adaptive streaming support (with optional `InputStream Adaptive` integration), it turns your media center into a front-row seat at Ally Pally.
 
@@ -45,7 +45,7 @@ Built for die-hard darts fans who demand native performance without browser bloa
 
 ## Quick Installation
 
-1. **Download the Add-on:** Grab the latest `plugin.video.tv.pdc-0.2.3.zip` from the [**Releases**](../../releases) tab.  
+1. **Download the Add-on:** Grab the latest `plugin.video.tv.pdc-0.2.4.zip` from the [**Releases**](../../releases) tab.  
    *(Do not use GitHub's automatic "Source code" ZIP—Kodi will reject it.)*
 2. **Install in Kodi:** Open Kodi and navigate to **Add-ons → Install from zip file**, then select the downloaded archive. Enable **Unknown sources** in Kodi settings if prompted.
 3. **Sign In & Watch:** Start watching **Free** content immediately without an account. To unlock your Freemium or paid Premium library, open the add-on settings, enter your credentials, and select **Sign in**.
@@ -86,7 +86,7 @@ Spotted a bug or a weird playback glitch? Open an [**Issue**](../../issues) in t
 
 <br />
 
-From the repository root, run the unit test suite and package the installable Kodi ZIP:
+The `main` branch contains only the installable add-on. Source code, tests and build scripts live in the [`dev`](../../tree/dev) branch. From its root, run the unit test suite and package the installable Kodi ZIP:
 
 ```bash
 python3 -m unittest discover -s tests -v

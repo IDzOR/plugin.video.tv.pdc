@@ -60,7 +60,7 @@ Love watching darts on Kodi? Development, testing, and maintenance take countles
   </a>
   &nbsp;
   <a href="https://buymeacoffee.com/idzor">
-    <img src="https://img.shields.io/badge/Buy%20Me%20a%20Coffee-idzor-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black" alt="Buy Me a Coffee" />
+    <img src="https://img.shields.io/badge/Buy%20Me%20a%20Coffee-idzor-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=white" alt="Buy Me a Coffee" />
   </a>
 </p>
 

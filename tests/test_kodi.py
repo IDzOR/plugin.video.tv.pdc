@@ -211,7 +211,9 @@ class TestKodiMetadataAndLocalization(unittest.TestCase):
         py_compile.compile(os.path.join(KODI_DIR, 'service.py'), doraise=True)
         addon_root = ET.parse(os.path.join(KODI_DIR, 'addon.xml')).getroot()
         self.assertEqual(addon_root.attrib['id'], ADDON_ID)
-        self.assertEqual(addon_root.attrib['name'], 'PDC.tv')
+        self.assertEqual(addon_root.attrib['name'], 'PDC.tv (Unofficial)')
+        from pdc_core import compat as _compat
+        self.assertIn('/%s ' % addon_root.attrib['version'], _compat.DEFAULT_UA)  # honest UA tracks the release
         self.assertTrue(os.path.isfile(os.path.join(KODI_DIR, 'icon.png')))
         self.assertTrue(os.path.isfile(os.path.join(KODI_DIR, 'fanart.jpg')))
 
@@ -416,6 +418,7 @@ class TestKodiRoutesAndPlayback(unittest.TestCase):
             self.assertTrue(os.path.isfile(sess_file))
             self.assertTrue(any('okuser@example.com' in msg and 'Freemium' in msg for _, msg, _ in stub.notifications))
             self.assertIn('Container.Refresh', stub.builtins)
+            self.assertEqual(stub.settings['password'], '')
 
             # Active signin.lock prevents duplicate auth/notification in service.py
             lock_file = os.path.join(self.tmpdir, 'signin.lock')
@@ -455,6 +458,7 @@ class TestKodiRoutesAndPlayback(unittest.TestCase):
             mod.run(['plugin://plugin.video.tv.pdc/', '1', '?action=sign_in'], client=client)
             self.assertFalse(os.path.isfile(sess_file))
             self.assertTrue(any('Incorrect username or password' in msg for _, msg, _ in stub.notifications))
+            self.assertEqual(stub.settings['password'], '')
 
             stub.settings['password'] = 'goodpass'
             stub.notifications.clear()
@@ -464,6 +468,8 @@ class TestKodiRoutesAndPlayback(unittest.TestCase):
             self.assertFalse(os.path.isfile(lock_file))
             self.assertTrue(any('darts@example.com' in msg and 'Freemium' in msg for _, msg, _ in stub.notifications))
             self.assertIn('Container.Refresh', stub.builtins)
+            # Password is never kept after sign-in (PDC.tv terms 2.8.5); the token session stays
+            self.assertEqual(stub.settings['password'], '')
 
             # Emoji/pictograph sanitization (prevents Kodi UTF-16 [COLOR] bleed and box glyphs)
             self.assertEqual(
@@ -479,6 +485,88 @@ class TestKodiRoutesAndPlayback(unittest.TestCase):
             stub.input_return = 'Littler'
             mod.run(['plugin://plugin.video.tv.pdc/', '1', '?action=search_new'], client=client)
             self.assertTrue(any('query=Littler' in b for b in stub.builtins))
+        finally:
+            stub.uninstall()
+
+    def test_password_not_stored_and_token_session_lifecycle(self):
+        from pdc_core import PdcAuthError
+        client = self._make_fake_client()
+        logins = []
+
+        def fake_login(email, password, force_login=False):
+            logins.append(password)
+            if password != 'goodpass':
+                raise PdcAuthError('Incorrect username or password')
+            client._session = {
+                'email_hash': mod_hash(email), 'id_token': 'tok', 'id_token_exp': 9999999999,
+                'refresh_token': 'ref', 'sub': 'u1', 'entitlements': [], 'entitlements_checked_at': 9999999999,
+            }
+            return dict(client._session)
+        from pdc_core import hash_email as mod_hash
+        client.ensure_logged_in = fake_login
+        stub = KodiRuntimeStub(self.tmpdir, settings={'email': 'fan@example.com', 'password': 'goodpass'})
+        stub.install()
+        try:
+            mod = stub.load_default_module()
+            sess_file = os.path.join(self.tmpdir, 'session.json')
+
+            # Migration from <=0.2.2: stored password is consumed on first start and removed
+            mod.run(['plugin://plugin.video.tv.pdc/', '1', ''], client=client)
+            self.assertEqual(stub.settings['password'], '')
+            self.assertTrue(os.path.isfile(sess_file))
+            self.assertIn('Unpaid account', stub.directory_items[7][1].label)
+            with open(sess_file, encoding='utf-8') as fh:
+                self.assertNotIn('goodpass', fh.read())
+
+            # Later starts: no password in settings, session restored from token (no SRP login)
+            n_logins = len(logins)
+            stub.directory_items.clear()
+            mod.run(['plugin://plugin.video.tv.pdc/', '1', ''], client=client)
+            self.assertEqual(len(logins), n_logins)
+            self.assertTrue(os.path.isfile(sess_file))
+            self.assertIn('Unpaid account', stub.directory_items[7][1].label)
+
+            # Service: the password field being emptied after sign-in is NOT a sign-out
+            svc_spec = importlib.util.spec_from_file_location('pdc_kodi_service2', os.path.join(KODI_DIR, 'service.py'))
+            svc_mod = importlib.util.module_from_spec(svc_spec)
+            svc_spec.loader.exec_module(svc_mod)
+            mon = svc_mod.PdcSettingsMonitor(client_factory=lambda: client, sleep_ms=0)
+            stub.settings['password'] = 'goodpass'
+            stub.notifications.clear()
+            mon.onSettingsChanged()          # OK-save with a new password -> sign in, password dropped
+            self.assertEqual(stub.settings['password'], '')
+            self.assertTrue(os.path.isfile(sess_file))
+            mon.onSettingsChanged()          # Kodi callback caused by clearing the password
+            self.assertTrue(os.path.isfile(sess_file))
+            self.assertFalse(any('cleared' in msg for _, msg, _ in stub.notifications))
+
+            # Service start-up migration drops a leftover password when a session already exists
+            stub.settings['password'] = 'leftover'
+            svc_mod._migrate_stored_password()
+            self.assertEqual(stub.settings['password'], '')
+
+            # Switching to another email without a password signs the old account out
+            stub.settings['email'] = 'someone.else@example.com'
+            stub.notifications.clear()
+            mon.onSettingsChanged()
+            self.assertFalse(os.path.isfile(sess_file))
+            self.assertTrue(any('cleared' in msg for _, msg, _ in stub.notifications))
+
+            # Expired/revoked refresh token -> session dropped, guest mode, no password needed
+            stub.settings['email'] = 'fan@example.com'
+            client._session = {'email_hash': mod_hash('fan@example.com'), 'id_token': 'old', 'id_token_exp': 0,
+                               'refresh_token': 'revoked', 'sub': 'u1'}
+            with open(sess_file, 'w', encoding='utf-8') as fh:
+                json.dump(client._session, fh)
+
+            def refused(token, fallback_email=''):
+                raise PdcAuthError('Refresh Token has been revoked', code='NotAuthorizedException')
+            client.cognito.refresh_tokens = refused
+            stub.directory_items.clear()
+            mod.run(['plugin://plugin.video.tv.pdc/', '1', ''], client=client)
+            self.assertFalse(os.path.isfile(sess_file))
+            self.assertEqual(client.export_session(), {})
+            self.assertIn('not signed in', stub.directory_items[7][1].label)
         finally:
             stub.uninstall()
 

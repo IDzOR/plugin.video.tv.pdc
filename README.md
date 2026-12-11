@@ -5,7 +5,7 @@
 # PDC.tv for Kodi
 
 **Step up to the oche from the comfort of your couch.**  
-The ultimate unofficial PDC.tv video add-on for Kodi 19 (Matrix) and newer.
+An unofficial PDC.tv video add-on for Kodi 19 (Matrix) and newer.
 
 [![Kodi](https://img.shields.io/badge/Kodi-19%2B%20(Matrix%20%7C%20Nexus%20%7C%20Omega)-17B2E7?style=flat-square&logo=kodi&logoColor=white)](https://kodi.tv/)
 [![Python](https://img.shields.io/badge/Python-3.x-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
@@ -45,7 +45,7 @@ Built for die-hard darts fans who demand native performance without browser bloa
 
 ## Quick Installation
 
-1. **Download the Add-on:** Grab the latest `plugin.video.tv.pdc-0.2.2.zip` from the [**Releases**](../../releases) tab.  
+1. **Download the Add-on:** Grab the latest `plugin.video.tv.pdc-0.2.3.zip` from the [**Releases**](../../releases) tab.  
    *(Do not use GitHub's automatic "Source code" ZIP—Kodi will reject it.)*
 2. **Install in Kodi:** Open Kodi and navigate to **Add-ons → Install from zip file**, then select the downloaded archive. Enable **Unknown sources** in Kodi settings if prompted.
 3. **Sign In & Watch:** Start watching **Free** content immediately without an account. To unlock your Freemium or paid PDCTV library, open the add-on settings, enter your credentials, and select **Sign in**.
@@ -77,8 +77,9 @@ Spotted a bug or a weird playback glitch? Open an [**Issue**](../../issues) in t
 ## Privacy, Disclaimer & Licence
 
 * **Unofficial Add-on:** This project is an independent, community-built add-on and is neither affiliated with nor endorsed by the Professional Darts Corporation.
-* **Direct & Transparent:** The add-on communicates directly with official PDC.tv endpoints without intermediate proxies. It strictly respects server-side authentication, subscription tiers, and geo-restrictions. Your credentials are stored exclusively inside your local Kodi profile. Please review the [PDC.tv Terms and Conditions](https://tv.pdc.tv/terms-and-conditions).
+* **Direct & Transparent:** The add-on communicates directly with official PDC.tv endpoints without intermediate proxies. It strictly respects server-side authentication, subscription tiers, and geo-restrictions. Your password is used only to sign in and is never stored; the add-on keeps just a session token in your local Kodi profile. Please review the [PDC.tv Terms and Conditions](https://www.pdc.tv/terms-and-conditions).
 * **Open Source:** The codebase is licensed under [GPL-3.0-only](LICENSE). This license applies strictly to the add-on code and does not cover PDC.tv streams, trademarks, or third-party artwork.
+* **Legal Notice:** What the add-on does and does not do, and what remains your responsibility as a PDC.tv user: [Legal notice](docs/LEGAL.md).
 
 <details>
 <summary><strong>🛠️ Build & Test From Source (For Developers)</strong></summary>

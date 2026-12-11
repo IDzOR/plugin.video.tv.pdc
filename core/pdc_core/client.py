@@ -333,6 +333,39 @@ class PdcClient(object):
         self._session.pop('entitlements_checked_at', None)
         return dict(self._session)
 
+    def has_session_for(self, email):
+        """True when a stored session (with refresh token) belongs to this email."""
+        email = to_text(email or '').strip()
+        sess = self._session
+        return bool(
+            email
+            and sess.get('email_hash') == hash_email(email)
+            and (sess.get('refresh_token') or sess.get('id_token'))
+        )
+
+    def restore_session(self, email):
+        """Keep a stored session alive without a password (valid ID token or refresh token).
+
+        Raises PdcAuthError(code='SESSION_EXPIRED') when the user has to sign in again.
+        """
+        email = to_text(email or '').strip()
+        if not self.has_session_for(email):
+            raise PdcAuthError('Not signed in', code='SESSION_EXPIRED')
+        sess = self._session
+        if sess.get('id_token') and is_token_valid(sess.get('id_token_exp'), now_ts=self._time(), leeway=300):
+            return dict(sess)
+        if not sess.get('refresh_token'):
+            raise PdcAuthError('Session expired, please sign in again', code='SESSION_EXPIRED')
+        try:
+            refreshed = self.cognito.refresh_tokens(sess['refresh_token'], fallback_email=email)
+        except PdcAuthError as exc:
+            raise PdcAuthError(
+                'Session expired, please sign in again (%s)' % exc.message, code='SESSION_EXPIRED'
+            )
+        self._session.update(refreshed)
+        self._session['email_hash'] = hash_email(email)
+        return dict(self._session)
+
     def check_entitlements(self, force=False, cache_ttl=3600):
         """Query /v2/users/entitlements/{sub}. 404 => [] (free account)."""
         sub = self._session.get('sub')

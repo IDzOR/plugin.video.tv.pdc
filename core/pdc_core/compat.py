@@ -28,10 +28,8 @@ else:
     _urllib_quote_mod = _urllib_parse
     import html as _html_mod
 
-DEFAULT_UA = (
-    'Mozilla/5.0 (Windows NT 10.0; Win64; x64) '
-    'AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36'
-)
+# Identify honestly as an unofficial Kodi client (no browser impersonation).
+DEFAULT_UA = 'Kodi-PDCtv-addon/0.2.3 (unofficial; +https://github.com/IDzOR/plugin.video.tv.pdc)'
 
 _ISO_RE = re.compile(
     r'^(\d{4})-(\d{2})-(\d{2})(?:[T ](\d{2}):(\d{2})(?::(\d{2}))?(?:\.\d+)?)?(Z|[+-]\d{2}:?\d{2})?$'

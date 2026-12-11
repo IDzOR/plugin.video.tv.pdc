@@ -178,6 +178,26 @@ class TestCognitoAndSession(unittest.TestCase):
         self.assertEqual(sess2['refresh_token'], 'ref-1')
         self.assertEqual(len(calls), 3)
 
+        # 4. Password-less restore: valid token reused, expired token refreshed, other email rejected
+        self.assertTrue(client.has_session_for('U@example.com '))
+        self.assertFalse(client.has_session_for('other@example.com'))
+        self.assertEqual(client.restore_session('u@example.com')['id_token'], id_tok_2)
+        self.assertEqual(len(calls), 3)
+        now_box[0] = 29900
+        restored = client.restore_session('u@example.com')
+        self.assertEqual(restored['refresh_token'], 'ref-1')
+        self.assertEqual(len(calls), 4)
+        with self.assertRaises(PdcAuthError) as ctx:
+            client.restore_session('other@example.com')
+        self.assertEqual(ctx.exception.code, 'SESSION_EXPIRED')
+
+        # 5. Refresh token rejected by Cognito -> SESSION_EXPIRED (user must sign in again)
+        client._session['refresh_token'] = 'revoked'
+        client._session['id_token_exp'] = 0
+        with self.assertRaises(PdcAuthError) as ctx:
+            client.restore_session('u@example.com')
+        self.assertEqual(ctx.exception.code, 'SESSION_EXPIRED')
+
     def test_srp_bad_credentials_raises(self):
         def fail_http(method, url, headers=None, body=None, timeout=20):
             return 400, json.dumps({

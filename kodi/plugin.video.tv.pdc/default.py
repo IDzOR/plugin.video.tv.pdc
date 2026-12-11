@@ -267,19 +267,57 @@ class PdcKodiApp:
         password = self.addon.getSetting('password') or ''
         return email, password
 
-    def _ensure_session_quiet(self, check_entitlements=True):
-        """Refresh or log in when credentials exist; stay in guest mode otherwise."""
-        email, password = self._credentials()
-        if not email or not password:
-            if self.client.export_session():
-                self.client.clear_session()
-                self._save_session()
-            return
+    def _forget_password(self):
+        """PDC.tv terms (2.8.5) forbid storing the password in plain text: drop it after use."""
+        if self.addon.getSetting('password'):
+            self.addon.setSetting('password', '')
+
+    def _drop_session(self):
+        self.client.clear_session()
         try:
-            self.client.ensure_logged_in(email, password)
-            if check_entitlements:
-                self.client.check_entitlements()
+            if os.path.isfile(self.session_path):
+                os.remove(self.session_path)
+        except OSError:
+            pass
+
+    def _authenticate(self):
+        """Sign in with a freshly entered password, or keep the stored token session alive.
+
+        Returns the signed-in email, or '' in guest mode. Raises PdcAuthError/PdcApiError.
+        The password is never kept in settings after an attempt.
+        """
+        email, password = self._credentials()
+        if not email:
+            if self.client.export_session():
+                self._drop_session()
+            self._forget_password()
+            return ''
+        if password:
+            try:
+                self.client.ensure_logged_in(email, password)
+            finally:
+                self._forget_password()
             self._save_session()
+            return email
+        if not self.client.has_session_for(email):
+            if self.client.export_session():
+                self._drop_session()
+            return ''
+        try:
+            self.client.restore_session(email)
+        except PdcAuthError:
+            self._drop_session()
+            raise
+        self._save_session()
+        return email
+
+    def _ensure_session_quiet(self, check_entitlements=True):
+        """Refresh the token session (or finish a pending sign-in); stay in guest mode otherwise."""
+        try:
+            email = self._authenticate()
+            if email and check_entitlements:
+                self.client.check_entitlements()
+                self._save_session()
         except (PdcAuthError, PdcApiError) as exc:
             self.log('Quiet login/entitlements warning: %s' % exc)
 
@@ -832,12 +870,15 @@ class PdcKodiApp:
         playback_id = params.get('playback_id', '')
         media_type = params.get('media_type', 'video')
         title = params.get('title', '')
-        email, password = self._credentials()
+        try:
+            self._authenticate()
+        except PdcAuthError as exc:
+            # Expired/invalid session: tell the user, then continue as guest (Free content still plays).
+            self._notify_error(self.loc(30206) % exc.message)
+        except PdcApiError as exc:
+            self.log('Session refresh failed before playback: %s' % exc)
 
         try:
-            if email and password:
-                self.client.ensure_logged_in(email, password)
-                self._save_session()
             playback = self.client.resolve_playback(
                 video_id=video_id,
                 playback_id=playback_id,
@@ -971,18 +1012,15 @@ class PdcKodiApp:
                 self.client.ensure_logged_in(email, password, force_login=True)
                 ents = self.client.check_entitlements(force=True)
             except PdcAuthError as exc:
-                self.client.clear_session()
-                try:
-                    if os.path.isfile(self.session_path):
-                        os.remove(self.session_path)
-                except OSError:
-                    pass
+                self._drop_session()
                 self._notify_error(self.loc(30206) % exc.message)
                 xbmc.executebuiltin('Container.Refresh')
                 return
             except PdcApiError as exc:
                 self._notify_error(self.loc(30207) % exc.message)
                 return
+            finally:
+                self._forget_password()
 
             self._save_session()
             status_text, ents_text = self._account_status_parts(ents)
@@ -996,20 +1034,20 @@ class PdcKodiApp:
                 pass
 
     def route_account_status(self):
-        email, password = self._credentials()
-        if not email or not password:
-            if xbmcgui.Dialog().yesno(
-                self.loc(30212),
-                (self.loc(30209) % ('-', self.loc(30133), 'Free')) + '[CR][CR]' + self.loc(30210),
-            ):
-                self.addon.openSettings()
-            return
         try:
-            self.client.ensure_logged_in(email, password, force_login=False)
+            email = self._authenticate()
+            if not email:
+                if xbmcgui.Dialog().yesno(
+                    self.loc(30212),
+                    (self.loc(30209) % ('-', self.loc(30133), 'Free')) + '[CR][CR]' + self.loc(30210),
+                ):
+                    self.addon.openSettings()
+                return
             ents = self.client.check_entitlements(force=True)
             self._save_session()
         except PdcAuthError as exc:
             xbmcgui.Dialog().ok(self.addon_name, self.loc(30206) % exc.message)
+            xbmc.executebuiltin('Container.Refresh')
             return
         except PdcApiError as exc:
             xbmcgui.Dialog().ok(self.addon_name, self.loc(30207) % exc.message)

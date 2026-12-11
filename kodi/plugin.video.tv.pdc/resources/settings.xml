@@ -13,7 +13,7 @@
                         <heading>30010</heading>
                     </control>
                 </setting>
-                <setting id="password" type="string" label="30011" help="">
+                <setting id="password" type="string" label="30011" help="30216">
                     <level>0</level>
                     <default/>
                     <constraints>

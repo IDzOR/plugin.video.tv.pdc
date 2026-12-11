@@ -520,3 +520,7 @@ msgstr ""
 msgctxt "#30215"
 msgid "Enter your email and password first."
 msgstr ""
+
+msgctxt "#30216"
+msgid "Used only to sign in and never stored. You stay signed in until the session expires or you sign out."
+msgstr ""

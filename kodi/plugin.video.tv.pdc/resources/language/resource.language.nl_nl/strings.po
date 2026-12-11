@@ -520,3 +520,7 @@ msgstr "Ingelogd: %s (%s / %s)"
 msgctxt "#30215"
 msgid "Enter your email and password first."
 msgstr "Vul eerst uw e-mailadres en wachtwoord in."
+
+msgctxt "#30216"
+msgid "Used only to sign in and never stored. You stay signed in until the session expires or you sign out."
+msgstr "Wordt alleen gebruikt om aan te melden en wordt niet opgeslagen. Je blijft aangemeld tot de sessie verloopt of je afmeldt."

@@ -45,7 +45,7 @@ Neoficiálny video doplnok PDC.tv pre Kodi 19 (Matrix) a novšie.
 
 ## Rýchla inštalácia
 
-1. **Stiahnite doplnok:** V sekcii [**Releases**](../../../releases) stiahnite najnovší `plugin.video.tv.pdc-0.2.2.zip`.  
+1. **Stiahnite doplnok:** V sekcii [**Releases**](../../../releases) stiahnite najnovší `plugin.video.tv.pdc-0.2.3.zip`.  
    *(Nepoužívajte automatický archív „Source code“ z GitHubu – Kodi ho odmietne.)*
 2. **Nainštalujte v Kodi:** Otvorte **Doplnky → Inštalovať zo súboru ZIP** a vyberte stiahnutý archív. Ak vás Kodi vyzve, povoľte v nastaveniach **Neznáme zdroje**.
 3. **Prihláste sa a sledujte:** Obsah **Free** môžete sledovať hneď a bez účtu. Pre Freemium alebo platenú knižnicu PDCTV otvorte nastavenia doplnku, zadajte svoje prihlasovacie údaje a vyberte **Prihlásiť sa**.
@@ -77,8 +77,9 @@ Narazili ste na chybu alebo zvláštne správanie prehrávania? Vytvorte v tomto
 ## Súkromie, vyhlásenie a licencia
 
 * **Neoficiálny doplnok:** Ide o nezávislý komunitný projekt, ktorý nie je spojený s organizáciou Professional Darts Corporation ani ňou schválený.
-* **Priamo a transparentne:** Doplnok komunikuje priamo s oficiálnymi servermi PDC.tv bez sprostredkovateľov. Plne rešpektuje serverové overovanie, úrovne predplatného aj regionálne obmedzenia. Vaše prihlasovacie údaje sa ukladajú výhradne v lokálnom profile Kodi. Prečítajte si, prosím, [podmienky používania PDC.tv](https://tv.pdc.tv/terms-and-conditions).
+* **Priamo a transparentne:** Doplnok komunikuje priamo s oficiálnymi servermi PDC.tv bez sprostredkovateľov. Plne rešpektuje serverové overovanie, úrovne predplatného aj regionálne obmedzenia. Heslo slúži len na prihlásenie a neukladá sa; doplnok si v lokálnom profile Kodi ponecháva iba token relácie. Prečítajte si, prosím, [podmienky používania PDC.tv](https://www.pdc.tv/terms-and-conditions).
 * **Otvorený zdrojový kód:** Kód je pod licenciou [GPL-3.0-only](../LICENSE). Licencia sa vzťahuje iba na kód doplnku, nie na prenosy PDC.tv, ochranné známky ani grafiku tretích strán.
+* **Právne informácie:** Čo doplnok robí a nerobí a čo zostáva vašou zodpovednosťou ako používateľa PDC.tv: [Právne informácie (v angličtine)](LEGAL.md).
 
 <details>
 <summary><strong>🛠️ Zostavenie a testy zo zdrojového kódu (pre vývojárov)</strong></summary>

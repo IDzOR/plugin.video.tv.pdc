@@ -71,6 +71,12 @@ def _remove_file(path):
         pass
 
 
+def _forget_password(addon):
+    """PDC.tv terms (2.8.5) forbid storing the password in plain text: drop it after use."""
+    if addon.getSetting('password'):
+        addon.setSetting('password', '')
+
+
 class PdcSettingsMonitor(xbmc.Monitor):
     """React to settings saves: authenticate on OK with notifier, invalidate stale overrides, refresh active window."""
 
@@ -103,11 +109,14 @@ class PdcSettingsMonitor(xbmc.Monitor):
             'access_filter': (addon.getSetting('access_filter') or 'all').strip(),
         }
 
-    def _signin_handled_by_action(self, profile, email_hash):
-        now = time.time()
+    def _signin_lock_active(self, profile):
         lock = _read_json(os.path.join(profile, 'signin.lock'))
         lock_ts = lock.get('ts', 0) if isinstance(lock, dict) else 0
-        if lock_ts and (now - float(lock_ts)) < SIGNIN_LOCK_TTL:
+        return bool(lock_ts) and (time.time() - float(lock_ts)) < SIGNIN_LOCK_TTL
+
+    def _signin_handled_by_action(self, profile, email_hash):
+        now = time.time()
+        if self._signin_lock_active(profile):
             return True
         session_path = os.path.join(profile, 'session.json')
         if os.path.isfile(session_path):
@@ -130,6 +139,7 @@ class PdcSettingsMonitor(xbmc.Monitor):
             client.ensure_logged_in(email_raw, password, force_login=True)
             ents = client.check_entitlements(force=True)
         except PdcAuthError as exc:
+            _forget_password(addon)
             xbmcgui.Dialog().notification(
                 addon_name,
                 addon.getLocalizedString(30206) % exc.message,
@@ -138,6 +148,7 @@ class PdcSettingsMonitor(xbmc.Monitor):
             )
             return
         except PdcApiError as exc:
+            _forget_password(addon)
             xbmcgui.Dialog().notification(
                 addon_name,
                 addon.getLocalizedString(30207) % exc.message,
@@ -147,6 +158,7 @@ class PdcSettingsMonitor(xbmc.Monitor):
             return
 
         _write_json(session_path, client.export_session(), secret=True)
+        _forget_password(addon)
         tier = client.account_tier()
         if tier == 'paid':
             status_text = addon.getLocalizedString(30132)
@@ -177,7 +189,14 @@ class PdcSettingsMonitor(xbmc.Monitor):
             if self._sleep_ms > 0 and hasattr(xbmc, 'sleep'):
                 xbmc.sleep(self._sleep_ms)
             addon = xbmcaddon.Addon(ADDON_ID)
-            if not curr['email'] or not curr['has_password']:
+            email_hash = _hash_email(curr['email']) if curr['email'] else ''
+            stored = _read_json(session_path)
+            session_matches = bool(email_hash) and stored.get('email_hash') == email_hash
+            if not curr['email'] or (not curr['has_password'] and not session_matches):
+                # Email removed or switched to another account without a password: sign out.
+                # (The password field being emptied after a successful sign-in is NOT a sign-out.)
+                if not curr['email']:
+                    _forget_password(addon)
                 if os.path.isfile(session_path):
                     _remove_file(session_path)
                     addon_name = addon.getAddonInfo('name') or 'PDC.tv'
@@ -187,12 +206,16 @@ class PdcSettingsMonitor(xbmc.Monitor):
                         xbmcgui.NOTIFICATION_INFO,
                         4000,
                     )
-            else:
-                email_hash = _hash_email(curr['email'])
+            elif curr['has_password']:
                 if not self._signin_handled_by_action(profile, email_hash):
                     pwd = addon.getSetting('password') or ''
                     if curr['email_raw'] and pwd:
                         self._authenticate_and_notify(addon, profile, curr['email_raw'], pwd)
+                elif not self._signin_lock_active(profile):
+                    # A fresh session for this email already exists: the password is not needed.
+                    _forget_password(addon)
+                # else: the "Sign in" button is running; default.py consumes and clears the password.
+            self._last_state = self._capture_state()
 
         # If user changed default_sort or access_filter in Settings, clear transient overrides so new default takes effect
         if curr['default_sort'] != prev['default_sort'] or curr['access_filter'] != prev['access_filter']:
@@ -212,7 +235,23 @@ class PdcSettingsMonitor(xbmc.Monitor):
             xbmc.executebuiltin('Container.Refresh')
 
 
+def _migrate_stored_password():
+    """Upgrade from <= 0.2.2: drop a stored password if a session for that email already exists."""
+    try:
+        addon = xbmcaddon.Addon(ADDON_ID)
+        email = (addon.getSetting('email') or '').strip()
+        if not email or not addon.getSetting('password'):
+            return
+        profile = xbmcvfs.translatePath(addon.getAddonInfo('profile'))
+        stored = _read_json(os.path.join(profile, 'session.json'))
+        if stored.get('email_hash') == _hash_email(email) and stored.get('refresh_token'):
+            _forget_password(addon)
+    except Exception:
+        pass
+
+
 def run_service():
+    _migrate_stored_password()
     monitor = PdcSettingsMonitor()
     while not monitor.abortRequested():
         if monitor.waitForAbort(5):

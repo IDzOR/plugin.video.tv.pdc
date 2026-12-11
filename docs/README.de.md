@@ -45,7 +45,7 @@ Das inoffizielle PDC.tv-Video-Add-on für Kodi 19 (Matrix) und neuer.
 
 ## Schnellinstallation
 
-1. **Add-on herunterladen:** Lade die neueste `plugin.video.tv.pdc-0.2.2.zip` unter [**Releases**](../../../releases) herunter.  
+1. **Add-on herunterladen:** Lade die neueste `plugin.video.tv.pdc-0.2.3.zip` unter [**Releases**](../../../releases) herunter.  
    *(Verwende nicht das automatisch erzeugte „Source code“-ZIP von GitHub – Kodi lehnt es ab.)*
 2. **In Kodi installieren:** Öffne **Add-ons → Aus ZIP-Datei installieren** und wähle das heruntergeladene Archiv. Aktiviere **Unbekannte Quellen** in den Kodi-Einstellungen, falls danach gefragt wird.
 3. **Anmelden und schauen:** **Free**-Inhalte kannst du sofort ohne Konto ansehen. Für Freemium oder die kostenpflichtige PDCTV-Bibliothek öffnest du die Add-on-Einstellungen, gibst deine Zugangsdaten ein und wählst **Anmelden**.
@@ -77,8 +77,9 @@ Fehler oder seltsames Wiedergabeverhalten entdeckt? Eröffne in diesem Repositor
 ## Datenschutz, Hinweis und Lizenz
 
 * **Inoffizielles Add-on:** Dieses Projekt ist ein unabhängiges Community-Add-on und steht weder in Verbindung mit der Professional Darts Corporation noch wird es von ihr unterstützt.
-* **Direkt und transparent:** Das Add-on kommuniziert ohne zwischengeschaltete Proxys direkt mit den offiziellen PDC.tv-Servern. Serverseitige Anmeldung, Abostufen und Geo-Beschränkungen werden strikt respektiert. Deine Zugangsdaten werden ausschließlich in deinem lokalen Kodi-Profil gespeichert. Bitte lies die [Nutzungsbedingungen von PDC.tv](https://tv.pdc.tv/terms-and-conditions).
+* **Direkt und transparent:** Das Add-on kommuniziert ohne zwischengeschaltete Proxys direkt mit den offiziellen PDC.tv-Servern. Serverseitige Anmeldung, Abostufen und Geo-Beschränkungen werden strikt respektiert. Dein Passwort wird nur zur Anmeldung verwendet und nie gespeichert; im lokalen Kodi-Profil bleibt nur ein Sitzungstoken. Bitte lies die [Nutzungsbedingungen von PDC.tv](https://www.pdc.tv/terms-and-conditions).
 * **Open Source:** Der Code steht unter [GPL-3.0-only](../LICENSE). Die Lizenz gilt ausschließlich für den Code des Add-ons, nicht für PDC.tv-Streams, Marken oder Grafiken Dritter.
+* **Rechtliche Hinweise:** Was das Add-on tut und nicht tut und was als PDC.tv-Nutzer in deiner Verantwortung bleibt: [Rechtliche Hinweise (Englisch)](LEGAL.md).
 
 <details>
 <summary><strong>🛠️ Aus dem Quellcode bauen und testen (für Entwickler)</strong></summary>

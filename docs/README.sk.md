@@ -45,10 +45,26 @@ Neoficiálny video doplnok PDC.tv pre Kodi 19 (Matrix) a novšie.
 
 ## Rýchla inštalácia
 
+**PDC.tv je v [repozitári XBMC-Kodi CZ/SK](https://repo.xbmc-kodi.cz).** Keď ho nainštalujete odtiaľ, Kodi bude doplnok aktualizovať automaticky.
+
+### Možnosť A: repozitár XBMC-Kodi CZ/SK (odporúčané, automatické aktualizácie)
+
+1. **Povoľte neznáme zdroje:** V Kodi otvorte **Nastavenia → Systém → Doplnky** a zapnite **Neznáme zdroje**.
+2. **Pridajte zdroj:** Otvorte **Nastavenia → Správca súborov → Pridať zdroj**, zvoľte `<Žiadny>`, zadajte `https://repo.xbmc-kodi.cz` a zdroj pomenujte, napríklad `xbmc-kodi`.
+3. **Nainštalujte repozitár:** V **Doplnky → Inštalovať zo súboru ZIP** otvorte zdroj `xbmc-kodi`, vyberte priečinok pre svoju verziu Kodi a zvoľte ZIP `repository.xbmc-kodi.cz`.
+4. **Nainštalujte PDC.tv:** V **Doplnky → Inštalovať z repozitára → XBMC-Kodi CZ/SK repozitář → Video doplnky → PDC.tv** zvoľte **Inštalovať**.
+
+Podrobný obrázkový návod (v češtine) nájdete na [repo.xbmc-kodi.cz](https://repo.xbmc-kodi.cz).
+
+### Možnosť B: ZIP z GitHubu (ručné aktualizácie)
+
 1. **Stiahnite doplnok:** V sekcii [**Releases**](../../../releases) stiahnite najnovší `plugin.video.tv.pdc-0.2.4.zip`.  
    *(Nepoužívajte automatický archív „Source code“ z GitHubu – Kodi ho odmietne.)*
-2. **Nainštalujte v Kodi:** Otvorte **Doplnky → Inštalovať zo súboru ZIP** a vyberte stiahnutý archív. Ak vás Kodi vyzve, povoľte v nastaveniach **Neznáme zdroje**.
-3. **Prihláste sa a sledujte:** Obsah **Free** môžete sledovať hneď a bez účtu. Pre Freemium alebo platenú knižnicu Premium otvorte nastavenia doplnku, zadajte svoje prihlasovacie údaje a vyberte **Prihlásiť sa**.
+2. **Nainštalujte v Kodi:** Otvorte **Doplnky → Inštalovať zo súboru ZIP** a vyberte stiahnutý archív. Ak vás Kodi vyzve, povoľte v nastaveniach **Neznáme zdroje**. Nové verzie je potom potrebné inštalovať rovnako.
+
+### Prihláste sa a sledujte
+
+Obsah **Free** môžete sledovať hneď a bez účtu. Pre Freemium alebo platenú knižnicu Premium otvorte nastavenia doplnku, zadajte svoje prihlasovacie údaje a vyberte **Prihlásiť sa**.
 
 ## Podporte projekt
 

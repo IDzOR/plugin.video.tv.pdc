@@ -532,3 +532,51 @@ msgstr "Použije sa len na prihlásenie a neukladá sa. Prihlásenie vydrží, k
 msgctxt "#30217"
 msgid "Not signed in: only Free videos can be played."
 msgstr "Nie ste prihlásení, prehráte len Free videá."
+
+msgctxt "#30220"
+msgid "Not signed in (Free videos)"
+msgstr "Neprihlásený (Free videá)"
+
+msgctxt "#30221"
+msgid "Unpaid account (Freemium)"
+msgstr "Neplatený účet (Freemium)"
+
+msgctxt "#30222"
+msgid "Paid account (Premium)"
+msgstr "Platený účet (Premium)"
+
+msgctxt "#30230"
+msgid "Live streams running now and the upcoming broadcast schedule, with access badges."
+msgstr "Práve prebiehajúce prenosy a program nadchádzajúceho vysielania so štítkami prístupu."
+
+msgctxt "#30231"
+msgid "The archive by PDC.tv category, such as highlights, full replays or nine-darters."
+msgstr "Archív podľa kategórií PDC.tv, napr. zostrihy, celé záznamy alebo deväťšípkové legy."
+
+msgctxt "#30232"
+msgid "The newest videos first. Change the sort order or access filter at the top of the list."
+msgstr "Najnovšie videá ako prvé. Radenie a filter prístupu zmeníte hore v zozname."
+
+msgctxt "#30233"
+msgid "Videos of 30 minutes or more: complete matches, sessions and longer features."
+msgstr "Videá od 30 minút: celé zápasy, celé večery a dlhšie relácie."
+
+msgctxt "#30234"
+msgid "The archive by year of publication."
+msgstr "Archív podľa roku zverejnenia."
+
+msgctxt "#30235"
+msgid "Videos of the top players in the PDC rankings."
+msgstr "Videá hráčov zo špičky rebríčka PDC."
+
+msgctxt "#30236"
+msgid "Search by title, player or tag. Recent searches are kept."
+msgstr "Hľadanie podľa názvu, hráča alebo štítku. Posledné hľadania sa pamätajú."
+
+msgctxt "#30237"
+msgid "Show the account status. Sign in or out in the add-on settings (context menu)."
+msgstr "Zobrazí stav účtu. Prihlásenie a odhlásenie nájdete v nastaveniach doplnku (kontextová ponuka)."
+
+msgctxt "#30238"
+msgid "Unofficial PDC.tv add-on %s by IDzOR, free and open source (GPL-3.0).[CR]github.com/IDzOR/plugin.video.tv.pdc"
+msgstr "Neoficiálny doplnok PDC.tv %s od IDzOR, zadarmo a open source (GPL-3.0).[CR]github.com/IDzOR/plugin.video.tv.pdc"

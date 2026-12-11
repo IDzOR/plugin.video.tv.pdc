@@ -571,7 +571,24 @@ class TestKodiRoutesAndPlayback(unittest.TestCase):
             mod.run(['plugin://plugin.video.tv.pdc/', '1', ''], client=client)
             self.assertFalse(os.path.isfile(sess_file))
             self.assertEqual(client.export_session(), {})
-            self.assertIn('not signed in', stub.directory_items[7][1].label)
+            self.assertEqual(stub.directory_items[7][1].label, 'Account Status: Not signed in (Free videos)')
+
+            # "Check account status" right after typing credentials in Settings (button saves & closes):
+            # signs in, shows the status, drops the password, leaves no lock behind
+            stub.settings['password'] = 'goodpass'
+            client.cognito.refresh_tokens = refused
+            mod.run(['plugin://plugin.video.tv.pdc/', '-1', '?action=account_status'], client=client)
+            self.assertEqual(stub.ok_dialogs[-1][1], 'Account: fan@example.com[CR]Status: Unpaid account (Freemium)')
+            self.assertEqual(stub.settings['password'], '')
+            self.assertTrue(os.path.isfile(sess_file))
+            self.assertFalse(os.path.isfile(os.path.join(self.tmpdir, 'signin.lock')))
+
+            # Root menu: unified status labels and an info text with author/version on every item
+            stub.directory_items.clear()
+            mod.run(['plugin://plugin.video.tv.pdc/', '1', ''], client=client)
+            self.assertEqual(stub.directory_items[7][1].label, 'Account Status: Unpaid account (Freemium)')
+            for _, li, _ in stub.directory_items:
+                self.assertIn('github.com/IDzOR/plugin.video.tv.pdc', li._tag.fields.get('plot', ''))
         finally:
             stub.uninstall()
 

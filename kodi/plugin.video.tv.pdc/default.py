@@ -368,10 +368,10 @@ class PdcKodiApp:
     def _account_status_short(self):
         tier = self.client.account_tier()
         if tier == 'paid':
-            return self.loc(30132)
+            return self.loc(30222)
         if tier == 'free':
-            return self.loc(30131)
-        return self.loc(30133)
+            return self.loc(30221)
+        return self.loc(30220)
 
     def _set_video_info(self, list_item, title, plot='', duration=0, year=0, aired='', genres=None):
         if hasattr(list_item, 'getVideoInfoTag'):
@@ -536,13 +536,18 @@ class PdcKodiApp:
     def route_root(self):
         xbmcplugin.setContent(self.handle, 'videos')
         self._ensure_session_quiet(check_entitlements=True)
-        self._add_dir(self.loc(30100), self.build_url(action='live'))
-        self._add_dir(self.loc(30101), self.build_url(action='categories'))
-        self._add_dir(self.loc(30102), self.build_url(action='videos', mode='latest'))
-        self._add_dir(self.loc(30103), self.build_url(action='videos', mode='long'))
-        self._add_dir(self.loc(30104), self.build_url(action='years'))
-        self._add_dir(self.loc(30105), self.build_url(action='players'))
-        self._add_dir(self.loc(30106), self.build_url(action='search'))
+        footer = self.loc(30238) % (self.addon.getAddonInfo('version') or '')
+
+        def info(desc_id):
+            return self.loc(desc_id) + '[CR][CR]' + footer
+
+        self._add_dir(self.loc(30100), self.build_url(action='live'), plot=info(30230))
+        self._add_dir(self.loc(30101), self.build_url(action='categories'), plot=info(30231))
+        self._add_dir(self.loc(30102), self.build_url(action='videos', mode='latest'), plot=info(30232))
+        self._add_dir(self.loc(30103), self.build_url(action='videos', mode='long'), plot=info(30233))
+        self._add_dir(self.loc(30104), self.build_url(action='years'), plot=info(30234))
+        self._add_dir(self.loc(30105), self.build_url(action='players'), plot=info(30235))
+        self._add_dir(self.loc(30106), self.build_url(action='search'), plot=info(30236))
         account_ctx = [
             (self.loc(30212), 'RunPlugin(%s)' % self.build_url(action='open_settings')),
             (self.loc(30013), 'RunPlugin(%s)' % self.build_url(action='clear_session')),
@@ -550,6 +555,7 @@ class PdcKodiApp:
         self._add_action_item(
             self.loc(30108) % self._account_status_short(),
             self.build_url(action='account_status'),
+            plot=info(30237),
             context_menu=account_ctx,
         )
         xbmcplugin.endOfDirectory(self.handle, cacheToDisc=False)
@@ -1075,6 +1081,19 @@ class PdcKodiApp:
                 pass
 
     def route_account_status(self):
+        # Also reachable from Settings (button saves & closes first): if a new password was just
+        # entered, this call signs in. The lock stops service.py from signing in a second time.
+        self._save_json(self.signin_lock_path, {'ts': time.time()}, secret=False)
+        try:
+            self._route_account_status()
+        finally:
+            try:
+                if os.path.isfile(self.signin_lock_path):
+                    os.remove(self.signin_lock_path)
+            except OSError:
+                pass
+
+    def _route_account_status(self):
         try:
             email = self._authenticate()
             if not email:

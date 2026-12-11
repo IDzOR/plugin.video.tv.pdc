@@ -532,3 +532,51 @@ msgstr "Wordt alleen gebruikt om aan te melden en wordt niet opgeslagen. Je blij
 msgctxt "#30217"
 msgid "Not signed in: only Free videos can be played."
 msgstr "Niet aangemeld: alleen Free-video's afspeelbaar."
+
+msgctxt "#30220"
+msgid "Not signed in (Free videos)"
+msgstr "Niet aangemeld (Free-video's)"
+
+msgctxt "#30221"
+msgid "Unpaid account (Freemium)"
+msgstr "Gratis account (Freemium)"
+
+msgctxt "#30222"
+msgid "Paid account (Premium)"
+msgstr "Betaald account (Premium)"
+
+msgctxt "#30230"
+msgid "Live streams running now and the upcoming broadcast schedule, with access badges."
+msgstr "Livestreams van dit moment en het komende uitzendschema, met toegangslabels."
+
+msgctxt "#30231"
+msgid "The archive by PDC.tv category, such as highlights, full replays or nine-darters."
+msgstr "Het archief per PDC.tv-categorie, zoals hoogtepunten, volledige herhalingen of negendarters."
+
+msgctxt "#30232"
+msgid "The newest videos first. Change the sort order or access filter at the top of the list."
+msgstr "De nieuwste video's eerst. Sortering en toegangsfilter wijzig je bovenaan de lijst."
+
+msgctxt "#30233"
+msgid "Videos of 30 minutes or more: complete matches, sessions and longer features."
+msgstr "Video's van 30 minuten of langer: volledige wedstrijden, sessies en langere items."
+
+msgctxt "#30234"
+msgid "The archive by year of publication."
+msgstr "Het archief per jaar van publicatie."
+
+msgctxt "#30235"
+msgid "Videos of the top players in the PDC rankings."
+msgstr "Video's van de topspelers in de PDC-ranglijst."
+
+msgctxt "#30236"
+msgid "Search by title, player or tag. Recent searches are kept."
+msgstr "Zoeken op titel, speler of tag. Recente zoekopdrachten worden bewaard."
+
+msgctxt "#30237"
+msgid "Show the account status. Sign in or out in the add-on settings (context menu)."
+msgstr "Toont de accountstatus. Aan- en afmelden in de instellingen van de add-on (contextmenu)."
+
+msgctxt "#30238"
+msgid "Unofficial PDC.tv add-on %s by IDzOR, free and open source (GPL-3.0).[CR]github.com/IDzOR/plugin.video.tv.pdc"
+msgstr "Onofficiële PDC.tv-add-on %s door IDzOR, gratis en open source (GPL-3.0).[CR]github.com/IDzOR/plugin.video.tv.pdc"

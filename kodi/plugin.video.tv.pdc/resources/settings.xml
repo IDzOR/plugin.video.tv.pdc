@@ -35,7 +35,7 @@
                     <level>0</level>
                     <data>RunPlugin(plugin://$ID/?action=account_status)</data>
                     <control type="button" format="action">
-                        <close>false</close>
+                        <close>true</close>
                     </control>
                 </setting>
                 <setting id="clear_session" type="action" label="30013" help="">

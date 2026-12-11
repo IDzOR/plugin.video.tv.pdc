@@ -75,7 +75,7 @@ CATEGORY_LABELS = {
 TIER_BADGES_TEXT = {
     'free': '[COLOR lime][FREE][/COLOR]',
     'freemium': '[COLOR deepskyblue][FREEMIUM][/COLOR]',
-    'paid': '[COLOR gold][PDCTV][/COLOR]',
+    'paid': '[COLOR gold][PREMIUM][/COLOR]',
 }
 
 TIER_BADGES_COMPACT = {
@@ -1018,7 +1018,7 @@ class PdcKodiApp:
     def route_play_error(self, params):
         reason = params.get('reason', '')
         if reason in ('login_required', 'login_paid_required'):
-            # Paid (PDCTV) content needs a subscription, not just any account
+            # Paid (Premium) content needs a subscription, not just any account
             msg_id = 30201 if reason == 'login_paid_required' else 30200
             if xbmcgui.Dialog().yesno(self.addon_name, self.loc(msg_id) + '[CR]' + self.loc(30210)):
                 self.addon.openSettings()
@@ -1031,8 +1031,8 @@ class PdcKodiApp:
         tier = self.client.account_tier()
         if tier == 'paid':
             status_text = self.loc(30132)
-            norm_ents = ['PDCTV' if str(e).lower() == 'pdctv' else str(e) for e in (ents or [])]
-            ents_text = ', '.join(norm_ents) if norm_ents else 'PDCTV'
+            norm_ents = ['Premium' if str(e).lower() == 'pdctv' else str(e) for e in (ents or [])]
+            ents_text = ', '.join(norm_ents) if norm_ents else 'Premium'
         else:
             status_text = self.loc(30131)
             ents_text = 'Freemium'

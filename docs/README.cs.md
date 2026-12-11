@@ -30,7 +30,7 @@ Neoficiální video doplněk PDC.tv pro Kodi 19 (Matrix) a novější.
 
 * **Živé přenosy a kompletní vysílací rozpis:** Nepropásněte žádný nástup na pódium ani rozhodující leg. Procházejte živé přenosy i nadcházející akce s přehlednými štítky přístupu.
 * **Archiv s více než 8 600 videi:** Ponořte se do historie šipek. Tisíce zápasů, sestřihů, rozhovorů a devítišipkových legů podle kategorie, hráče, roku nebo pomocí vyhledávání.
-* **Chytrý filtr přístupu:** Ve výchozím stavu uvidíte jen to, co váš účet přehraje (**Podle mého účtu**), nebo zvolte **Vše**, **Free**, **Freemium** či **PDCTV**. Štítky můžete mít jako barevný text, kompaktní značku, nebo je úplně vypnout.
+* **Chytrý filtr přístupu:** Ve výchozím stavu uvidíte jen to, co váš účet přehraje (**Podle mého účtu**), nebo zvolte **Vše**, **Free**, **Freemium** či **Premium**. Štítky můžete mít jako barevný text, kompaktní značku, nebo je úplně vypnout.
 * **Kontrola nad přehráváním:** Zvolte pevné rozlišení, nebo nechte práci na režimu Auto. Podrobnosti o streamu uvidíte přímo v panelu **Informace** v Kodi *(v režimu Auto panel ukazuje nejvyšší profil z manifestu HLS, nikoli aktuálně měřený datový tok)*.
 
 ## Úrovně přístupu v kostce
@@ -39,7 +39,7 @@ Neoficiální video doplněk PDC.tv pro Kodi 19 (Matrix) a novější.
 | :--- | :--- | ---: | :--- |
 | `[FREE]` *(zelená)* | Bez účtu | 197 | Vybrané bezplatné ukázky a živé přenosy |
 | `[FREEMIUM]` *(modrá)* | Neplacený účet | 6 730 | Sestřihy zápasů, rozhovory s hráči a slavné devítišipkové legy |
-| `[PDCTV]` *(zlatá)* | Placené předplatné | 1 755 | Kompletní živé přenosy a celé záznamy zápasů *(podle vysílacích práv ve vaší zemi)* |
+| `[PREMIUM]` *(zlatá)* | Placené předplatné | 1 755 | Kompletní živé přenosy a celé záznamy zápasů *(podle vysílacích práv ve vaší zemi)* |
 
 <sub>*Stav katalogu k 11. 12. 2026. Počty platí pro jednotlivé štítky, nejsou kumulativní (katalog hlásil celkem 8 683 položek). Dostupnost i počty se mohou na straně PDC.tv měnit.*</sub>
 
@@ -48,7 +48,7 @@ Neoficiální video doplněk PDC.tv pro Kodi 19 (Matrix) a novější.
 1. **Stáhněte doplněk:** V sekci [**Releases**](../../../releases) stáhněte nejnovější `plugin.video.tv.pdc-0.2.3.zip`.  
    *(Nepoužívejte automatický archiv „Source code“ z GitHubu – Kodi ho odmítne.)*
 2. **Nainstalujte v Kodi:** Otevřete **Doplňky → Instalovat ze souboru ZIP** a vyberte stažený archiv. Pokud vás Kodi vyzve, povolte v nastavení **Neznámé zdroje**.
-3. **Přihlaste se a sledujte:** Obsah **Free** můžete sledovat hned a bez účtu. Pro Freemium nebo placenou knihovnu PDCTV otevřete nastavení doplňku, zadejte své přihlašovací údaje a zvolte **Přihlásit se**.
+3. **Přihlaste se a sledujte:** Obsah **Free** můžete sledovat hned a bez účtu. Pro Freemium nebo placenou knihovnu Premium otevřete nastavení doplňku, zadejte své přihlašovací údaje a zvolte **Přihlásit se**.
 
 ## Podpořte projekt
 

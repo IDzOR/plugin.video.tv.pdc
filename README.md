@@ -30,7 +30,7 @@ Built for die-hard darts fans who demand native performance without browser bloa
 
 * **Live Action & Full Broadcast Schedule:** Never miss a walk-on or a sudden-death leg. Browse live streams and upcoming events complete with clear access badges.
 * **Massive 8,600+ Video Archive:** Dive deep into darts history. Explore thousands of matches, highlights, interviews, and nine-dart finishes sorted by category, player, year, or instant search.
-* **Smart Access Filtering:** Show only what your account can play (**By my account**, the default) or filter by **All**, **Free**, **Freemium**, or **PDCTV**. Customize badge visibility to your liking—display them as crisp color-coded tags, compact markers, or turn them off completely for a clean UI.
+* **Smart Access Filtering:** Show only what your account can play (**By my account**, the default) or filter by **All**, **Free**, **Freemium**, or **Premium**. Customize badge visibility to your liking—display them as crisp color-coded tags, compact markers, or turn them off completely for a clean UI.
 * **Pro-Grade Stream Control:** Lock in your preferred video resolution or let Auto mode handle the heavy lifting. Inspect underlying stream metadata directly in Kodi’s on-screen **Info** panel *(in Auto mode, the displayed profile reflects the highest tier in the HLS manifest rather than a real-time bitrate readout)*.
 
 ## Content Tiers at a Glance
@@ -39,7 +39,7 @@ Built for die-hard darts fans who demand native performance without browser bloa
 | :--- | :--- | ---: | :--- |
 | `[FREE]` *(green)* | None | 197 | Selected free clips and live streams |
 | `[FREEMIUM]` *(blue)* | Free account | 6,730 | Match highlights, player interviews, and iconic nine-dart legs |
-| `[PDCTV]` *(gold)* | Paid subscription | 1,755 | Full live broadcasts and complete match replays *(subject to your regional rights)* |
+| `[PREMIUM]` *(gold)* | Paid subscription | 1,755 | Full live broadcasts and complete match replays *(subject to your regional rights)* |
 
 <sub>*Catalogue snapshot from 11 December 2026. Counts reflect individual label tags rather than cumulative totals (catalogue reported 8,683 total items). Availability and counts are subject to change by PDC.tv.*</sub>
 
@@ -48,7 +48,7 @@ Built for die-hard darts fans who demand native performance without browser bloa
 1. **Download the Add-on:** Grab the latest `plugin.video.tv.pdc-0.2.3.zip` from the [**Releases**](../../releases) tab.  
    *(Do not use GitHub's automatic "Source code" ZIP—Kodi will reject it.)*
 2. **Install in Kodi:** Open Kodi and navigate to **Add-ons → Install from zip file**, then select the downloaded archive. Enable **Unknown sources** in Kodi settings if prompted.
-3. **Sign In & Watch:** Start watching **Free** content immediately without an account. To unlock your Freemium or paid PDCTV library, open the add-on settings, enter your credentials, and select **Sign in**.
+3. **Sign In & Watch:** Start watching **Free** content immediately without an account. To unlock your Freemium or paid Premium library, open the add-on settings, enter your credentials, and select **Sign in**.
 
 ## Support the Project
 

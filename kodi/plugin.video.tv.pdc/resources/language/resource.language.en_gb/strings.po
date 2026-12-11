@@ -54,7 +54,7 @@ msgid "Free only"
 msgstr ""
 
 msgctxt "#30023"
-msgid "PDCTV only"
+msgid "Premium only"
 msgstr ""
 
 msgctxt "#30024"
@@ -94,7 +94,7 @@ msgid "Access badges"
 msgstr ""
 
 msgctxt "#30033"
-msgid "Text ([FREE] / [FREEMIUM] / [PDCTV])"
+msgid "Text ([FREE] / [FREEMIUM] / [PREMIUM])"
 msgstr ""
 
 msgctxt "#30034"
@@ -462,11 +462,11 @@ msgid "Subtitles: %s"
 msgstr ""
 
 msgctxt "#30200"
-msgid "This video requires signing in (a free account is enough)."
+msgid "This video requires signing in (a free PDC.tv account is enough)."
 msgstr ""
 
 msgctxt "#30201"
-msgid "This video requires a paid PDCTV account."
+msgid "This video requires a paid PDC.tv account."
 msgstr ""
 
 msgctxt "#30202"
@@ -474,7 +474,7 @@ msgid "This broadcast is not available in your country (geoblocked)."
 msgstr ""
 
 msgctxt "#30203"
-msgid "Concurrent stream limit reached (PDCTV allows watching on 1 device at a time)."
+msgid "Concurrent stream limit reached (PDC.tv allows watching on 1 device at a time)."
 msgstr ""
 
 msgctxt "#30204"

@@ -341,7 +341,7 @@ class TestKodiRoutesAndPlayback(unittest.TestCase):
             self.assertTrue(labels[0].startswith('[Sort:'))
             self.assertTrue(labels[1].startswith('[Access:'))
             self.assertIn('[COLOR lime][FREE][/COLOR]', labels[2])
-            self.assertIn('[COLOR gold][PDCTV][/COLOR]', labels[3])
+            self.assertIn('[COLOR gold][PREMIUM][/COLOR]', labels[3])
             self.assertIn('Next Page (2/3)', labels[4])
             self.assertEqual(stub.directory_items[2][1]._tag.fields['duration'], 310)
 
@@ -355,13 +355,13 @@ class TestKodiRoutesAndPlayback(unittest.TestCase):
             mod.run(['plugin://plugin.video.tv.pdc/', '1', '?action=live_all_channels'], client=client)
             all_ch_labels = [li.label for _, li, _ in stub.directory_items]
             self.assertTrue(any('[COLOR lime][FREE][/COLOR]' in lbl for lbl in all_ch_labels))
-            self.assertTrue(any('[COLOR gold][PDCTV][/COLOR]' in lbl for lbl in all_ch_labels))
+            self.assertTrue(any('[COLOR gold][PREMIUM][/COLOR]' in lbl for lbl in all_ch_labels))
 
             stub.directory_items.clear()
             mod.run(['plugin://plugin.video.tv.pdc/', '1', '?action=schedule'], client=client)
             sched_labels = [li.label for _, li, _ in stub.directory_items]
             self.assertTrue(any('[COLOR lime][FREE][/COLOR]' in lbl and 'Free Exhibition' in lbl for lbl in sched_labels))
-            self.assertTrue(any('[COLOR gold][PDCTV][/COLOR]' in lbl and 'World Champ Day 1' in lbl for lbl in sched_labels))
+            self.assertTrue(any('[COLOR gold][PREMIUM][/COLOR]' in lbl and 'World Champ Day 1' in lbl for lbl in sched_labels))
 
             for q in ('?action=players', '?action=years'):
                 stub.directory_items.clear()
@@ -665,7 +665,7 @@ class TestKodiRoutesAndPlayback(unittest.TestCase):
             # PDCTV content: the prompt asks for a paid subscription, not just a free account
             stub_err.yesno_dialogs.clear()
             mod.run(['plugin://plugin.video.tv.pdc/', '-1', '?action=play_error&reason=login_paid_required'], client=client)
-            self.assertTrue(stub_err.yesno_dialogs[-1][1].startswith('This video requires a paid PDCTV account.[CR]'))
+            self.assertTrue(stub_err.yesno_dialogs[-1][1].startswith('This video requires a paid PDC.tv account.[CR]'))
             # Server says "login required" for a PDCTV item -> same paid wording
             stub_err.builtins.clear()
             mod.run(['plugin://plugin.video.tv.pdc/', '1', '?action=play&video_id=need-login&playback_id=pb1&tier=paid'], client=client)

@@ -54,8 +54,8 @@ msgid "Free only"
 msgstr "Alleen Free"
 
 msgctxt "#30023"
-msgid "PDCTV only"
-msgstr "Alleen PDCTV"
+msgid "Premium only"
+msgstr "Alleen Premium"
 
 msgctxt "#30024"
 msgid "Default sort order"
@@ -94,8 +94,8 @@ msgid "Access badges"
 msgstr "Toegangslabels"
 
 msgctxt "#30033"
-msgid "Text ([FREE] / [FREEMIUM] / [PDCTV])"
-msgstr "Tekst ([FREE] / [FREEMIUM] / [PDCTV])"
+msgid "Text ([FREE] / [FREEMIUM] / [PREMIUM])"
+msgstr "Tekst ([FREE] / [FREEMIUM] / [PREMIUM])"
 
 msgctxt "#30034"
 msgid "Compact (colored [*])"
@@ -462,20 +462,20 @@ msgid "Subtitles: %s"
 msgstr "Ondertiteling: %s"
 
 msgctxt "#30200"
-msgid "This video requires signing in (a free account is enough)."
-msgstr "Aanmelden vereist (een gratis account volstaat)."
+msgid "This video requires signing in (a free PDC.tv account is enough)."
+msgstr "Aanmelden vereist (een gratis PDC.tv-account volstaat)."
 
 msgctxt "#30201"
-msgid "This video requires a paid PDCTV account."
-msgstr "Voor deze video is een betaald PDCTV-account vereist."
+msgid "This video requires a paid PDC.tv account."
+msgstr "Voor deze video is een betaald PDC.tv-account vereist."
 
 msgctxt "#30202"
 msgid "This broadcast is not available in your country (geoblocked)."
 msgstr "Deze uitzending is niet beschikbaar in uw land (geoblokkade)."
 
 msgctxt "#30203"
-msgid "Concurrent stream limit reached (PDCTV allows watching on 1 device at a time)."
-msgstr "Limiet voor gelijktijdige streams bereikt (PDCTV staat 1 apparaat tegelijk toe)."
+msgid "Concurrent stream limit reached (PDC.tv allows watching on 1 device at a time)."
+msgstr "Limiet voor gelijktijdige streams bereikt (PDC.tv staat 1 apparaat tegelijk toe)."
 
 msgctxt "#30204"
 msgid "This PDC.tv account has been blocked."

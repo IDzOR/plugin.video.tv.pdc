@@ -54,8 +54,8 @@ msgid "Free only"
 msgstr "Len Free"
 
 msgctxt "#30023"
-msgid "PDCTV only"
-msgstr "Len PDCTV"
+msgid "Premium only"
+msgstr "Len Premium"
 
 msgctxt "#30024"
 msgid "Default sort order"
@@ -94,8 +94,8 @@ msgid "Access badges"
 msgstr "Štítky prístupu"
 
 msgctxt "#30033"
-msgid "Text ([FREE] / [FREEMIUM] / [PDCTV])"
-msgstr "Textové ([FREE] / [FREEMIUM] / [PDCTV])"
+msgid "Text ([FREE] / [FREEMIUM] / [PREMIUM])"
+msgstr "Textové ([FREE] / [FREEMIUM] / [PREMIUM])"
 
 msgctxt "#30034"
 msgid "Compact (colored [*])"
@@ -462,20 +462,20 @@ msgid "Subtitles: %s"
 msgstr "Titulky: %s"
 
 msgctxt "#30200"
-msgid "This video requires signing in (a free account is enough)."
-msgstr "Toto video vyžaduje prihlásenie (stačí bezplatný účet)."
+msgid "This video requires signing in (a free PDC.tv account is enough)."
+msgstr "Toto video vyžaduje prihlásenie (stačí bezplatný účet PDC.tv)."
 
 msgctxt "#30201"
-msgid "This video requires a paid PDCTV account."
-msgstr "Toto video vyžaduje platený účet PDCTV."
+msgid "This video requires a paid PDC.tv account."
+msgstr "Toto video vyžaduje platený účet PDC.tv."
 
 msgctxt "#30202"
 msgid "This broadcast is not available in your country (geoblocked)."
 msgstr "Tento prenos nie je vo vašej krajine dostupný (geoblokácia vysielacích práv)."
 
 msgctxt "#30203"
-msgid "Concurrent stream limit reached (PDCTV allows watching on 1 device at a time)."
-msgstr "Prekročený limit súbežných prehrávaní (PDCTV povoľuje sledovanie na 1 zariadení súčasne)."
+msgid "Concurrent stream limit reached (PDC.tv allows watching on 1 device at a time)."
+msgstr "Prekročený limit súbežných prehrávaní (PDC.tv povoľuje sledovanie na 1 zariadení súčasne)."
 
 msgctxt "#30204"
 msgid "This PDC.tv account has been blocked."

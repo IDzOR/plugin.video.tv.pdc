@@ -162,8 +162,8 @@ class PdcSettingsMonitor(xbmc.Monitor):
         tier = client.account_tier()
         if tier == 'paid':
             status_text = addon.getLocalizedString(30132)
-            norm_ents = ['PDCTV' if str(e).lower() == 'pdctv' else str(e) for e in (ents or [])]
-            ents_text = ', '.join(norm_ents) if norm_ents else 'PDCTV'
+            norm_ents = ['Premium' if str(e).lower() == 'pdctv' else str(e) for e in (ents or [])]
+            ents_text = ', '.join(norm_ents) if norm_ents else 'Premium'
         else:
             status_text = addon.getLocalizedString(30131)
             ents_text = 'Freemium'

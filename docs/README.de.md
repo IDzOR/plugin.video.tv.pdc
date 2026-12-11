@@ -30,7 +30,7 @@ Das inoffizielle PDC.tv-Video-Add-on für Kodi 19 (Matrix) und neuer.
 
 * **Live-Action und kompletter Sendeplan:** Verpasse keinen Walk-on und kein Sudden-Death-Leg. Durchsuche Livestreams und kommende Events mit klaren Zugriffskennzeichen.
 * **Archiv mit über 8.600 Videos:** Tauche in die Dartsgeschichte ein. Tausende Matches, Highlights, Interviews und Neun-Darter nach Kategorie, Spieler, Jahr oder per Suche.
-* **Intelligenter Zugriffsfilter:** Standardmäßig siehst du nur, was dein Konto abspielen kann (**Nach meinem Konto**), oder du filterst nach **Alle**, **Free**, **Freemium** oder **PDCTV**. Kennzeichen lassen sich als farbige Tags, kompakte Markierung anzeigen oder ganz ausblenden.
+* **Intelligenter Zugriffsfilter:** Standardmäßig siehst du nur, was dein Konto abspielen kann (**Nach meinem Konto**), oder du filterst nach **Alle**, **Free**, **Freemium** oder **Premium**. Kennzeichen lassen sich als farbige Tags, kompakte Markierung anzeigen oder ganz ausblenden.
 * **Volle Kontrolle über den Stream:** Lege eine feste Auflösung fest oder überlasse es dem Auto-Modus. Streamdetails siehst du direkt im Kodi-Fenster **Info** *(im Auto-Modus wird das höchste Profil des HLS-Manifests angezeigt, nicht die aktuell gemessene Bitrate)*.
 
 ## Zugriffsstufen im Überblick
@@ -39,7 +39,7 @@ Das inoffizielle PDC.tv-Video-Add-on für Kodi 19 (Matrix) und neuer.
 | :--- | :--- | ---: | :--- |
 | `[FREE]` *(grün)* | Kein Konto | 197 | Ausgewählte kostenlose Clips und Livestreams |
 | `[FREEMIUM]` *(blau)* | Kostenloses Konto | 6.730 | Match-Highlights, Spielerinterviews und legendäre Neun-Darter |
-| `[PDCTV]` *(gold)* | Kostenpflichtiges Abo | 1.755 | Komplette Liveübertragungen und vollständige Match-Aufzeichnungen *(abhängig von den regionalen Übertragungsrechten)* |
+| `[PREMIUM]` *(gold)* | Kostenpflichtiges Abo | 1.755 | Komplette Liveübertragungen und vollständige Match-Aufzeichnungen *(abhängig von den regionalen Übertragungsrechten)* |
 
 <sub>*Katalogstand: 11. Dezember 2026. Die Zahlen gelten je Kennzeichen und sind nicht kumulativ (der Katalog meldete insgesamt 8.683 Einträge). Verfügbarkeit und Anzahl können sich bei PDC.tv ändern.*</sub>
 
@@ -48,7 +48,7 @@ Das inoffizielle PDC.tv-Video-Add-on für Kodi 19 (Matrix) und neuer.
 1. **Add-on herunterladen:** Lade die neueste `plugin.video.tv.pdc-0.2.3.zip` unter [**Releases**](../../../releases) herunter.  
    *(Verwende nicht das automatisch erzeugte „Source code“-ZIP von GitHub – Kodi lehnt es ab.)*
 2. **In Kodi installieren:** Öffne **Add-ons → Aus ZIP-Datei installieren** und wähle das heruntergeladene Archiv. Aktiviere **Unbekannte Quellen** in den Kodi-Einstellungen, falls danach gefragt wird.
-3. **Anmelden und schauen:** **Free**-Inhalte kannst du sofort ohne Konto ansehen. Für Freemium oder die kostenpflichtige PDCTV-Bibliothek öffnest du die Add-on-Einstellungen, gibst deine Zugangsdaten ein und wählst **Anmelden**.
+3. **Anmelden und schauen:** **Free**-Inhalte kannst du sofort ohne Konto ansehen. Für Freemium oder die kostenpflichtige Premium-Bibliothek öffnest du die Add-on-Einstellungen, gibst deine Zugangsdaten ein und wählst **Anmelden**.
 
 ## Projekt unterstützen
 

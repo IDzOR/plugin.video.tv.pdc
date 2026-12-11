@@ -6,7 +6,7 @@ This page describes how the add-on works and what stays your responsibility as a
 
 * **Unofficial and independent.** PDC.tv for Kodi is a community project. It is not affiliated with, endorsed by or supported by the Professional Darts Corporation (PDC) or its streaming partners.
 * **A client only.** The add-on runs on your own device and talks directly to the official PDC.tv services, the same ones the PDC.tv website uses. The project runs no server, proxy or relay, and collects no data or telemetry.
-* **Your own account, your own rights.** Free content works without an account. Freemium and PDCTV content plays only if your PDC.tv account is entitled to it. PDC.tv servers decide entitlements, regional availability and the one-device limit. The add-on does not bypass any of these checks.
+* **Your own account, your own rights.** Free content works without an account. Freemium and Premium content plays only if your PDC.tv account is entitled to it. PDC.tv servers decide entitlements, regional availability and the one-device limit. The add-on does not bypass any of these checks.
 * **No DRM circumvention, no copying.** The add-on does not circumvent technical protection measures. It does not download, record, store or redistribute any video. Kodi plays the stream PDC.tv delivers to your account.
 * **Your password is not stored.** It is used once to sign in, sent as an SRP proof rather than in plain text, and then removed from the add-on settings. The add-on keeps only a session token in your local Kodi profile until it expires or you sign out.
 * **Transparent and considerate.** Requests identify the add-on as an unofficial Kodi client. Lists are paged and static data is cached so the service is not put under unnecessary load.

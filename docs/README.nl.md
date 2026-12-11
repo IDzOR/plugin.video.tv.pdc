@@ -30,7 +30,7 @@ De onofficiële PDC.tv-video-add-on voor Kodi 19 (Matrix) en hoger.
 
 * **Live-actie en volledig uitzendschema:** Mis geen enkele walk-on of beslissende leg. Bekijk livestreams en komende evenementen met duidelijke toegangslabels.
 * **Archief met meer dan 8.600 video's:** Duik in de dartsgeschiedenis. Duizenden wedstrijden, hoogtepunten, interviews en negendarters op categorie, speler, jaar of via zoeken.
-* **Slim toegangsfilter:** Standaard zie je alleen wat je account kan afspelen (**Op basis van mijn account**), of filter op **Alles**, **Free**, **Freemium** of **PDCTV**. Toon labels als gekleurde tags of compacte markering, of zet ze helemaal uit.
+* **Slim toegangsfilter:** Standaard zie je alleen wat je account kan afspelen (**Op basis van mijn account**), of filter op **Alles**, **Free**, **Freemium** of **Premium**. Toon labels als gekleurde tags of compacte markering, of zet ze helemaal uit.
 * **Volledige controle over de stream:** Kies een vaste resolutie of laat de stand Auto het werk doen. Streamgegevens zie je direct in het Kodi-venster **Info** *(in de stand Auto zie je het hoogste profiel uit het HLS-manifest, niet de actueel gemeten bitrate)*.
 
 ## Toegangsniveaus in één oogopslag
@@ -39,7 +39,7 @@ De onofficiële PDC.tv-video-add-on voor Kodi 19 (Matrix) en hoger.
 | :--- | :--- | ---: | :--- |
 | `[FREE]` *(groen)* | Geen account | 197 | Geselecteerde gratis clips en livestreams |
 | `[FREEMIUM]` *(blauw)* | Gratis account | 6.730 | Wedstrijdhoogtepunten, spelersinterviews en iconische negendarters |
-| `[PDCTV]` *(goud)* | Betaald abonnement | 1.755 | Volledige live-uitzendingen en complete wedstrijdherhalingen *(afhankelijk van de uitzendrechten in je regio)* |
+| `[PREMIUM]` *(goud)* | Betaald abonnement | 1.755 | Volledige live-uitzendingen en complete wedstrijdherhalingen *(afhankelijk van de uitzendrechten in je regio)* |
 
 <sub>*Stand van de catalogus op 11 december 2026. De aantallen gelden per label en zijn niet cumulatief (de catalogus meldde in totaal 8.683 items). Beschikbaarheid en aantallen kunnen door PDC.tv worden gewijzigd.*</sub>
 
@@ -48,7 +48,7 @@ De onofficiële PDC.tv-video-add-on voor Kodi 19 (Matrix) en hoger.
 1. **Download de add-on:** Haal de nieuwste `plugin.video.tv.pdc-0.2.3.zip` op onder [**Releases**](../../../releases).  
    *(Gebruik niet het automatische „Source code“-ZIP-bestand van GitHub – Kodi weigert dat.)*
 2. **Installeer in Kodi:** Open **Add-ons → Installeren vanuit zipbestand** en kies het gedownloade archief. Sta **Onbekende bronnen** toe in de Kodi-instellingen als daarom wordt gevraagd.
-3. **Meld je aan en kijk:** **Free**-inhoud kun je meteen zonder account bekijken. Voor Freemium of de betaalde PDCTV-bibliotheek open je de instellingen van de add-on, vul je je gegevens in en kies je **Aanmelden**.
+3. **Meld je aan en kijk:** **Free**-inhoud kun je meteen zonder account bekijken. Voor Freemium of de betaalde Premium-bibliotheek open je de instellingen van de add-on, vul je je gegevens in en kies je **Aanmelden**.
 
 ## Steun het project
 

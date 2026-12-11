@@ -35,11 +35,11 @@ De onofficiële PDC.tv-video-add-on voor Kodi 19 (Matrix) en hoger.
 
 ## Toegangsniveaus in één oogopslag
 
-| Label | Vereist account | Video's in het archief | Wat je krijgt |
+| Label | Vereist&nbsp;account | Video's&nbsp;in&nbsp;het&nbsp;archief | Wat&nbsp;je&nbsp;krijgt |
 | :--- | :--- | ---: | :--- |
-| `[FREE]` *(groen)* | Geen account | 197 | Geselecteerde gratis clips en livestreams |
-| `[FREEMIUM]` *(blauw)* | Gratis account | 6.730 | Wedstrijdhoogtepunten, spelersinterviews en iconische negendarters |
-| `[PREMIUM]` *(goud)* | Betaald abonnement | 1.755 | Volledige live-uitzendingen en complete wedstrijdherhalingen *(afhankelijk van de uitzendrechten in je regio)* |
+| `[FREE]`&nbsp;*(groen)* | Geen&nbsp;account | 197 | Geselecteerde&nbsp;gratis&nbsp;clips<br>en&nbsp;livestreams |
+| `[FREEMIUM]`&nbsp;*(blauw)* | Gratis&nbsp;account | 6.730 | Wedstrijdhoogtepunten,&nbsp;spelersinterviews<br>en&nbsp;iconische&nbsp;negendarters |
+| `[PREMIUM]`&nbsp;*(goud)* | Betaald&nbsp;abonnement | 1.755 | Volledige&nbsp;live-uitzendingen<br>en&nbsp;complete&nbsp;wedstrijdherhalingen<br>*(afhankelijk&nbsp;van&nbsp;de&nbsp;uitzendrechten*<br>*in&nbsp;je&nbsp;regio)* |
 
 <sub>*Stand van de catalogus op 11 december 2026. De aantallen gelden per label en zijn niet cumulatief (de catalogus meldde in totaal 8.683 items). Beschikbaarheid en aantallen kunnen door PDC.tv worden gewijzigd.*</sub>
 
@@ -77,7 +77,7 @@ Een fout of vreemd afspeelgedrag gezien? Open een [**Issue**](../../../issues) i
 ## Privacy, disclaimer en licentie
 
 * **Onofficiële add-on:** Dit is een onafhankelijke community-add-on die niet verbonden is aan en niet wordt onderschreven door de Professional Darts Corporation.
-* **Direct en transparant:** De add-on communiceert zonder tussenliggende proxy's rechtstreeks met de officiële PDC.tv-servers. Authenticatie aan serverzijde, abonnementsniveaus en geografische beperkingen worden strikt gerespecteerd. Je wachtwoord wordt alleen gebruikt om aan te melden en nooit opgeslagen; in je lokale Kodi-profiel blijft alleen een sessietoken. Lees de [voorwaarden van PDC.tv](https://www.pdc.tv/terms-and-conditions).
+* **Direct en transparant:** De add-on communiceert zonder tussenliggende proxy's rechtstreeks met de officiële PDC.tv-servers. Authenticatie aan serverzijde, abonnementsniveaus en geografische beperkingen worden strikt gerespecteerd. Je wachtwoord wordt alleen gebruikt om aan te melden en nooit opgeslagen; in je lokale Kodi-profiel blijft alleen een sessietoken. Hier kun je de [voorwaarden van PDC.tv](https://www.pdc.tv/terms-and-conditions) lezen.
 * **Open source:** De code valt onder [GPL-3.0-only](../LICENSE). Die licentie geldt uitsluitend voor de code van de add-on, niet voor PDC.tv-streams, handelsmerken of beeldmateriaal van derden.
 * **Juridische informatie:** Wat de add-on wel en niet doet en wat als PDC.tv-gebruiker jouw verantwoordelijkheid blijft: [Juridische informatie (Engels)](LEGAL.md).
 

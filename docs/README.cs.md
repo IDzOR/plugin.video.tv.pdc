@@ -35,11 +35,11 @@ Neoficiální video doplněk PDC.tv pro Kodi 19 (Matrix) a novější.
 
 ## Úrovně přístupu v kostce
 
-| Štítek | Požadovaný účet | Videa v archivu | Co získáte |
+| Štítek | Požadovaný&nbsp;účet | Videa&nbsp;v&nbsp;archivu | Co&nbsp;získáte |
 | :--- | :--- | ---: | :--- |
-| `[FREE]` *(zelená)* | Bez účtu | 197 | Vybrané bezplatné ukázky a živé přenosy |
-| `[FREEMIUM]` *(modrá)* | Neplacený účet | 6 730 | Sestřihy zápasů, rozhovory s hráči a slavné devítišipkové legy |
-| `[PREMIUM]` *(zlatá)* | Placené předplatné | 1 755 | Kompletní živé přenosy a celé záznamy zápasů *(podle vysílacích práv ve vaší zemi)* |
+| `[FREE]`&nbsp;*(zelená)* | Bez&nbsp;účtu | 197 | Vybrané&nbsp;bezplatné&nbsp;ukázky<br>a&nbsp;živé&nbsp;přenosy |
+| `[FREEMIUM]`&nbsp;*(modrá)* | Neplacený&nbsp;účet | 6&nbsp;730 | Sestřihy&nbsp;zápasů,&nbsp;rozhovory&nbsp;s&nbsp;hráči<br>a&nbsp;slavné&nbsp;devítišipkové&nbsp;legy |
+| `[PREMIUM]`&nbsp;*(zlatá)* | Placené&nbsp;předplatné | 1&nbsp;755 | Kompletní&nbsp;živé&nbsp;přenosy<br>a&nbsp;celé&nbsp;záznamy&nbsp;zápasů<br>*(podle&nbsp;vysílacích&nbsp;práv&nbsp;ve&nbsp;vaší&nbsp;zemi)* |
 
 <sub>*Stav katalogu k 11. 12. 2026. Počty platí pro jednotlivé štítky, nejsou kumulativní (katalog hlásil celkem 8 683 položek). Dostupnost i počty se mohou na straně PDC.tv měnit.*</sub>
 
@@ -77,7 +77,7 @@ Narazili jste na chybu nebo podivné chování přehrávání? Založte v tomto 
 ## Soukromí, prohlášení a licence
 
 * **Neoficiální doplněk:** Jde o nezávislý komunitní projekt, který není spojen s organizací Professional Darts Corporation ani jí schválen.
-* **Přímo a transparentně:** Doplněk komunikuje přímo s oficiálními servery PDC.tv bez prostředníků. Plně respektuje serverové ověřování, úrovně předplatného i regionální omezení. Heslo slouží jen k přihlášení a neukládá se; doplněk si v lokálním profilu Kodi ponechává pouze token relace. Přečtěte si prosím [podmínky používání PDC.tv](https://www.pdc.tv/terms-and-conditions).
+* **Přímo a transparentně:** Doplněk komunikuje přímo s oficiálními servery PDC.tv bez prostředníků. Plně respektuje serverové ověřování, úrovně předplatného i regionální omezení. Heslo slouží jen k přihlášení a neukládá se; doplněk si v lokálním profilu Kodi ponechává pouze token relace. Zde si můžete přečíst [podmínky používání PDC.tv](https://www.pdc.tv/terms-and-conditions).
 * **Otevřený zdrojový kód:** Kód je pod licencí [GPL-3.0-only](../LICENSE). Licence se vztahuje pouze na kód doplňku, nikoli na přenosy PDC.tv, ochranné známky ani grafiku třetích stran.
 * **Právní informace:** Co doplněk dělá a nedělá a co zůstává vaší odpovědností jako uživatele PDC.tv: [Právní informace (anglicky)](LEGAL.md).
 

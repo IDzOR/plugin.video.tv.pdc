@@ -35,11 +35,11 @@ Das inoffizielle PDC.tv-Video-Add-on für Kodi 19 (Matrix) und neuer.
 
 ## Zugriffsstufen im Überblick
 
-| Kennzeichen | Benötigtes Konto | Videos im Archiv | Was du bekommst |
+| Kennzeichen | Benötigtes&nbsp;Konto | Videos&nbsp;im&nbsp;Archiv | Was&nbsp;du&nbsp;bekommst |
 | :--- | :--- | ---: | :--- |
-| `[FREE]` *(grün)* | Kein Konto | 197 | Ausgewählte kostenlose Clips und Livestreams |
-| `[FREEMIUM]` *(blau)* | Kostenloses Konto | 6.730 | Match-Highlights, Spielerinterviews und legendäre Neun-Darter |
-| `[PREMIUM]` *(gold)* | Kostenpflichtiges Abo | 1.755 | Komplette Liveübertragungen und vollständige Match-Aufzeichnungen *(abhängig von den regionalen Übertragungsrechten)* |
+| `[FREE]`&nbsp;*(grün)* | Kein&nbsp;Konto | 197 | Ausgewählte&nbsp;kostenlose&nbsp;Clips<br>und&nbsp;Livestreams |
+| `[FREEMIUM]`&nbsp;*(blau)* | Kostenloses&nbsp;Konto | 6.730 | Match-Highlights,&nbsp;Spielerinterviews<br>und&nbsp;legendäre&nbsp;Neun-Darter |
+| `[PREMIUM]`&nbsp;*(gold)* | Kostenpflichtiges&nbsp;Abo | 1.755 | Komplette&nbsp;Liveübertragungen<br>und&nbsp;vollständige&nbsp;Match-Aufzeichnungen<br>*(abhängig&nbsp;von&nbsp;den&nbsp;regionalen*<br>*Übertragungsrechten)* |
 
 <sub>*Katalogstand: 11. Dezember 2026. Die Zahlen gelten je Kennzeichen und sind nicht kumulativ (der Katalog meldete insgesamt 8.683 Einträge). Verfügbarkeit und Anzahl können sich bei PDC.tv ändern.*</sub>
 
@@ -77,7 +77,7 @@ Fehler oder seltsames Wiedergabeverhalten entdeckt? Eröffne in diesem Repositor
 ## Datenschutz, Hinweis und Lizenz
 
 * **Inoffizielles Add-on:** Dieses Projekt ist ein unabhängiges Community-Add-on und steht weder in Verbindung mit der Professional Darts Corporation noch wird es von ihr unterstützt.
-* **Direkt und transparent:** Das Add-on kommuniziert ohne zwischengeschaltete Proxys direkt mit den offiziellen PDC.tv-Servern. Serverseitige Anmeldung, Abostufen und Geo-Beschränkungen werden strikt respektiert. Dein Passwort wird nur zur Anmeldung verwendet und nie gespeichert; im lokalen Kodi-Profil bleibt nur ein Sitzungstoken. Bitte lies die [Nutzungsbedingungen von PDC.tv](https://www.pdc.tv/terms-and-conditions).
+* **Direkt und transparent:** Das Add-on kommuniziert ohne zwischengeschaltete Proxys direkt mit den offiziellen PDC.tv-Servern. Serverseitige Anmeldung, Abostufen und Geo-Beschränkungen werden strikt respektiert. Dein Passwort wird nur zur Anmeldung verwendet und nie gespeichert; im lokalen Kodi-Profil bleibt nur ein Sitzungstoken. Hier kannst du die [Nutzungsbedingungen von PDC.tv](https://www.pdc.tv/terms-and-conditions) lesen.
 * **Open Source:** Der Code steht unter [GPL-3.0-only](../LICENSE). Die Lizenz gilt ausschließlich für den Code des Add-ons, nicht für PDC.tv-Streams, Marken oder Grafiken Dritter.
 * **Rechtliche Hinweise:** Was das Add-on tut und nicht tut und was als PDC.tv-Nutzer in deiner Verantwortung bleibt: [Rechtliche Hinweise (Englisch)](LEGAL.md).
 

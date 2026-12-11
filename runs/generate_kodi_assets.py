@@ -152,8 +152,19 @@ def make_fanart():
     draw.rectangle((86, 230, 96, 490), fill=(218, 165, 32))
     font_big = _load_font(84)
     font_sub = _load_font(30)
-    draw.text((126, 255), 'PDC.tv', fill=(244, 247, 252), font=font_big)
-    draw.text((130, 368), 'DARTS ARCHIVE  |  LIVE  |  HIGHLIGHTS', fill=(195, 206, 222), font=font_sub)
+    font_thin = _load_thin_font(27)
+    title = 'PDC.tv'
+    title_pos = (126, 262)
+    draw.text(title_pos, title, fill=(244, 247, 252), font=font_big)
+    # Thin "UNOFFICIAL ADD-ON" line exactly as wide as the "PDC.tv" ink, right under it
+    t_l, t_r = _ink_span(title, font_big, 0.0, x0=100)
+    tb = draw.textbbox(title_pos, title, font=font_big)
+    sub = 'UNOFFICIAL ADD-ON'
+    sb = draw.textbbox((0, 0), sub, font=font_thin)
+    sub_top = tb[3] + 16
+    _draw_tracked(draw, sub, font_thin, title_pos[0] + (t_l - 100), sub_top - sb[1], t_r - t_l, (226, 232, 240))
+    draw.text((130, sub_top + (sb[3] - sb[1]) + 30), 'DARTS ARCHIVE  |  LIVE  |  HIGHLIGHTS',
+              fill=(195, 206, 222), font=font_sub)
     out = os.path.join(ADDON_DIR, 'fanart.jpg')
     img.save(out, 'JPEG', quality=90)
     return out

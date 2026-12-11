@@ -35,11 +35,11 @@ Built for die-hard darts fans who demand native performance without browser bloa
 
 ## Content Tiers at a Glance
 
-| Badge | Account Required | VOD Catalogue | What You Get |
+| Badge | Account&nbsp;Required | VOD&nbsp;Catalogue | What&nbsp;You&nbsp;Get |
 | :--- | :--- | ---: | :--- |
-| `[FREE]` *(green)* | None | 197 | Selected free clips and live streams |
-| `[FREEMIUM]` *(blue)* | Free account | 6,730 | Match highlights, player interviews, and iconic nine-dart legs |
-| `[PREMIUM]` *(gold)* | Paid subscription | 1,755 | Full live broadcasts and complete match replays *(subject to your regional rights)* |
+| `[FREE]`&nbsp;*(green)* | None | 197 | Selected&nbsp;free&nbsp;clips<br>and&nbsp;live&nbsp;streams |
+| `[FREEMIUM]`&nbsp;*(blue)* | Free&nbsp;account | 6,730 | Match&nbsp;highlights,&nbsp;player&nbsp;interviews,<br>and&nbsp;iconic&nbsp;nine-dart&nbsp;legs |
+| `[PREMIUM]`&nbsp;*(gold)* | Paid&nbsp;subscription | 1,755 | Full&nbsp;live&nbsp;broadcasts<br>and&nbsp;complete&nbsp;match&nbsp;replays<br>*(subject&nbsp;to&nbsp;your&nbsp;regional&nbsp;rights)* |
 
 <sub>*Catalogue snapshot from 11 December 2026. Counts reflect individual label tags rather than cumulative totals (catalogue reported 8,683 total items). Availability and counts are subject to change by PDC.tv.*</sub>
 
@@ -77,7 +77,7 @@ Spotted a bug or a weird playback glitch? Open an [**Issue**](../../issues) in t
 ## Privacy, Disclaimer & Licence
 
 * **Unofficial Add-on:** This project is an independent, community-built add-on and is neither affiliated with nor endorsed by the Professional Darts Corporation.
-* **Direct & Transparent:** The add-on communicates directly with official PDC.tv endpoints without intermediate proxies. It strictly respects server-side authentication, subscription tiers, and geo-restrictions. Your password is used only to sign in and is never stored; the add-on keeps just a session token in your local Kodi profile. Please review the [PDC.tv Terms and Conditions](https://www.pdc.tv/terms-and-conditions).
+* **Direct & Transparent:** The add-on communicates directly with official PDC.tv endpoints without intermediate proxies. It strictly respects server-side authentication, subscription tiers, and geo-restrictions. Your password is used only to sign in and is never stored; the add-on keeps just a session token in your local Kodi profile. You can read the [PDC.tv Terms and Conditions](https://www.pdc.tv/terms-and-conditions) here.
 * **Open Source:** The codebase is licensed under [GPL-3.0-only](LICENSE). This license applies strictly to the add-on code and does not cover PDC.tv streams, trademarks, or third-party artwork.
 * **Legal Notice:** What the add-on does and does not do, and what remains your responsibility as a PDC.tv user: [Legal notice](docs/LEGAL.md).
 

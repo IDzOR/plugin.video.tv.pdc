@@ -592,3 +592,7 @@ msgstr "GitHub"
 msgctxt "#30244"
 msgid "Website"
 msgstr "Web"
+
+msgctxt "#30241"
+msgid "PDC.tv (unofficial add-on)"
+msgstr "PDC.tv (neoficiálny doplnok)"

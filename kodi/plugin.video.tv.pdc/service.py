@@ -250,20 +250,8 @@ def _migrate_stored_password():
         pass
 
 
-def _sync_info_version():
-    """Settings > About shows the installed version (Kodi keeps the old stored value on upgrade)."""
-    try:
-        addon = xbmcaddon.Addon(ADDON_ID)
-        version = addon.getAddonInfo('version') or ''
-        if version and addon.getSetting('info_version') != version:
-            addon.setSetting('info_version', version)
-    except Exception:
-        pass
-
-
 def run_service():
     _migrate_stored_password()
-    _sync_info_version()
     monitor = PdcSettingsMonitor()
     while not monitor.abortRequested():
         if monitor.waitForAbort(5):

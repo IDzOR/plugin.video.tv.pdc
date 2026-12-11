@@ -45,10 +45,26 @@ Neoficiální video doplněk PDC.tv pro Kodi 19 (Matrix) a novější.
 
 ## Rychlá instalace
 
+**PDC.tv je v [repozitáři XBMC-Kodi CZ/SK](https://repo.xbmc-kodi.cz).** Když ho nainstalujete odtud, Kodi bude doplněk aktualizovat automaticky.
+
+### Možnost A: repozitář XBMC-Kodi CZ/SK (doporučeno, automatické aktualizace)
+
+1. **Povolte neznámé zdroje:** V Kodi otevřete **Nastavení → Systém → Doplňky** a zapněte **Neznámé zdroje**.
+2. **Přidejte zdroj:** Otevřete **Nastavení → Správce souborů → Přidat zdroj**, zvolte `<Žádný>`, zadejte `https://repo.xbmc-kodi.cz` a zdroj pojmenujte, třeba `xbmc-kodi`.
+3. **Nainstalujte repozitář:** V **Doplňky → Instalovat ze souboru ZIP** otevřete zdroj `xbmc-kodi`, vyberte složku pro svou verzi Kodi a zvolte ZIP `repository.xbmc-kodi.cz`.
+4. **Nainstalujte PDC.tv:** V **Doplňky → Instalovat z repozitáře → XBMC-Kodi CZ/SK repozitář → Video doplňky → PDC.tv** zvolte **Instalovat**.
+
+Podrobný obrázkový návod najdete na [repo.xbmc-kodi.cz](https://repo.xbmc-kodi.cz).
+
+### Možnost B: ZIP z GitHubu (ruční aktualizace)
+
 1. **Stáhněte doplněk:** V sekci [**Releases**](../../../releases) stáhněte nejnovější `plugin.video.tv.pdc-0.2.4.zip`.  
    *(Nepoužívejte automatický archiv „Source code“ z GitHubu – Kodi ho odmítne.)*
-2. **Nainstalujte v Kodi:** Otevřete **Doplňky → Instalovat ze souboru ZIP** a vyberte stažený archiv. Pokud vás Kodi vyzve, povolte v nastavení **Neznámé zdroje**.
-3. **Přihlaste se a sledujte:** Obsah **Free** můžete sledovat hned a bez účtu. Pro Freemium nebo placenou knihovnu Premium otevřete nastavení doplňku, zadejte své přihlašovací údaje a zvolte **Přihlásit se**.
+2. **Nainstalujte v Kodi:** Otevřete **Doplňky → Instalovat ze souboru ZIP** a vyberte stažený archiv. Pokud vás Kodi vyzve, povolte v nastavení **Neznámé zdroje**. Nové verze je pak potřeba instalovat stejně.
+
+### Přihlaste se a sledujte
+
+Obsah **Free** můžete sledovat hned a bez účtu. Pro Freemium nebo placenou knihovnu Premium otevřete nastavení doplňku, zadejte své přihlašovací údaje a zvolte **Přihlásit se**.
 
 ## Podpořte projekt
 

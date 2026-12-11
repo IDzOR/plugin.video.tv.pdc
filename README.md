@@ -45,10 +45,26 @@ Built for die-hard darts fans who demand native performance without browser bloa
 
 ## Quick Installation
 
+**PDC.tv is available in the [XBMC-Kodi CZ/SK repository](https://repo.xbmc-kodi.cz).** Install it from there and Kodi will keep the add-on up to date automatically.
+
+### Option A: XBMC-Kodi CZ/SK repository (recommended, automatic updates)
+
+1. **Allow unknown sources:** In Kodi, open **Settings → System → Add-ons** and turn on **Unknown sources**.
+2. **Add the source:** Open **Settings → File manager → Add source**, select `<None>`, enter `https://repo.xbmc-kodi.cz` and name the source, for example `xbmc-kodi`.
+3. **Install the repository:** Go to **Add-ons → Install from zip file**, open the `xbmc-kodi` source, choose the folder for your Kodi version and select the `repository.xbmc-kodi.cz` ZIP.
+4. **Install PDC.tv:** Go to **Add-ons → Install from repository → XBMC-Kodi CZ/SK repozitář → Video add-ons → PDC.tv** and select **Install**.
+
+A step-by-step guide with screenshots (in Czech) is on [repo.xbmc-kodi.cz](https://repo.xbmc-kodi.cz).
+
+### Option B: ZIP from GitHub (manual updates)
+
 1. **Download the Add-on:** Grab the latest `plugin.video.tv.pdc-0.2.4.zip` from the [**Releases**](../../releases) tab.  
    *(Do not use GitHub's automatic "Source code" ZIP—Kodi will reject it.)*
-2. **Install in Kodi:** Open Kodi and navigate to **Add-ons → Install from zip file**, then select the downloaded archive. Enable **Unknown sources** in Kodi settings if prompted.
-3. **Sign In & Watch:** Start watching **Free** content immediately without an account. To unlock your Freemium or paid Premium library, open the add-on settings, enter your credentials, and select **Sign in**.
+2. **Install in Kodi:** Open **Add-ons → Install from zip file** and select the downloaded archive. Enable **Unknown sources** in Kodi settings if prompted. New versions have to be installed the same way.
+
+### Sign In & Watch
+
+Start watching **Free** content immediately without an account. To unlock your Freemium or paid Premium library, open the add-on settings, enter your credentials, and select **Sign in**.
 
 ## Support the Project
 

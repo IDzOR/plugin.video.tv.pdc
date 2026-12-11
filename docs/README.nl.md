@@ -45,10 +45,26 @@ De onofficiële PDC.tv-video-add-on voor Kodi 19 (Matrix) en hoger.
 
 ## Snelle installatie
 
+**PDC.tv staat in de [XBMC-Kodi CZ/SK-repository](https://repo.xbmc-kodi.cz).** Installeer je de add-on daarvandaan, dan houdt Kodi hem automatisch up-to-date.
+
+### Optie A: XBMC-Kodi CZ/SK-repository (aanbevolen, automatische updates)
+
+1. **Sta onbekende bronnen toe:** Open in Kodi **Instellingen → Systeem → Add-ons** en zet **Onbekende bronnen** aan.
+2. **Voeg de bron toe:** Open **Instellingen → Bestandsbeheer → Bron toevoegen**, kies `<Geen>`, vul `https://repo.xbmc-kodi.cz` in en geef de bron een naam, bijvoorbeeld `xbmc-kodi`.
+3. **Installeer de repository:** Open via **Add-ons → Installeren vanuit zipbestand** de bron `xbmc-kodi`, kies de map voor jouw Kodi-versie en selecteer het ZIP-bestand `repository.xbmc-kodi.cz`.
+4. **Installeer PDC.tv:** Ga naar **Add-ons → Installeren vanuit repository → XBMC-Kodi CZ/SK repozitář → Video-add-ons → PDC.tv** en kies **Installeren**.
+
+Een stapsgewijze handleiding met afbeeldingen (in het Tsjechisch) staat op [repo.xbmc-kodi.cz](https://repo.xbmc-kodi.cz).
+
+### Optie B: ZIP van GitHub (handmatige updates)
+
 1. **Download de add-on:** Haal de nieuwste `plugin.video.tv.pdc-0.2.4.zip` op onder [**Releases**](../../../releases).  
    *(Gebruik niet het automatische „Source code“-ZIP-bestand van GitHub – Kodi weigert dat.)*
-2. **Installeer in Kodi:** Open **Add-ons → Installeren vanuit zipbestand** en kies het gedownloade archief. Sta **Onbekende bronnen** toe in de Kodi-instellingen als daarom wordt gevraagd.
-3. **Meld je aan en kijk:** **Free**-inhoud kun je meteen zonder account bekijken. Voor Freemium of de betaalde Premium-bibliotheek open je de instellingen van de add-on, vul je je gegevens in en kies je **Aanmelden**.
+2. **Installeer in Kodi:** Open **Add-ons → Installeren vanuit zipbestand** en kies het gedownloade archief. Sta **Onbekende bronnen** toe in de Kodi-instellingen als daarom wordt gevraagd. Nieuwe versies moet je op dezelfde manier installeren.
+
+### Meld je aan en kijk
+
+**Free**-inhoud kun je meteen zonder account bekijken. Voor Freemium of de betaalde Premium-bibliotheek open je de instellingen van de add-on, vul je je gegevens in en kies je **Aanmelden**.
 
 ## Steun het project
 

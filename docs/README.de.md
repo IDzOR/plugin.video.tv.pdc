@@ -45,10 +45,26 @@ Das inoffizielle PDC.tv-Video-Add-on für Kodi 19 (Matrix) und neuer.
 
 ## Schnellinstallation
 
+**PDC.tv ist im [XBMC-Kodi-CZ/SK-Repository](https://repo.xbmc-kodi.cz) verfügbar.** Wenn du es von dort installierst, hält Kodi das Add-on automatisch aktuell.
+
+### Option A: XBMC-Kodi-CZ/SK-Repository (empfohlen, automatische Updates)
+
+1. **Unbekannte Quellen erlauben:** Öffne in Kodi **Einstellungen → System → Add-ons** und aktiviere **Unbekannte Quellen**.
+2. **Quelle hinzufügen:** Öffne **Einstellungen → Dateimanager → Quelle hinzufügen**, wähle `<Keine>`, gib `https://repo.xbmc-kodi.cz` ein und benenne die Quelle, zum Beispiel `xbmc-kodi`.
+3. **Repository installieren:** Öffne unter **Add-ons → Aus ZIP-Datei installieren** die Quelle `xbmc-kodi`, wähle den Ordner für deine Kodi-Version und dann das ZIP `repository.xbmc-kodi.cz`.
+4. **PDC.tv installieren:** Wähle **Add-ons → Aus Repository installieren → XBMC-Kodi CZ/SK repozitář → Video-Add-ons → PDC.tv** und dann **Installieren**.
+
+Eine bebilderte Anleitung (auf Tschechisch) findest du auf [repo.xbmc-kodi.cz](https://repo.xbmc-kodi.cz).
+
+### Option B: ZIP von GitHub (manuelle Updates)
+
 1. **Add-on herunterladen:** Lade die neueste `plugin.video.tv.pdc-0.2.4.zip` unter [**Releases**](../../../releases) herunter.  
    *(Verwende nicht das automatisch erzeugte „Source code“-ZIP von GitHub – Kodi lehnt es ab.)*
-2. **In Kodi installieren:** Öffne **Add-ons → Aus ZIP-Datei installieren** und wähle das heruntergeladene Archiv. Aktiviere **Unbekannte Quellen** in den Kodi-Einstellungen, falls danach gefragt wird.
-3. **Anmelden und schauen:** **Free**-Inhalte kannst du sofort ohne Konto ansehen. Für Freemium oder die kostenpflichtige Premium-Bibliothek öffnest du die Add-on-Einstellungen, gibst deine Zugangsdaten ein und wählst **Anmelden**.
+2. **In Kodi installieren:** Öffne **Add-ons → Aus ZIP-Datei installieren** und wähle das heruntergeladene Archiv. Aktiviere **Unbekannte Quellen** in den Kodi-Einstellungen, falls danach gefragt wird. Neue Versionen musst du auf die gleiche Weise installieren.
+
+### Anmelden und schauen
+
+**Free**-Inhalte kannst du sofort ohne Konto ansehen. Für Freemium oder die kostenpflichtige Premium-Bibliothek öffnest du die Add-on-Einstellungen, gibst deine Zugangsdaten ein und wählst **Anmelden**.
 
 ## Projekt unterstützen
 

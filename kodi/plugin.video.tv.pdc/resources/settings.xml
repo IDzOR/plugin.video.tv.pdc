@@ -143,6 +143,8 @@
                         <heading>30030</heading>
                     </control>
                 </setting>
+            </group>
+            <group id="2">
                 <setting id="show_about" type="action" label="30240" help="">
                     <level>0</level>
                     <data>RunPlugin(plugin://$ID/?action=about)</data>

@@ -49,6 +49,7 @@ SORT_LABELS = {
 }
 
 ACCESS_FILTER_LABELS = {
+    'account': 30036,
     'all': 30021,
     'free': 30022,
     'freemium': 30031,
@@ -341,7 +342,7 @@ class PdcKodiApp:
             key = 'free'
         elif key == 'paid':
             key = 'pdctv'
-        return key if key in ACCESS_FILTER_LABELS else 'all'
+        return key if key in ACCESS_FILTER_LABELS else 'account'
 
     def _active_access_filter(self):
         saved = self._cache.get('active_access')
@@ -349,7 +350,7 @@ class PdcKodiApp:
             norm = self._normalize_access_filter(saved)
             if saved in ACCESS_FILTER_LABELS or saved in ('free_only', 'paid'):
                 return norm
-        return self._normalize_access_filter(self.addon.getSetting('access_filter') or 'all')
+        return self._normalize_access_filter(self.addon.getSetting('access_filter') or 'account')
 
     def _access_badge_style(self):
         style = (self.addon.getSetting('access_badge_style') or '').strip()
@@ -457,6 +458,17 @@ class PdcKodiApp:
         if context_menu:
             li.addContextMenuItems(context_menu)
         xbmcplugin.addDirectoryItem(self.handle, url, li, isFolder=False)
+
+    def _locked_reason(self, tier):
+        """Predict access we know the current account lacks (guest/unpaid), so the item never
+        starts a doomed playback attempt. Kodi counts failed attempts and shows its own
+        "Playback failed" dialog; an action item with our own explanation avoids that."""
+        account = self.client.account_tier()
+        if account == 'guest' and tier != 'free':
+            return 'login_required'
+        if account == 'free' and tier not in ('free', 'freemium'):
+            return 'subscription_required'
+        return ''
 
     def _tier_label(self, tier):
         if tier == 'free':
@@ -608,6 +620,13 @@ class PdcKodiApp:
         li = xbmcgui.ListItem(label=label)
         self._set_art(li, thumb=stream.get('thumb', ''), fanart=stream.get('fanart', ''))
         self._set_video_info(li, title=title, plot=plot)
+        locked = self._locked_reason(tier)
+        if locked:
+            li.setProperty('IsPlayable', 'false')
+            xbmcplugin.addDirectoryItem(
+                self.handle, self.build_url(action='play_error', reason=locked), li, isFolder=False
+            )
+            return
         li.setProperty('IsPlayable', 'true')
         url = self.build_url(
             action='play',
@@ -839,8 +858,15 @@ class PdcKodiApp:
                 aired=vid.get('aired', ''),
                 genres=vid.get('categories') or ['Darts'],
             )
-            li.setProperty('IsPlayable', 'true')
             li.addContextMenuItems(ctx_menu)
+            locked = self._locked_reason(vid.get('tier', 'paid'))
+            if locked:
+                li.setProperty('IsPlayable', 'false')
+                xbmcplugin.addDirectoryItem(
+                    self.handle, self.build_url(action='play_error', reason=locked), li, isFolder=False
+                )
+                continue
+            li.setProperty('IsPlayable', 'true')
             play_url = self.build_url(
                 action='play',
                 video_id=vid['id'],
@@ -891,13 +917,11 @@ class PdcKodiApp:
             return
         except PdcPlaybackError as exc:
             xbmcplugin.setResolvedUrl(self.handle, False, xbmcgui.ListItem())
-            if exc.reason_key == 'login_required':
-                if xbmcgui.Dialog().yesno(self.addon_name, self.loc(30200) + '[CR][CR]' + self.loc(30210)):
-                    self.addon.openSettings()
-            else:
-                str_id = REASON_STRING_IDS.get(exc.reason_key)
-                msg = self.loc(str_id) if str_id else (self.loc(30205) % (exc.code or exc.message))
-                xbmcgui.Dialog().ok(self.addon_name, msg)
+            # Explain from a separate plugin call so this resolver returns at once. Kodi waits for
+            # the resolver script to end; time spent in our dialog/settings would count as a failed
+            # playback attempt (20 s playlist timeout) and trigger Kodi's own "Playback failed".
+            xbmc.executebuiltin('RunPlugin(%s)' % self.build_url(
+                action='play_error', reason=exc.reason_key, code=exc.code or exc.message))
             return
         except PdcApiError as exc:
             self._notify_error(self.loc(30207) % exc.message)
@@ -985,6 +1009,16 @@ class PdcKodiApp:
             play_item.setSubtitles(subtitles)
 
         xbmcplugin.setResolvedUrl(self.handle, True, play_item)
+
+    def route_play_error(self, params):
+        reason = params.get('reason', '')
+        if reason == 'login_required':
+            if xbmcgui.Dialog().yesno(self.addon_name, self.loc(30200) + '[CR]' + self.loc(30210)):
+                self.addon.openSettings()
+            return
+        str_id = REASON_STRING_IDS.get(reason)
+        msg = self.loc(str_id) if str_id else (self.loc(30205) % (params.get('code') or reason or '?'))
+        xbmcgui.Dialog().ok(self.addon_name, msg)
 
     def _account_status_parts(self, ents):
         tier = self.client.account_tier()
@@ -1102,6 +1136,8 @@ class PdcKodiApp:
             self.route_videos(params)
         elif action == 'play':
             self.route_play(params)
+        elif action == 'play_error':
+            self.route_play_error(params)
         elif action == 'sign_in':
             self.route_sign_in()
         elif action == 'open_settings':

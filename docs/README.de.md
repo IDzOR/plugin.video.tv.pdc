@@ -30,7 +30,7 @@ Das inoffizielle PDC.tv-Video-Add-on für Kodi 19 (Matrix) und neuer.
 
 * **Live-Action und kompletter Sendeplan:** Verpasse keinen Walk-on und kein Sudden-Death-Leg. Durchsuche Livestreams und kommende Events mit klaren Zugriffskennzeichen.
 * **Archiv mit über 8.600 Videos:** Tauche in die Dartsgeschichte ein. Tausende Matches, Highlights, Interviews und Neun-Darter nach Kategorie, Spieler, Jahr oder per Suche.
-* **Intelligenter Zugriffsfilter:** Filtere sofort nach **Alle**, **Free**, **Freemium** oder **PDCTV**. Kennzeichen lassen sich als farbige Tags, kompakte Markierung anzeigen oder ganz ausblenden.
+* **Intelligenter Zugriffsfilter:** Standardmäßig siehst du nur, was dein Konto abspielen kann (**Nach meinem Konto**), oder du filterst nach **Alle**, **Free**, **Freemium** oder **PDCTV**. Kennzeichen lassen sich als farbige Tags, kompakte Markierung anzeigen oder ganz ausblenden.
 * **Volle Kontrolle über den Stream:** Lege eine feste Auflösung fest oder überlasse es dem Auto-Modus. Streamdetails siehst du direkt im Kodi-Fenster **Info** *(im Auto-Modus wird das höchste Profil des HLS-Manifests angezeigt, nicht die aktuell gemessene Bitrate)*.
 
 ## Zugriffsstufen im Überblick

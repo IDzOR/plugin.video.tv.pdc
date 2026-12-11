@@ -620,7 +620,9 @@ class TestKodiRoutesAndPlayback(unittest.TestCase):
         finally:
             stub720.uninstall()
 
-        # 4. Login required error opens add-on settings when user confirms
+        # 4. Playback errors: the resolver fails at once with NO modal dialog (Kodi would count the
+        #    time as a failed attempt and show "Playback failed"); the explanation runs as a separate
+        #    RunPlugin(play_error) call.
         stub_err = KodiRuntimeStub(self.tmpdir, settings={})
         stub_err.yesno_return = True
         stub_err.install()
@@ -628,11 +630,33 @@ class TestKodiRoutesAndPlayback(unittest.TestCase):
             mod = stub_err.load_default_module()
             mod.run(['plugin://plugin.video.tv.pdc/', '1', '?action=play&video_id=need-login&playback_id=pb1'], client=client)
             self.assertFalse(stub_err.resolved[-1][0])
-            self.assertEqual(stub_err.settings_opened, 1)
+            self.assertEqual(stub_err.settings_opened, 0)
+            self.assertEqual(stub_err.yesno_dialogs, [])
+            run_cmd = [b for b in stub_err.builtins if b.startswith('RunPlugin(') and 'action=play_error' in b][-1]
+            self.assertIn('reason=login_required', run_cmd)
 
+            # The follow-up call asks (two short lines) and opens settings on "Yes"
+            query = run_cmd[len('RunPlugin('):-1].split('?', 1)[1]
+            mod.run(['plugin://plugin.video.tv.pdc/', '-1', '?' + query], client=client)
+            self.assertEqual(stub_err.settings_opened, 1)
+            self.assertEqual(stub_err.yesno_dialogs[-1][1].count('[CR]'), 1)
+
+            stub_err.builtins.clear()
             mod.run(['plugin://plugin.video.tv.pdc/', '1', '?action=play&video_id=need-sub&playback_id=pb2'], client=client)
             self.assertFalse(stub_err.resolved[-1][0])
+            self.assertEqual(len(stub_err.ok_dialogs), 0)
+            run_cmd = [b for b in stub_err.builtins if 'action=play_error' in b][-1]
+            self.assertIn('reason=subscription_required', run_cmd)
+            mod.run(['plugin://plugin.video.tv.pdc/', '-1', '?action=play_error&reason=subscription_required'], client=client)
             self.assertEqual(len(stub_err.ok_dialogs), 1)
+
+            # Lists never offer a doomed playback: guest sees non-Free items as action items
+            stub_err.directory_items.clear()
+            mod.run(['plugin://plugin.video.tv.pdc/', '1', '?action=videos&mode=latest'], client=client)
+            urls = [u for u, _, _ in stub_err.directory_items]
+            self.assertTrue(any('action=play&' in u and 'video_id=v1' in u for u in urls))      # free
+            self.assertTrue(any('action=play_error' in u and 'login_required' in u for u in urls))  # pdctv
+            self.assertIn('[Access: By my account]', stub_err.directory_items[1][1].label)
         finally:
             stub_err.uninstall()
 

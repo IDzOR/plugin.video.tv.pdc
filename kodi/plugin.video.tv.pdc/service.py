@@ -106,7 +106,7 @@ class PdcSettingsMonitor(xbmc.Monitor):
             'has_password': bool(pwd),
             'password_hash': hashlib.sha256(pwd.encode('utf-8')).hexdigest() if pwd else '',
             'default_sort': (addon.getSetting('default_sort') or 'newest').strip(),
-            'access_filter': (addon.getSetting('access_filter') or 'all').strip(),
+            'access_filter': (addon.getSetting('access_filter') or 'account').strip(),
         }
 
     def _signin_lock_active(self, profile):

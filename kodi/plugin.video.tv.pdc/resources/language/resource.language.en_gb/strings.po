@@ -105,6 +105,10 @@ msgctxt "#30035"
 msgid "Hidden"
 msgstr ""
 
+msgctxt "#30036"
+msgid "By my account"
+msgstr ""
+
 msgctxt "#30040"
 msgid "Newest first"
 msgstr ""
@@ -458,7 +462,7 @@ msgid "Subtitles: %s"
 msgstr ""
 
 msgctxt "#30200"
-msgid "This video requires an unpaid PDC.tv account. Enter your email and password in add-on settings."
+msgid "This video requires signing in (a free account is enough)."
 msgstr ""
 
 msgctxt "#30201"
@@ -498,7 +502,7 @@ msgid "Account: %s[CR]Status: %s[CR]Entitlements: %s"
 msgstr ""
 
 msgctxt "#30210"
-msgid "Open add-on settings to sign in?"
+msgid "Open settings and sign in?"
 msgstr ""
 
 msgctxt "#30211"

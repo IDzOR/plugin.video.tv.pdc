@@ -105,6 +105,10 @@ msgctxt "#30035"
 msgid "Hidden"
 msgstr "Verborgen"
 
+msgctxt "#30036"
+msgid "By my account"
+msgstr "Op basis van mijn account"
+
 msgctxt "#30040"
 msgid "Newest first"
 msgstr "Nieuwste eerst"
@@ -458,8 +462,8 @@ msgid "Subtitles: %s"
 msgstr "Ondertiteling: %s"
 
 msgctxt "#30200"
-msgid "This video requires an unpaid PDC.tv account. Enter your email and password in add-on settings."
-msgstr "Voor deze video is een gratis PDC.tv-account vereist. Vul uw e-mailadres en wachtwoord in bij de add-on-instellingen."
+msgid "This video requires signing in (a free account is enough)."
+msgstr "Aanmelden vereist (een gratis account volstaat)."
 
 msgctxt "#30201"
 msgid "This video requires a paid PDCTV account."
@@ -498,8 +502,8 @@ msgid "Account: %s[CR]Status: %s[CR]Entitlements: %s"
 msgstr "Account: %s[CR]Status: %s[CR]Rechten: %s"
 
 msgctxt "#30210"
-msgid "Open add-on settings to sign in?"
-msgstr "Add-on-instellingen openen om in te loggen?"
+msgid "Open settings and sign in?"
+msgstr "Instellingen openen en aanmelden?"
 
 msgctxt "#30211"
 msgid "This broadcast is scheduled for %s."

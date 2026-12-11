@@ -30,7 +30,7 @@ Neoficiálny video doplnok PDC.tv pre Kodi 19 (Matrix) a novšie.
 
 * **Živé prenosy a kompletný program vysielania:** Nezmeškajte žiadny nástup na pódium ani rozhodujúci leg. Prezerajte si živé prenosy aj pripravované podujatia s prehľadnými štítkami prístupu.
 * **Archív s viac než 8 600 videami:** Ponorte sa do histórie šípok. Tisíce zápasov, zostrihov, rozhovorov a deväťšípkových legov podľa kategórie, hráča, roka alebo pomocou vyhľadávania.
-* **Inteligentný filter prístupu:** Jedným výberom zobrazíte **Všetko**, **Free**, **Freemium** alebo **PDCTV**. Štítky môžete mať ako farebný text, kompaktnú značku, alebo ich úplne vypnúť.
+* **Inteligentný filter prístupu:** Predvolene uvidíte len to, čo váš účet prehrá (**Podľa môjho účtu**), alebo zvoľte **Všetko**, **Free**, **Freemium** či **PDCTV**. Štítky môžete mať ako farebný text, kompaktnú značku, alebo ich úplne vypnúť.
 * **Kontrola nad prehrávaním:** Zvoľte pevné rozlíšenie, alebo nechajte prácu na režim Auto. Podrobnosti o streame uvidíte priamo v paneli **Informácie** v Kodi *(v režime Auto panel ukazuje najvyšší profil z manifestu HLS, nie aktuálne meraný dátový tok)*.
 
 ## Úrovne prístupu v skratke

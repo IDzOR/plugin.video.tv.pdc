@@ -47,7 +47,7 @@ SORT_OPTIONS = {
     'title_asc': 'title.keyword:asc',
     'title_desc': 'title.keyword:desc',
 }
-ACCESS_FILTER_ORDER = ['all', 'free', 'freemium', 'pdctv']
+ACCESS_FILTER_ORDER = ['account', 'all', 'free', 'freemium', 'pdctv']
 
 _LUCENE_SPECIAL_RE = re.compile(r'([\+\-\&\|\!\(\)\{\}\[\]\^\"\~\*\?\:\\/])')
 _TAG_PREFIXES = ('tag_searchTags_', 'tag_players_', 'tag_tournament_type_')
@@ -113,7 +113,13 @@ def build_search_query(
             clauses.append('(accessData.entitlements:"freemium")')
         elif af in ('pdctv', 'paid'):
             clauses.append('(accessData.entitlements:"pdctv")')
-        # af == 'all' (or legacy 'account') -> no entitlement restriction
+        elif af == 'account':
+            # Only what the current account can play: guest -> Free, unpaid -> Free+Freemium, paid -> all
+            if account_tier == 'guest':
+                clauses.append('(accessData.entitlements:"free")')
+            elif account_tier != 'paid':
+                clauses.append('(accessData.entitlements:"free" OR accessData.entitlements:"freemium")')
+        # af == 'all' -> no entitlement restriction
     else:
         if hide_paid_mode == 'always' or (hide_paid_mode == 'auto' and account_tier != 'paid'):
             clauses.append('(accessData.entitlements:"free" OR accessData.entitlements:"freemium")')

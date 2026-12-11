@@ -67,6 +67,45 @@ def _load_font(size):
     return ImageFont.load_default()
 
 
+FONTS_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'fonts')
+
+
+def _load_thin_font(size):
+    """Vendored DejaVu Sans ExtraLight (free licence, see runs/fonts/LICENSE-DejaVu)."""
+    for path in (
+        os.path.join(FONTS_DIR, 'DejaVuSans-ExtraLight.ttf'),
+        '/usr/share/fonts/truetype/dejavu/DejaVuSans-ExtraLight.ttf',
+    ):
+        if os.path.isfile(path):
+            return ImageFont.truetype(path, size)
+    raise RuntimeError('DejaVuSans-ExtraLight.ttf not found (expected in runs/fonts/)')
+
+
+def _ink_span(text, font, gap, x0=0.0):
+    """Render tracked text on a scratch mask and return its (ink_left, ink_right) in pixels."""
+    probe = Image.new('L', (2048, 256), 0)
+    pd = ImageDraw.Draw(probe)
+    x = float(x0)
+    for ch in text:
+        pd.text((round(x), 64), ch, fill=255, font=font)
+        x += pd.textlength(ch, font=font) + gap
+    box = probe.getbbox()
+    return box[0], box[2]
+
+
+def _draw_tracked(draw, text, font, left, top, width, fill):
+    """Draw text with even letter spacing so its visible ink spans exactly `width` px from `left`."""
+    gap = 0.0
+    for _ in range(4):  # converge on the gap that gives the requested ink width
+        l, r = _ink_span(text, font, gap, x0=100)
+        gap += (width - (r - l)) / float(len(text) - 1)
+    l, r = _ink_span(text, font, gap, x0=100)
+    x = float(left) - (l - 100)
+    for ch in text:
+        draw.text((round(x), top), ch, fill=fill, font=font)
+        x += draw.textlength(ch, font=font) + gap
+
+
 def make_icon():
     size = 512
     img = Image.new('RGBA', (size, size), (12, 18, 30, 255))
@@ -74,14 +113,23 @@ def make_icon():
     # Subtle radial-like accent frame
     draw.rounded_rectangle((12, 12, size - 12, size - 12), radius=56, fill=(16, 24, 40), outline=(218, 165, 32), width=6)
     _draw_dartboard(draw, size // 2, 212, 155, alpha_scale=1.0)
-    # Clean bottom banner
-    draw.rounded_rectangle((46, 382, size - 46, 470), radius=18, fill=(10, 15, 26), outline=(218, 165, 32), width=3)
-    font = _load_font(56)
+    # Clean bottom banner: "PDC.tv" with a thin "UNOFFICIAL" line of the same width underneath
+    top, bottom = 376, 480
+    draw.rounded_rectangle((46, top, size - 46, bottom), radius=18, fill=(10, 15, 26), outline=(218, 165, 32), width=3)
+    font = _load_font(54)
     text = 'PDC.tv'
     bbox = draw.textbbox((0, 0), text, font=font)
     tw = bbox[2] - bbox[0]
-    th = bbox[3] - bbox[1]
-    draw.text(((size - tw) // 2, 382 + (88 - th) // 2 - 4), text, fill=(248, 250, 252), font=font)
+    left = (size - tw) // 2
+    title_top = top + 17
+    draw.text((left - bbox[0], title_top - bbox[1]), text, fill=(248, 250, 252), font=font)
+    sub_font = _load_thin_font(21)
+    sub = 'UNOFFICIAL'
+    sb = draw.textbbox((0, 0), sub, font=sub_font)
+    sub_top = title_top + (bbox[3] - bbox[1]) + 12
+    t_l, t_r = _ink_span(text, font, 0.0, x0=100)
+    ink_left = left - bbox[0] + (t_l - 100)
+    _draw_tracked(draw, sub, sub_font, ink_left, sub_top - sb[1], t_r - t_l, (226, 232, 240))
     out = os.path.join(ADDON_DIR, 'icon.png')
     img.save(out, 'PNG')
     return out

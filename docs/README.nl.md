@@ -30,7 +30,7 @@ De onofficiële PDC.tv-video-add-on voor Kodi 19 (Matrix) en hoger.
 
 * **Live-actie en volledig uitzendschema:** Mis geen enkele walk-on of beslissende leg. Bekijk livestreams en komende evenementen met duidelijke toegangslabels.
 * **Archief met meer dan 8.600 video's:** Duik in de dartsgeschiedenis. Duizenden wedstrijden, hoogtepunten, interviews en negendarters op categorie, speler, jaar of via zoeken.
-* **Slim toegangsfilter:** Filter direct op **Alles**, **Free**, **Freemium** of **PDCTV**. Toon labels als gekleurde tags of compacte markering, of zet ze helemaal uit.
+* **Slim toegangsfilter:** Standaard zie je alleen wat je account kan afspelen (**Op basis van mijn account**), of filter op **Alles**, **Free**, **Freemium** of **PDCTV**. Toon labels als gekleurde tags of compacte markering, of zet ze helemaal uit.
 * **Volledige controle over de stream:** Kies een vaste resolutie of laat de stand Auto het werk doen. Streamgegevens zie je direct in het Kodi-venster **Info** *(in de stand Auto zie je het hoogste profiel uit het HLS-manifest, niet de actueel gemeten bitrate)*.
 
 ## Toegangsniveaus in één oogopslag

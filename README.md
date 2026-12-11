@@ -30,7 +30,7 @@ Built for die-hard darts fans who demand native performance without browser bloa
 
 * **Live Action & Full Broadcast Schedule:** Never miss a walk-on or a sudden-death leg. Browse live streams and upcoming events complete with clear access badges.
 * **Massive 8,600+ Video Archive:** Dive deep into darts history. Explore thousands of matches, highlights, interviews, and nine-dart finishes sorted by category, player, year, or instant search.
-* **Smart Access Filtering:** Instantly filter content by **All**, **Free**, **Freemium**, or **PDCTV**. Customize badge visibility to your liking—display them as crisp color-coded tags, compact markers, or turn them off completely for a clean UI.
+* **Smart Access Filtering:** Show only what your account can play (**By my account**, the default) or filter by **All**, **Free**, **Freemium**, or **PDCTV**. Customize badge visibility to your liking—display them as crisp color-coded tags, compact markers, or turn them off completely for a clean UI.
 * **Pro-Grade Stream Control:** Lock in your preferred video resolution or let Auto mode handle the heavy lifting. Inspect underlying stream metadata directly in Kodi’s on-screen **Info** panel *(in Auto mode, the displayed profile reflects the highest tier in the HLS manifest rather than a real-time bitrate readout)*.
 
 ## Content Tiers at a Glance

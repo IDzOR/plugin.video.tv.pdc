@@ -51,9 +51,10 @@
             <group id="1">
                 <setting id="access_filter" type="string" label="30020" help="">
                     <level>0</level>
-                    <default>all</default>
+                    <default>account</default>
                     <constraints>
                         <options>
+                            <option label="30036">account</option>
                             <option label="30021">all</option>
                             <option label="30022">free</option>
                             <option label="30031">freemium</option>

@@ -105,6 +105,10 @@ msgctxt "#30035"
 msgid "Hidden"
 msgstr "Skryté"
 
+msgctxt "#30036"
+msgid "By my account"
+msgstr "Podle mého účtu"
+
 msgctxt "#30040"
 msgid "Newest first"
 msgstr "Nejnovější"
@@ -458,8 +462,8 @@ msgid "Subtitles: %s"
 msgstr "Titulky: %s"
 
 msgctxt "#30200"
-msgid "This video requires an unpaid PDC.tv account. Enter your email and password in add-on settings."
-msgstr "Toto video vyžaduje přihlášení. Zadejte e-mail a heslo v nastavení doplňku (pro většinu VOD videí stačí neplacený účet PDC.tv)."
+msgid "This video requires signing in (a free account is enough)."
+msgstr "Toto video vyžaduje přihlášení (stačí bezplatný účet)."
 
 msgctxt "#30201"
 msgid "This video requires a paid PDCTV account."
@@ -498,8 +502,8 @@ msgid "Account: %s[CR]Status: %s[CR]Entitlements: %s"
 msgstr "Účet: %s[CR]Stav: %s[CR]Oprávnění: %s"
 
 msgctxt "#30210"
-msgid "Open add-on settings to sign in?"
-msgstr "Otevřít nastavení doplňku pro přihlášení?"
+msgid "Open settings and sign in?"
+msgstr "Otevřít nastavení a přihlásit se?"
 
 msgctxt "#30211"
 msgid "This broadcast is scheduled for %s."

@@ -498,8 +498,8 @@ msgid "Saved login session has been cleared."
 msgstr "Opgeslagen inlogsessie is gewist."
 
 msgctxt "#30209"
-msgid "Account: %s[CR]Status: %s[CR]Entitlements: %s"
-msgstr "Account: %s[CR]Status: %s[CR]Rechten: %s"
+msgid "Account: %s[CR]Status: %s (%s)"
+msgstr "Account: %s[CR]Status: %s (%s)"
 
 msgctxt "#30210"
 msgid "Open settings and sign in?"
@@ -528,3 +528,7 @@ msgstr "Vul eerst uw e-mailadres en wachtwoord in."
 msgctxt "#30216"
 msgid "Used only to sign in and never stored. You stay signed in until the session expires or you sign out."
 msgstr "Wordt alleen gebruikt om aan te melden en wordt niet opgeslagen. Je blijft aangemeld tot de sessie verloopt of je afmeldt."
+
+msgctxt "#30217"
+msgid "Not signed in: only Free videos can be played."
+msgstr "Niet aangemeld: alleen Free-video's afspeelbaar."

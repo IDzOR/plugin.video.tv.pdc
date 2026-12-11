@@ -445,7 +445,8 @@ class TestKodiRoutesAndPlayback(unittest.TestCase):
             stub.settings['password'] = ''
             stub.yesno_dialogs.clear()
             mod.run(['plugin://plugin.video.tv.pdc/', '1', '?action=account_status'], client=client)
-            self.assertIn('Entitlements: Free', stub.yesno_dialogs[-1][1])
+            # Guest status fits two short lines (no auto-scrolling dialog)
+            self.assertEqual(stub.yesno_dialogs[-1][1], 'Not signed in: only Free videos can be played.[CR]Open settings and sign in?')
 
             # Sign-in action reads credentials saved by Kodi SaveAndClose(), notifies on error & success
             stub.notifications.clear()
@@ -525,6 +526,10 @@ class TestKodiRoutesAndPlayback(unittest.TestCase):
             self.assertEqual(len(logins), n_logins)
             self.assertTrue(os.path.isfile(sess_file))
             self.assertIn('Unpaid account', stub.directory_items[7][1].label)
+
+            # Signed-in account status dialog: two lines, no auto-scrolling
+            mod.run(['plugin://plugin.video.tv.pdc/', '-1', '?action=account_status'], client=client)
+            self.assertEqual(stub.ok_dialogs[-1][1], 'Account: fan@example.com[CR]Status: Unpaid account (Freemium)')
 
             # Service: the password field being emptied after sign-in is NOT a sign-out
             svc_spec = importlib.util.spec_from_file_location('pdc_kodi_service2', os.path.join(KODI_DIR, 'service.py'))
@@ -655,7 +660,16 @@ class TestKodiRoutesAndPlayback(unittest.TestCase):
             mod.run(['plugin://plugin.video.tv.pdc/', '1', '?action=videos&mode=latest'], client=client)
             urls = [u for u, _, _ in stub_err.directory_items]
             self.assertTrue(any('action=play&' in u and 'video_id=v1' in u for u in urls))      # free
-            self.assertTrue(any('action=play_error' in u and 'login_required' in u for u in urls))  # pdctv
+            self.assertTrue(any('action=play_error' in u and 'reason=login_paid_required' in u for u in urls))  # pdctv
+
+            # PDCTV content: the prompt asks for a paid subscription, not just a free account
+            stub_err.yesno_dialogs.clear()
+            mod.run(['plugin://plugin.video.tv.pdc/', '-1', '?action=play_error&reason=login_paid_required'], client=client)
+            self.assertTrue(stub_err.yesno_dialogs[-1][1].startswith('This video requires a paid PDCTV account.[CR]'))
+            # Server says "login required" for a PDCTV item -> same paid wording
+            stub_err.builtins.clear()
+            mod.run(['plugin://plugin.video.tv.pdc/', '1', '?action=play&video_id=need-login&playback_id=pb1&tier=paid'], client=client)
+            self.assertIn('reason=login_paid_required', [b for b in stub_err.builtins if 'play_error' in b][-1])
             self.assertIn('[Access: By my account]', stub_err.directory_items[1][1].label)
         finally:
             stub_err.uninstall()

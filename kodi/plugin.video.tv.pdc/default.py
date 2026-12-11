@@ -464,8 +464,10 @@ class PdcKodiApp:
         starts a doomed playback attempt. Kodi counts failed attempts and shows its own
         "Playback failed" dialog; an action item with our own explanation avoids that."""
         account = self.client.account_tier()
-        if account == 'guest' and tier != 'free':
+        if account == 'guest' and tier == 'freemium':
             return 'login_required'
+        if account == 'guest' and tier != 'free':
+            return 'login_paid_required'
         if account == 'free' and tier not in ('free', 'freemium'):
             return 'subscription_required'
         return ''
@@ -920,8 +922,11 @@ class PdcKodiApp:
             # Explain from a separate plugin call so this resolver returns at once. Kodi waits for
             # the resolver script to end; time spent in our dialog/settings would count as a failed
             # playback attempt (20 s playlist timeout) and trigger Kodi's own "Playback failed".
+            reason = exc.reason_key
+            if reason == 'login_required' and params.get('tier') not in (None, '', 'free', 'freemium'):
+                reason = 'login_paid_required'
             xbmc.executebuiltin('RunPlugin(%s)' % self.build_url(
-                action='play_error', reason=exc.reason_key, code=exc.code or exc.message))
+                action='play_error', reason=reason, code=exc.code or exc.message))
             return
         except PdcApiError as exc:
             self._notify_error(self.loc(30207) % exc.message)
@@ -1012,8 +1017,10 @@ class PdcKodiApp:
 
     def route_play_error(self, params):
         reason = params.get('reason', '')
-        if reason == 'login_required':
-            if xbmcgui.Dialog().yesno(self.addon_name, self.loc(30200) + '[CR]' + self.loc(30210)):
+        if reason in ('login_required', 'login_paid_required'):
+            # Paid (PDCTV) content needs a subscription, not just any account
+            msg_id = 30201 if reason == 'login_paid_required' else 30200
+            if xbmcgui.Dialog().yesno(self.addon_name, self.loc(msg_id) + '[CR]' + self.loc(30210)):
                 self.addon.openSettings()
             return
         str_id = REASON_STRING_IDS.get(reason)
@@ -1071,10 +1078,7 @@ class PdcKodiApp:
         try:
             email = self._authenticate()
             if not email:
-                if xbmcgui.Dialog().yesno(
-                    self.loc(30212),
-                    (self.loc(30209) % ('-', self.loc(30133), 'Free')) + '[CR][CR]' + self.loc(30210),
-                ):
+                if xbmcgui.Dialog().yesno(self.loc(30107), self.loc(30217) + '[CR]' + self.loc(30210)):
                     self.addon.openSettings()
                 return
             ents = self.client.check_entitlements(force=True)

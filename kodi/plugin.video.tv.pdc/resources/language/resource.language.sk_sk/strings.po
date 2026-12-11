@@ -498,8 +498,8 @@ msgid "Saved login session has been cleared."
 msgstr "Uložené prihlásenie bolo vymazané."
 
 msgctxt "#30209"
-msgid "Account: %s[CR]Status: %s[CR]Entitlements: %s"
-msgstr "Účet: %s[CR]Stav: %s[CR]Oprávnenia: %s"
+msgid "Account: %s[CR]Status: %s (%s)"
+msgstr "Účet: %s[CR]Stav: %s (%s)"
 
 msgctxt "#30210"
 msgid "Open settings and sign in?"
@@ -528,3 +528,7 @@ msgstr "Najprv zadajte e-mail a heslo."
 msgctxt "#30216"
 msgid "Used only to sign in and never stored. You stay signed in until the session expires or you sign out."
 msgstr "Použije sa len na prihlásenie a neukladá sa. Prihlásenie vydrží, kým relácia nevyprší alebo sa neodhlásite."
+
+msgctxt "#30217"
+msgid "Not signed in: only Free videos can be played."
+msgstr "Nie ste prihlásení, prehráte len Free videá."

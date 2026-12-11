@@ -29,7 +29,7 @@ else:
     import html as _html_mod
 
 # Identify honestly as an unofficial Kodi client (no browser impersonation).
-DEFAULT_UA = 'Kodi-PDCtv-addon/0.2.3 (unofficial; +https://github.com/IDzOR/plugin.video.tv.pdc)'
+DEFAULT_UA = 'Kodi-PDCtv-addon/0.2.4 (unofficial; +https://github.com/IDzOR/plugin.video.tv.pdc)'
 
 _ISO_RE = re.compile(
     r'^(\d{4})-(\d{2})-(\d{2})(?:[T ](\d{2}):(\d{2})(?::(\d{2}))?(?:\.\d+)?)?(Z|[+-]\d{2}:?\d{2})?$'

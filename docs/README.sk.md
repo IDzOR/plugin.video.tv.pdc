@@ -45,7 +45,7 @@ Neoficiálny video doplnok PDC.tv pre Kodi 19 (Matrix) a novšie.
 
 ## Rýchla inštalácia
 
-1. **Stiahnite doplnok:** V sekcii [**Releases**](../../../releases) stiahnite najnovší `plugin.video.tv.pdc-0.2.3.zip`.  
+1. **Stiahnite doplnok:** V sekcii [**Releases**](../../../releases) stiahnite najnovší `plugin.video.tv.pdc-0.2.4.zip`.  
    *(Nepoužívajte automatický archív „Source code“ z GitHubu – Kodi ho odmietne.)*
 2. **Nainštalujte v Kodi:** Otvorte **Doplnky → Inštalovať zo súboru ZIP** a vyberte stiahnutý archív. Ak vás Kodi vyzve, povoľte v nastaveniach **Neznáme zdroje**.
 3. **Prihláste sa a sledujte:** Obsah **Free** môžete sledovať hneď a bez účtu. Pre Freemium alebo platenú knižnicu Premium otvorte nastavenia doplnku, zadajte svoje prihlasovacie údaje a vyberte **Prihlásiť sa**.
@@ -86,7 +86,7 @@ Narazili ste na chybu alebo zvláštne správanie prehrávania? Vytvorte v tomto
 
 <br />
 
-V koreni repozitára spustite testy a zostavte inštalačný ZIP pre Kodi:
+Vetva `main` obsahuje len inštalovateľný doplnok. Zdrojový kód, testy a skripty na zostavenie sú vo vetve [`dev`](../../../tree/dev). V jej koreni spustite testy a zostavte inštalačný ZIP pre Kodi:
 
 ```bash
 python3 -m unittest discover -s tests -v

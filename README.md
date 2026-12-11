@@ -45,7 +45,7 @@ Built for die-hard darts fans who demand native performance without browser bloa
 
 ## Quick Installation
 
-1. **Download the Add-on:** Grab the latest `plugin.video.tv.pdc-0.2.3.zip` from the [**Releases**](../../releases) tab.  
+1. **Download the Add-on:** Grab the latest `plugin.video.tv.pdc-0.2.4.zip` from the [**Releases**](../../releases) tab.  
    *(Do not use GitHub's automatic "Source code" ZIP—Kodi will reject it.)*
 2. **Install in Kodi:** Open Kodi and navigate to **Add-ons → Install from zip file**, then select the downloaded archive. Enable **Unknown sources** in Kodi settings if prompted.
 3. **Sign In & Watch:** Start watching **Free** content immediately without an account. To unlock your Freemium or paid Premium library, open the add-on settings, enter your credentials, and select **Sign in**.
@@ -86,7 +86,7 @@ Spotted a bug or a weird playback glitch? Open an [**Issue**](../../issues) in t
 
 <br />
 
-From the repository root, run the unit test suite and package the installable Kodi ZIP:
+The `main` branch contains only the installable add-on. Source code, tests and build scripts live in the [`dev`](../../tree/dev) branch. From its root, run the unit test suite and package the installable Kodi ZIP:
 
 ```bash
 python3 -m unittest discover -s tests -v

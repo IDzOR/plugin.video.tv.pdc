@@ -97,6 +97,8 @@ class KodiRuntimeStub:
                     return stub.profile_dir
                 if key == 'name':
                     return 'PDC.tv'
+                if key == 'version':
+                    return ET.parse(os.path.join(KODI_DIR, 'addon.xml')).getroot().attrib['version']
                 return ''
 
             def getSetting(self, key):
@@ -549,6 +551,9 @@ class TestKodiRoutesAndPlayback(unittest.TestCase):
             stub.settings['password'] = 'leftover'
             svc_mod._migrate_stored_password()
             self.assertEqual(stub.settings['password'], '')
+            stub.settings['info_version'] = '0.2.2'
+            svc_mod._sync_info_version()
+            self.assertNotEqual(stub.settings['info_version'], '0.2.2')
 
             # Switching to another email without a password signs the old account out
             stub.settings['email'] = 'someone.else@example.com'
@@ -592,11 +597,17 @@ class TestKodiRoutesAndPlayback(unittest.TestCase):
                 self.assertTrue(plot)
                 self.assertNotIn('github', plot)
 
-            # Settings > About: version, GitHub and web in a two-line dialog
-            mod.run(['plugin://plugin.video.tv.pdc/', '-1', '?action=about'], client=client)
-            heading, text = stub.ok_dialogs[-1]
-            self.assertIn('unofficial add-on', heading)
-            self.assertEqual(text, 'github.com/IDzOR/plugin.video.tv.pdc[CR]www.idzor.eu')
+            # Settings > About: read-only version (kept current by the service), GitHub and web
+            settings_root = ET.parse(os.path.join(KODI_DIR, 'resources', 'settings.xml')).getroot()
+            info = {st.get('id'): st for st in settings_root.iter('setting') if st.get('id', '').startswith('info_')}
+            self.assertEqual(sorted(info), ['info_github', 'info_version', 'info_web'])
+            for st in info.values():
+                self.assertEqual(st.findtext('enable'), 'false')
+            self.assertEqual(info['info_web'].findtext('default'), 'www.idzor.eu')
+            addon_version = ET.parse(os.path.join(KODI_DIR, 'addon.xml')).getroot().attrib['version']
+            self.assertEqual(info['info_version'].findtext('default'), addon_version)
+            ids = [el.get('id') for el in settings_root.iter() if el.tag in ('category', 'setting')]
+            self.assertEqual(len(ids), len(set(ids)))  # no id shared by a category and a setting
         finally:
             stub.uninstall()
 

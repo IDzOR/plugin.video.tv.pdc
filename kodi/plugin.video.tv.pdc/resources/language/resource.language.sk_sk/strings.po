@@ -581,6 +581,14 @@ msgctxt "#30240"
 msgid "About"
 msgstr "O doplnku"
 
-msgctxt "#30241"
-msgid "PDC.tv %s (unofficial add-on)"
-msgstr "PDC.tv %s (neoficiálny doplnok)"
+msgctxt "#30242"
+msgid "Version"
+msgstr "Verzia"
+
+msgctxt "#30243"
+msgid "GitHub"
+msgstr "GitHub"
+
+msgctxt "#30244"
+msgid "Website"
+msgstr "Web"

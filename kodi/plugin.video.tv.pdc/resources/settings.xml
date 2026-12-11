@@ -170,13 +170,39 @@
                 </setting>
             </group>
         </category>
-        <category id="about" label="30240" help="">
+        <category id="info" label="30240" help="">
             <group id="1">
-                <setting id="about" type="action" label="30240" help="">
+                <setting id="info_version" type="string" label="30242" help="">
                     <level>0</level>
-                    <data>RunPlugin(plugin://$ID/?action=about)</data>
-                    <control type="button" format="action">
-                        <close>false</close>
+                    <default>0.2.3</default>
+                    <enable>false</enable>
+                    <constraints>
+                        <allowempty>true</allowempty>
+                    </constraints>
+                    <control type="edit" format="string">
+                        <heading>30242</heading>
+                    </control>
+                </setting>
+                <setting id="info_github" type="string" label="30243" help="">
+                    <level>0</level>
+                    <default>github.com/IDzOR/plugin.video.tv.pdc</default>
+                    <enable>false</enable>
+                    <constraints>
+                        <allowempty>true</allowempty>
+                    </constraints>
+                    <control type="edit" format="string">
+                        <heading>30243</heading>
+                    </control>
+                </setting>
+                <setting id="info_web" type="string" label="30244" help="">
+                    <level>0</level>
+                    <default>www.idzor.eu</default>
+                    <enable>false</enable>
+                    <constraints>
+                        <allowempty>true</allowempty>
+                    </constraints>
+                    <control type="edit" format="string">
+                        <heading>30244</heading>
                     </control>
                 </setting>
             </group>

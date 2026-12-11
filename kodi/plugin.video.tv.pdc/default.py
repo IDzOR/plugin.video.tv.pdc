@@ -48,9 +48,6 @@ SORT_LABELS = {
     'title_desc': 30045,
 }
 
-PROJECT_URL = 'github.com/IDzOR/plugin.video.tv.pdc'
-AUTHOR_URL = 'www.idzor.eu'
-
 ACCESS_FILTER_LABELS = {
     'account': 30036,
     'all': 30021,
@@ -1114,12 +1111,6 @@ class PdcKodiApp:
         xbmcgui.Dialog().ok(self.loc(30107), self._format_account_status_dialog(email, ents))
         xbmc.executebuiltin('Container.Refresh')
 
-    def route_about(self):
-        xbmcgui.Dialog().ok(
-            self.loc(30241) % (self.addon.getAddonInfo('version') or ''),
-            '%s[CR]%s' % (PROJECT_URL, AUTHOR_URL),
-        )
-
     def route_clear_session(self):
         self.client.clear_session()
         self.addon.setSetting('email', '')
@@ -1176,8 +1167,6 @@ class PdcKodiApp:
             self.route_account_status()
         elif action == 'clear_session':
             self.route_clear_session()
-        elif action == 'about':
-            self.route_about()
         elif action == 'noop':
             return
         else:

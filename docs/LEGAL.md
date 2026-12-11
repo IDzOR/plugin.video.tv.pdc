@@ -24,7 +24,7 @@ The terms also contain general restrictions, for example on reverse engineering 
 
 ## Trademarks, content and licence
 
-* "PDC", "PDC.tv" and "PDCTV" are trademarks of the Professional Darts Corporation. They are used here only to name the service this add-on works with.
+* "PDC", "PDC.tv" and "PDCTV" are names and trademarks of the Professional Darts Corporation. They are used here only to name the service this add-on works with.
 * All video, images, statistics and other content belong to PDC and its licensors.
 * The add-on's own code is licensed under [GPL-3.0-only](../LICENSE). The licence does not cover PDC.tv content, trademarks or third-party material. The add-on icon and fanart are original artwork and contain no PDC logos.
 

@@ -596,6 +596,9 @@ class TestKodiRoutesAndPlayback(unittest.TestCase):
 
             # Settings > About: one normal button opening a three-line dialog (version, GitHub, web)
             settings_root = ET.parse(os.path.join(KODI_DIR, 'resources', 'settings.xml')).getroot()
+            general = [c for c in settings_root.iter('category') if c.get('id') == 'general'][0]
+            self.assertEqual([st.get('id') for st in general.iter('setting')][-1], 'show_about')  # bottom of General
+            self.assertEqual([c.get('id') for c in settings_root.iter('category')], ['account', 'general', 'playback'])
             about_btn = [st for st in settings_root.iter('setting') if st.get('id') == 'show_about'][0]
             self.assertIsNone(about_btn.find('enable'))
             self.assertIn('action=about', about_btn.findtext('data'))

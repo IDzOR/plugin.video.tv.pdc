@@ -143,6 +143,13 @@
                         <heading>30030</heading>
                     </control>
                 </setting>
+                <setting id="show_about" type="action" label="30240" help="">
+                    <level>0</level>
+                    <data>RunPlugin(plugin://$ID/?action=about)</data>
+                    <control type="button" format="action">
+                        <close>false</close>
+                    </control>
+                </setting>
             </group>
         </category>
         <category id="playback" label="30003" help="">
@@ -167,17 +174,6 @@
                     <level>0</level>
                     <default>true</default>
                     <control type="toggle"/>
-                </setting>
-            </group>
-        </category>
-        <category id="info" label="30240" help="">
-            <group id="1">
-                <setting id="show_about" type="action" label="30240" help="">
-                    <level>0</level>
-                    <data>RunPlugin(plugin://$ID/?action=about)</data>
-                    <control type="button" format="action">
-                        <close>false</close>
-                    </control>
                 </setting>
             </group>
         </category>

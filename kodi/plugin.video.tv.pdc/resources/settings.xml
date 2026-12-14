@@ -177,6 +177,23 @@
                     <default>true</default>
                     <control type="toggle"/>
                 </setting>
+                <setting id="isa_manifest" type="string" label="30245" help="">
+                    <level>0</level>
+                    <default>original</default>
+                    <constraints>
+                        <options>
+                            <option label="30246">original</option>
+                            <option label="30247">nosubs</option>
+                            <option label="30248">single720</option>
+                        </options>
+                    </constraints>
+                    <dependencies>
+                        <dependency type="enable" setting="use_isa">true</dependency>
+                    </dependencies>
+                    <control type="list" format="string">
+                        <heading>30245</heading>
+                    </control>
+                </setting>
             </group>
         </category>
     </section>

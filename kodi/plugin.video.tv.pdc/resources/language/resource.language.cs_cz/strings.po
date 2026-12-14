@@ -596,3 +596,19 @@ msgstr "Web"
 msgctxt "#30241"
 msgid "PDC.tv (unofficial add-on)"
 msgstr "PDC.tv (neoficiální doplněk)"
+
+msgctxt "#30245"
+msgid "ISA test: manifest"
+msgstr "Test ISA: manifest"
+
+msgctxt "#30246"
+msgid "Original"
+msgstr "Původní"
+
+msgctxt "#30247"
+msgid "Without subtitles"
+msgstr "Bez titulků"
+
+msgctxt "#30248"
+msgid "720p only, without subtitles"
+msgstr "Jen 720p, bez titulků"

@@ -31,6 +31,7 @@ from pdc_core import (  # noqa: E402
     PdcPlaybackError,
     SORT_ORDER,
     build_search_query,
+    rewrite_master_playlist,
     select_variant,
 )
 
@@ -948,6 +949,7 @@ class PdcKodiApp:
         chosen = None
         quality_pref = (self.addon.getSetting('video_quality') or 'auto').strip()
 
+        hls_info = {}
         try:
             hls_info = self.client.fetch_hls_info(stream_url)
             variants = hls_info.get('variants') or []
@@ -1014,6 +1016,13 @@ class PdcKodiApp:
         use_isa = (self.addon.getSetting('use_isa') or 'true').lower() == 'true'
         has_isa = bool(xbmc.getCondVisibility('System.HasAddon(inputstream.adaptive)'))
         if use_isa and has_isa and use_master:
+            isa_manifest = (self.addon.getSetting('isa_manifest') or 'original').strip()
+            self.log('ISA playback: manifest=%s, android=%s' % (
+                isa_manifest, bool(xbmc.getCondVisibility('System.Platform.Android'))))
+            if isa_manifest != 'original' and hls_info.get('raw'):
+                local = self._write_isa_manifest(hls_info['raw'], playback['master_url'], isa_manifest)
+                if local:
+                    play_item.setPath(local)
             play_item.setProperty('inputstream', 'inputstream.adaptive')
             if self._kodi_major_version() < 21:
                 play_item.setProperty('inputstream.adaptive.manifest_type', 'hls')
@@ -1021,6 +1030,21 @@ class PdcKodiApp:
             play_item.setSubtitles(subtitles)
 
         xbmcplugin.setResolvedUrl(self.handle, True, play_item)
+
+    def _write_isa_manifest(self, raw, master_url, mode):
+        """Diagnostic: feed ISA a rewritten local master playlist (no subtitles / one variant)."""
+        try:
+            text = rewrite_master_playlist(
+                raw, base_url=master_url, drop_subtitles=True,
+                only_height=720 if mode == 'single720' else None)
+            path = os.path.join(self.profile_dir, 'isa_master.m3u8')
+            with open(path, 'w') as handle:
+                handle.write(text)
+            self.log('ISA manifest rewritten (%s): %s' % (mode, path))
+            return path
+        except Exception as exc:  # pragma: no cover - diagnostics only
+            self.log('ISA manifest rewrite failed: %s' % exc)
+            return ''
 
     def route_play_error(self, params):
         reason = params.get('reason', '')

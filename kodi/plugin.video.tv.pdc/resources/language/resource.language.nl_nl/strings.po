@@ -596,3 +596,19 @@ msgstr "Website"
 msgctxt "#30241"
 msgid "PDC.tv (unofficial add-on)"
 msgstr "PDC.tv (onofficiële add-on)"
+
+msgctxt "#30245"
+msgid "ISA test: manifest"
+msgstr "ISA-test: manifest"
+
+msgctxt "#30246"
+msgid "Original"
+msgstr "Origineel"
+
+msgctxt "#30247"
+msgid "Without subtitles"
+msgstr "Zonder ondertitels"
+
+msgctxt "#30248"
+msgid "720p only, without subtitles"
+msgstr "Alleen 720p, zonder ondertitels"

@@ -148,6 +148,7 @@ class KodiRuntimeStub:
             def setMimeType(self, mt): self.mime_type = mt
             def setContentLookup(self, val): self.content_lookup = val
             def setSubtitles(self, subs): self.subtitles = list(subs)
+            def setPath(self, p): self.path = p
 
         if stub.use_info_tag:
             FakeListItem.getVideoInfoTag = lambda self: self._tag
@@ -637,6 +638,27 @@ class TestKodiRoutesAndPlayback(unittest.TestCase):
             self.assertIn('Access: No account (Free)', plot)
         finally:
             stub21.uninstall()
+
+        # 1b. Diagnostic ISA manifests: rewritten local master without subtitles / single 720p
+        for mode, expect_720_only in (('nosubs', False), ('single720', True)):
+            stub_m = KodiRuntimeStub(self.tmpdir, settings={'use_isa': 'true', 'video_quality': 'auto', 'isa_manifest': mode}, kodi_version='21.1', has_isa=True)
+            stub_m.install()
+            try:
+                mod = stub_m.load_default_module()
+                mod.run(['plugin://plugin.video.tv.pdc/', '1', '?action=play&video_id=v1&playback_id=pb1&title=Test'], client=client)
+                ok, li = stub_m.resolved[-1]
+                self.assertTrue(ok)
+                self.assertEqual(li.properties.get('inputstream'), 'inputstream.adaptive')
+                self.assertTrue(li.path.endswith('isa_master.m3u8'), li.path)
+                text = open(li.path).read()
+                self.assertNotIn('SUBTITLES', text)
+                self.assertIn('#EXT-X-STREAM-INF', text)
+                self.assertTrue(all(line.startswith('http') for line in text.splitlines() if line and not line.startswith('#')))
+                self.assertEqual(text.count('#EXT-X-STREAM-INF'), 1 if expect_720_only else text.count('#EXT-X-STREAM-INF'))
+                if expect_720_only:
+                    self.assertIn('x720', text)
+            finally:
+                stub_m.uninstall()
 
         # 2. Kodi 20 with ISA (includes manifest_type=hls)
         stub20 = KodiRuntimeStub(self.tmpdir, settings={'use_isa': 'true', 'video_quality': 'auto'}, kodi_version='20.5', has_isa=True)

@@ -14,7 +14,7 @@ Neoficiální video doplněk PDC.tv pro Kodi 19 (Matrix) a novější.
 
 [English](../README.md) · **Čeština** · [Slovenčina](README.sk.md) · [Deutsch](README.de.md) · [Nederlands](README.nl.md)
 
-[Instalace](#rychlá-instalace) • [Funkce](#co-doplněk-nabízí) • [Katalog](#úrovně-přístupu-v-kostce) • [Podpora](#podpořte-projekt) • [Prohlášení](#soukromí-prohlášení-a-licence)
+[Web](https://www.idzor.eu/pdctv/) • [Instalace](#rychlá-instalace) • [Funkce](#co-doplněk-nabízí) • [Katalog](#úrovně-přístupu-v-kostce) • [Podpora](#podpořte-projekt) • [Prohlášení](#soukromí-prohlášení-a-licence)
 
 </div>
 
@@ -58,7 +58,7 @@ Podrobný obrázkový návod najdete na [repo.xbmc-kodi.cz](https://repo.xbmc-ko
 
 ### Možnost B: ZIP z GitHubu (ruční aktualizace)
 
-1. **Stáhněte doplněk:** V sekci [**Releases**](../../../releases) stáhněte nejnovější `plugin.video.tv.pdc-0.2.4.zip`.  
+1. **Stáhněte doplněk:** V sekci [**Releases**](../../../releases) stáhněte nejnovější `plugin.video.tv.pdc-<verze>.zip`.  
    *(Nepoužívejte automatický archiv „Source code“ z GitHubu – Kodi ho odmítne.)*
 2. **Nainstalujte v Kodi:** Otevřete **Doplňky → Instalovat ze souboru ZIP** a vyberte stažený archiv. Pokud vás Kodi vyzve, povolte v nastavení **Neznámé zdroje**. Nové verze je pak potřeba instalovat stejně.
 
@@ -112,3 +112,7 @@ python3 runs/build_kodi_zip.py
 Hotový instalační archiv pro Kodi vznikne v adresáři `dist/`.
 
 </details>
+
+---
+
+<div align="center"><sub>© 2026 IDžOR · <a href="https://www.idzor.eu/pdctv/">www.idzor.eu/pdctv</a></sub></div>

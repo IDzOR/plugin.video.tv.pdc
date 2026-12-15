@@ -14,7 +14,7 @@ An unofficial PDC.tv video add-on for Kodi 19 (Matrix) and newer.
 
 **English** · [Čeština](docs/README.cs.md) · [Slovenčina](docs/README.sk.md) · [Deutsch](docs/README.de.md) · [Nederlands](docs/README.nl.md)
 
-[Installation](#quick-installation) • [Features](#why-its-a-game-changer) • [Catalogue](#content-tiers-at-a-glance) • [Support](#support-the-project) • [Disclaimer](#privacy-disclaimer--licence)
+[Website](https://www.idzor.eu/pdctv/) • [Installation](#quick-installation) • [Features](#why-its-a-game-changer) • [Catalogue](#content-tiers-at-a-glance) • [Support](#support-the-project) • [Disclaimer](#privacy-disclaimer--licence)
 
 </div>
 
@@ -58,7 +58,7 @@ A step-by-step guide with screenshots (in Czech) is on [repo.xbmc-kodi.cz](https
 
 ### Option B: ZIP from GitHub (manual updates)
 
-1. **Download the Add-on:** Grab the latest `plugin.video.tv.pdc-0.2.4.zip` from the [**Releases**](../../releases) tab.  
+1. **Download the Add-on:** Grab the latest `plugin.video.tv.pdc-<version>.zip` from the [**Releases**](../../releases) tab.  
    *(Do not use GitHub's automatic "Source code" ZIP—Kodi will reject it.)*
 2. **Install in Kodi:** Open **Add-ons → Install from zip file** and select the downloaded archive. Enable **Unknown sources** in Kodi settings if prompted. New versions have to be installed the same way.
 
@@ -112,3 +112,7 @@ python3 runs/build_kodi_zip.py
 The ready-to-install Kodi archive will be generated inside the `dist/` directory.
 
 </details>
+
+---
+
+<div align="center"><sub>© 2026 IDžOR · <a href="https://www.idzor.eu/pdctv/">www.idzor.eu/pdctv</a></sub></div>

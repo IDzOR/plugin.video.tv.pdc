@@ -49,7 +49,7 @@ SORT_LABELS = {
 }
 
 PROJECT_URL = 'github.com/IDzOR/plugin.video.tv.pdc'
-AUTHOR_URL = 'www.idzor.eu'
+AUTHOR_URL = 'www.idzor.eu/pdctv'
 
 ACCESS_FILTER_LABELS = {
     'account': 30036,

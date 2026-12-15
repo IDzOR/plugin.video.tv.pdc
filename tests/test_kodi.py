@@ -612,7 +612,7 @@ class TestKodiRoutesAndPlayback(unittest.TestCase):
             self.assertEqual(text.split('[CR]'), [
                 'Version: ' + ET.parse(os.path.join(KODI_DIR, 'addon.xml')).getroot().attrib['version'],
                 'GitHub: github.com/IDzOR/plugin.video.tv.pdc',
-                'Website: www.idzor.eu',
+                'Website: www.idzor.eu/pdctv',
             ])
         finally:
             stub.uninstall()

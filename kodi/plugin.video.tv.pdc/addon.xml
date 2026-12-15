@@ -28,7 +28,7 @@
         <license>GPL-3.0-only</license>
         <website>https://www.pdc.tv/videos</website>
         <news>v0.2.5 (test)
-- Diagnostics: setting "ISA test: manifest" for Android playback that stalls with InputStream Adaptive.
+- Fix: video did not start on Android with InputStream Adaptive (endless spinner). The "InputStream Adaptive" setting is now Automatic / Always / Never; Automatic uses the built-in player on Android.
 
 v0.2.4 (2026-12-11)
 - Packaging only: the add-on is now published in the XBMC-Kodi CZ/SK repository with automatic updates. No functional changes.

@@ -1012,21 +1012,8 @@ class PdcKodiApp:
         play_item.setMimeType('application/vnd.apple.mpegurl')
         play_item.setContentLookup(False)
 
-        use_isa = (self.addon.getSetting('use_isa') or 'true').lower() == 'true'
-        has_isa = bool(xbmc.getCondVisibility('System.HasAddon(inputstream.adaptive)'))
-        if use_isa and has_isa and use_master:
-            isa_manifest = (self.addon.getSetting('isa_manifest') or 'original').strip()
-            self.log('ISA playback: manifest=%s, android=%s' % (
-                isa_manifest, bool(xbmc.getCondVisibility('System.Platform.Android'))))
-            if isa_manifest == 'single720' and variants:
-                # Diagnostic: hand ISA one media playlist (no master, no subtitles)
-                v720 = select_variant(variants, max_height=720)
-                if v720:
-                    play_item.setPath(v720['url'])
-                    self.log('ISA test: media playlist %sp only' % v720.get('height', '?'))
-            elif isa_manifest == 'adaptive':
-                # Diagnostic: override the user's ISA stream selection (e.g. Fixed resolution)
-                play_item.setProperty('inputstream.adaptive.stream_selection_type', 'adaptive')
+        use_isa = self._should_use_isa()
+        if use_isa and use_master:
             play_item.setProperty('inputstream', 'inputstream.adaptive')
             if self._kodi_major_version() < 21:
                 play_item.setProperty('inputstream.adaptive.manifest_type', 'hls')
@@ -1034,6 +1021,25 @@ class PdcKodiApp:
             play_item.setSubtitles(subtitles)
 
         xbmcplugin.setResolvedUrl(self.handle, True, play_item)
+
+    def _should_use_isa(self):
+        """Decide whether to hand the HLS master playlist to InputStream Adaptive.
+
+        On Android, ISA demuxes the MPEG-TS segments but the MediaCodec decoder
+        never outputs a frame (endless spinner), so "auto" uses Kodi's built-in
+        HLS player there instead.
+        """
+        if not xbmc.getCondVisibility('System.HasAddon(inputstream.adaptive)'):
+            return False
+        mode = (self.addon.getSetting('isa_mode') or 'auto').strip().lower()
+        if mode == 'never':
+            return False
+        if mode == 'always':
+            return True
+        android = bool(xbmc.getCondVisibility('System.Platform.Android'))
+        if android:
+            self.log('ISA disabled automatically on Android')
+        return not android
 
     def route_play_error(self, params):
         reason = params.get('reason', '')

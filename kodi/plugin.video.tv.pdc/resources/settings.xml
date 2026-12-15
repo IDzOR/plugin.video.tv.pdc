@@ -172,26 +172,18 @@
                         <heading>30026</heading>
                     </control>
                 </setting>
-                <setting id="use_isa" type="boolean" label="30029" help="">
+                <setting id="isa_mode" type="string" label="30029" help="">
                     <level>0</level>
-                    <default>true</default>
-                    <control type="toggle"/>
-                </setting>
-                <setting id="isa_manifest" type="string" label="30245" help="">
-                    <level>0</level>
-                    <default>original</default>
+                    <default>auto</default>
                     <constraints>
                         <options>
-                            <option label="30246">original</option>
-                            <option label="30247">single720</option>
-                            <option label="30248">adaptive</option>
+                            <option label="30246">auto</option>
+                            <option label="30247">always</option>
+                            <option label="30248">never</option>
                         </options>
                     </constraints>
-                    <dependencies>
-                        <dependency type="enable" setting="use_isa">true</dependency>
-                    </dependencies>
                     <control type="list" format="string">
-                        <heading>30245</heading>
+                        <heading>30029</heading>
                     </control>
                 </setting>
             </group>

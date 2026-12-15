@@ -70,7 +70,8 @@ class KodiRuntimeStub:
         xbmc_mod = types.ModuleType('xbmc')
         xbmc_mod.LOGINFO = 1
         xbmc_mod.log = lambda msg, level=1: stub.logs.append((level, msg))
-        xbmc_mod.getCondVisibility = lambda cond: stub.has_isa if 'inputstream.adaptive' in cond else False
+        xbmc_mod.getCondVisibility = lambda cond: (stub.has_isa if 'inputstream.adaptive' in cond
+                                                   else getattr(stub, 'android', False) if 'Platform.Android' in cond else False)
         xbmc_mod.getInfoLabel = lambda lbl: (
             stub.kodi_version if lbl == 'System.BuildVersion'
             else ('plugin://%s/' % ADDON_ID if lbl == 'Container.FolderPath' else '')
@@ -620,7 +621,7 @@ class TestKodiRoutesAndPlayback(unittest.TestCase):
         client = self._make_fake_client()
 
         # 1. Kodi 21 with ISA (populates OSD Info plot with stream resolution, Mbps, qualities & subtitles)
-        stub21 = KodiRuntimeStub(self.tmpdir, settings={'use_isa': 'true', 'video_quality': 'auto'}, kodi_version='21.1', has_isa=True)
+        stub21 = KodiRuntimeStub(self.tmpdir, settings={'video_quality': 'auto'}, kodi_version='21.1', has_isa=True)
         stub21.install()
         try:
             mod = stub21.load_default_module()
@@ -639,26 +640,24 @@ class TestKodiRoutesAndPlayback(unittest.TestCase):
         finally:
             stub21.uninstall()
 
-        # 1b. Diagnostic ISA modes: single 720p media playlist / forced adaptive selection
-        for mode in ('single720', 'adaptive'):
-            stub_m = KodiRuntimeStub(self.tmpdir, settings={'use_isa': 'true', 'video_quality': 'auto', 'isa_manifest': mode}, kodi_version='21.1', has_isa=True)
+        # 1b. ISA mode: auto is off on Android, "always"/"never" override the platform default
+        for mode, android, expect_isa in (('auto', True, False), ('always', True, True),
+                                          ('never', False, False), ('auto', False, True)):
+            stub_m = KodiRuntimeStub(self.tmpdir, settings={'isa_mode': mode, 'video_quality': 'auto'}, kodi_version='21.1', has_isa=True)
+            stub_m.android = android
             stub_m.install()
             try:
                 mod = stub_m.load_default_module()
                 mod.run(['plugin://plugin.video.tv.pdc/', '1', '?action=play&video_id=v1&playback_id=pb1&title=Test'], client=client)
                 ok, li = stub_m.resolved[-1]
                 self.assertTrue(ok)
-                self.assertEqual(li.properties.get('inputstream'), 'inputstream.adaptive')
-                if mode == 'adaptive':
-                    self.assertEqual(li.properties.get('inputstream.adaptive.stream_selection_type'), 'adaptive')
-                else:
-                    self.assertNotIn('stream.mux.com/pb1.m3u8', li.path)
-                    self.assertTrue(li.path.startswith('http'), li.path)
+                self.assertEqual(li.properties.get('inputstream') == 'inputstream.adaptive', expect_isa, (mode, android))
+                self.assertIn('pb1.m3u8', li.path)
             finally:
                 stub_m.uninstall()
 
         # 2. Kodi 20 with ISA (includes manifest_type=hls)
-        stub20 = KodiRuntimeStub(self.tmpdir, settings={'use_isa': 'true', 'video_quality': 'auto'}, kodi_version='20.5', has_isa=True)
+        stub20 = KodiRuntimeStub(self.tmpdir, settings={'video_quality': 'auto'}, kodi_version='20.5', has_isa=True)
         stub20.install()
         try:
             mod = stub20.load_default_module()
@@ -670,7 +669,7 @@ class TestKodiRoutesAndPlayback(unittest.TestCase):
             stub20.uninstall()
 
         # 3. Fixed 720p cap attaches subtitles & picks 720.m3u8
-        stub720 = KodiRuntimeStub(self.tmpdir, settings={'use_isa': 'true', 'video_quality': '720'}, has_isa=True)
+        stub720 = KodiRuntimeStub(self.tmpdir, settings={'video_quality': '720'}, has_isa=True)
         stub720.install()
         try:
             mod = stub720.load_default_module()

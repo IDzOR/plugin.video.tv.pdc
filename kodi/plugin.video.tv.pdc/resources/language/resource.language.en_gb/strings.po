@@ -78,7 +78,7 @@ msgid "Ask every time"
 msgstr ""
 
 msgctxt "#30029"
-msgid "Use InputStream Adaptive (recommended)"
+msgid "InputStream Adaptive"
 msgstr ""
 
 msgctxt "#30030"
@@ -597,18 +597,15 @@ msgctxt "#30241"
 msgid "PDC.tv (unofficial add-on)"
 msgstr ""
 
-msgctxt "#30245"
-msgid "ISA test: manifest"
-msgstr ""
 
 msgctxt "#30246"
-msgid "Original"
+msgid "Automatic (off on Android)"
 msgstr ""
 
 msgctxt "#30247"
-msgid "720p only (no master playlist)"
+msgid "Always"
 msgstr ""
 
 msgctxt "#30248"
-msgid "Force adaptive stream selection"
+msgid "Never"
 msgstr ""

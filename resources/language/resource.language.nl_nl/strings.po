@@ -78,8 +78,8 @@ msgid "Ask every time"
 msgstr "Elke keer vragen"
 
 msgctxt "#30029"
-msgid "Use InputStream Adaptive (recommended)"
-msgstr "InputStream Adaptive gebruiken (aanbevolen)"
+msgid "InputStream Adaptive"
+msgstr "InputStream Adaptive"
 
 msgctxt "#30030"
 msgid "Country for broadcast availability"
@@ -596,3 +596,16 @@ msgstr "Website"
 msgctxt "#30241"
 msgid "PDC.tv (unofficial add-on)"
 msgstr "PDC.tv (onofficiële add-on)"
+
+
+msgctxt "#30246"
+msgid "Automatic (off on Android)"
+msgstr "Automatisch (uit op Android)"
+
+msgctxt "#30247"
+msgid "Always"
+msgstr "Altijd"
+
+msgctxt "#30248"
+msgid "Never"
+msgstr "Nooit"

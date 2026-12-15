@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<addon id="plugin.video.tv.pdc" name="PDC.tv" version="0.2.4" provider-name="IDzOR">
+<addon id="plugin.video.tv.pdc" name="PDC.tv" version="0.2.5" provider-name="IDzOR">
     <requires>
         <import addon="xbmc.python" version="3.0.0"/>
         <import addon="inputstream.adaptive" optional="true"/>
@@ -27,7 +27,11 @@
         <platform>all</platform>
         <license>GPL-3.0-only</license>
         <website>https://www.pdc.tv/videos</website>
-        <news>v0.2.4 (2026-12-11)
+        <news>v0.2.5 (2026-12-15)
+- Fix: on Android, video did not start when InputStream Adaptive was used (endless spinner, only the timeline moved).
+- The "InputStream Adaptive" setting is now Automatic / Always / Never. Automatic (default) plays on Android with Kodi's built-in player and keeps InputStream Adaptive on other platforms.
+
+v0.2.4 (2026-12-11)
 - Packaging only: the add-on is now published in the XBMC-Kodi CZ/SK repository with automatic updates. No functional changes.
 
 v0.2.3 (2026-12-11)

@@ -14,7 +14,7 @@ De onofficiële PDC.tv-video-add-on voor Kodi 19 (Matrix) en hoger.
 
 [English](../README.md) · [Čeština](README.cs.md) · [Slovenčina](README.sk.md) · [Deutsch](README.de.md) · **Nederlands**
 
-[Installatie](#snelle-installatie) • [Functies](#wat-de-add-on-biedt) • [Catalogus](#toegangsniveaus-in-één-oogopslag) • [Steun](#steun-het-project) • [Disclaimer](#privacy-disclaimer-en-licentie)
+[Website](https://www.idzor.eu/pdctv/) • [Installatie](#snelle-installatie) • [Functies](#wat-de-add-on-biedt) • [Catalogus](#toegangsniveaus-in-één-oogopslag) • [Steun](#steun-het-project) • [Disclaimer](#privacy-disclaimer-en-licentie)
 
 </div>
 
@@ -58,7 +58,7 @@ Een stapsgewijze handleiding met afbeeldingen (in het Tsjechisch) staat op [repo
 
 ### Optie B: ZIP van GitHub (handmatige updates)
 
-1. **Download de add-on:** Haal de nieuwste `plugin.video.tv.pdc-0.2.4.zip` op onder [**Releases**](../../../releases).  
+1. **Download de add-on:** Haal de nieuwste `plugin.video.tv.pdc-<versie>.zip` op onder [**Releases**](../../../releases).  
    *(Gebruik niet het automatische „Source code“-ZIP-bestand van GitHub – Kodi weigert dat.)*
 2. **Installeer in Kodi:** Open **Add-ons → Installeren vanuit zipbestand** en kies het gedownloade archief. Sta **Onbekende bronnen** toe in de Kodi-instellingen als daarom wordt gevraagd. Nieuwe versies moet je op dezelfde manier installeren.
 
@@ -112,3 +112,7 @@ python3 runs/build_kodi_zip.py
 Het installatieklare Kodi-archief verschijnt in de map `dist/`.
 
 </details>
+
+---
+
+<div align="center"><sub>© 2026 IDžOR · <a href="https://www.idzor.eu/pdctv/">www.idzor.eu/pdctv</a></sub></div>

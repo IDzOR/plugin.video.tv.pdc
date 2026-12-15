@@ -172,10 +172,19 @@
                         <heading>30026</heading>
                     </control>
                 </setting>
-                <setting id="use_isa" type="boolean" label="30029" help="">
+                <setting id="isa_mode" type="string" label="30029" help="">
                     <level>0</level>
-                    <default>true</default>
-                    <control type="toggle"/>
+                    <default>auto</default>
+                    <constraints>
+                        <options>
+                            <option label="30246">auto</option>
+                            <option label="30247">always</option>
+                            <option label="30248">never</option>
+                        </options>
+                    </constraints>
+                    <control type="list" format="string">
+                        <heading>30029</heading>
+                    </control>
                 </setting>
             </group>
         </category>

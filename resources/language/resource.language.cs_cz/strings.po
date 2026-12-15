@@ -78,8 +78,8 @@ msgid "Ask every time"
 msgstr "Vždy se zeptat"
 
 msgctxt "#30029"
-msgid "Use InputStream Adaptive (recommended)"
-msgstr "Použít InputStream Adaptive (doporučeno)"
+msgid "InputStream Adaptive"
+msgstr "InputStream Adaptive"
 
 msgctxt "#30030"
 msgid "Country for broadcast availability"
@@ -596,3 +596,16 @@ msgstr "Web"
 msgctxt "#30241"
 msgid "PDC.tv (unofficial add-on)"
 msgstr "PDC.tv (neoficiální doplněk)"
+
+
+msgctxt "#30246"
+msgid "Automatic (off on Android)"
+msgstr "Automaticky (na Androidu vypnuto)"
+
+msgctxt "#30247"
+msgid "Always"
+msgstr "Vždy"
+
+msgctxt "#30248"
+msgid "Never"
+msgstr "Nikdy"

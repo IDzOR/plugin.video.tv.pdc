@@ -49,7 +49,7 @@ SORT_LABELS = {
 }
 
 PROJECT_URL = 'github.com/IDzOR/plugin.video.tv.pdc'
-AUTHOR_URL = 'www.idzor.eu'
+AUTHOR_URL = 'www.idzor.eu/pdctv'
 
 ACCESS_FILTER_LABELS = {
     'account': 30036,
@@ -948,6 +948,7 @@ class PdcKodiApp:
         chosen = None
         quality_pref = (self.addon.getSetting('video_quality') or 'auto').strip()
 
+        hls_info = {}
         try:
             hls_info = self.client.fetch_hls_info(stream_url)
             variants = hls_info.get('variants') or []
@@ -1011,9 +1012,8 @@ class PdcKodiApp:
         play_item.setMimeType('application/vnd.apple.mpegurl')
         play_item.setContentLookup(False)
 
-        use_isa = (self.addon.getSetting('use_isa') or 'true').lower() == 'true'
-        has_isa = bool(xbmc.getCondVisibility('System.HasAddon(inputstream.adaptive)'))
-        if use_isa and has_isa and use_master:
+        use_isa = self._should_use_isa()
+        if use_isa and use_master:
             play_item.setProperty('inputstream', 'inputstream.adaptive')
             if self._kodi_major_version() < 21:
                 play_item.setProperty('inputstream.adaptive.manifest_type', 'hls')
@@ -1021,6 +1021,25 @@ class PdcKodiApp:
             play_item.setSubtitles(subtitles)
 
         xbmcplugin.setResolvedUrl(self.handle, True, play_item)
+
+    def _should_use_isa(self):
+        """Decide whether to hand the HLS master playlist to InputStream Adaptive.
+
+        On Android, ISA demuxes the MPEG-TS segments but the MediaCodec decoder
+        never outputs a frame (endless spinner), so "auto" uses Kodi's built-in
+        HLS player there instead.
+        """
+        if not xbmc.getCondVisibility('System.HasAddon(inputstream.adaptive)'):
+            return False
+        mode = (self.addon.getSetting('isa_mode') or 'auto').strip().lower()
+        if mode == 'never':
+            return False
+        if mode == 'always':
+            return True
+        android = bool(xbmc.getCondVisibility('System.Platform.Android'))
+        if android:
+            self.log('ISA disabled automatically on Android')
+        return not android
 
     def route_play_error(self, params):
         reason = params.get('reason', '')

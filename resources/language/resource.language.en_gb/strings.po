@@ -78,7 +78,7 @@ msgid "Ask every time"
 msgstr ""
 
 msgctxt "#30029"
-msgid "Use InputStream Adaptive (recommended)"
+msgid "InputStream Adaptive"
 msgstr ""
 
 msgctxt "#30030"
@@ -595,4 +595,17 @@ msgstr ""
 
 msgctxt "#30241"
 msgid "PDC.tv (unofficial add-on)"
+msgstr ""
+
+
+msgctxt "#30246"
+msgid "Automatic (off on Android)"
+msgstr ""
+
+msgctxt "#30247"
+msgid "Always"
+msgstr ""
+
+msgctxt "#30248"
+msgid "Never"
 msgstr ""

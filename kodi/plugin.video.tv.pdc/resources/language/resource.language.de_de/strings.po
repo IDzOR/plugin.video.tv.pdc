@@ -606,9 +606,9 @@ msgid "Original"
 msgstr "Original"
 
 msgctxt "#30247"
-msgid "Without subtitles"
-msgstr "Ohne Untertitel"
+msgid "720p only (no master playlist)"
+msgstr "Nur 720p (ohne Master-Playlist)"
 
 msgctxt "#30248"
-msgid "720p only, without subtitles"
-msgstr "Nur 720p, ohne Untertitel"
+msgid "Force adaptive stream selection"
+msgstr "Adaptive Auswahl erzwingen"

@@ -670,6 +670,4 @@ class PdcClient(object):
             raise PdcApiError('Failed to fetch HLS playlist: %s' % to_text(exc), code='network_error')
         if status != 200:
             raise PdcApiError('HLS playlist returned HTTP %d' % status, status=status)
-        info = parse_master_playlist(body_text, base_url=master_url)
-        info['raw'] = to_text(body_text)
-        return info
+        return parse_master_playlist(body_text, base_url=master_url)

@@ -31,7 +31,6 @@ from pdc_core import (  # noqa: E402
     PdcPlaybackError,
     SORT_ORDER,
     build_search_query,
-    rewrite_master_playlist,
     select_variant,
 )
 
@@ -1019,10 +1018,15 @@ class PdcKodiApp:
             isa_manifest = (self.addon.getSetting('isa_manifest') or 'original').strip()
             self.log('ISA playback: manifest=%s, android=%s' % (
                 isa_manifest, bool(xbmc.getCondVisibility('System.Platform.Android'))))
-            if isa_manifest != 'original' and hls_info.get('raw'):
-                local = self._write_isa_manifest(hls_info['raw'], playback['master_url'], isa_manifest)
-                if local:
-                    play_item.setPath(local)
+            if isa_manifest == 'single720' and variants:
+                # Diagnostic: hand ISA one media playlist (no master, no subtitles)
+                v720 = select_variant(variants, max_height=720)
+                if v720:
+                    play_item.setPath(v720['url'])
+                    self.log('ISA test: media playlist %sp only' % v720.get('height', '?'))
+            elif isa_manifest == 'adaptive':
+                # Diagnostic: override the user's ISA stream selection (e.g. Fixed resolution)
+                play_item.setProperty('inputstream.adaptive.stream_selection_type', 'adaptive')
             play_item.setProperty('inputstream', 'inputstream.adaptive')
             if self._kodi_major_version() < 21:
                 play_item.setProperty('inputstream.adaptive.manifest_type', 'hls')
@@ -1030,21 +1034,6 @@ class PdcKodiApp:
             play_item.setSubtitles(subtitles)
 
         xbmcplugin.setResolvedUrl(self.handle, True, play_item)
-
-    def _write_isa_manifest(self, raw, master_url, mode):
-        """Diagnostic: feed ISA a rewritten local master playlist (no subtitles / one variant)."""
-        try:
-            text = rewrite_master_playlist(
-                raw, base_url=master_url, drop_subtitles=True,
-                only_height=720 if mode == 'single720' else None)
-            path = os.path.join(self.profile_dir, 'isa_master.m3u8')
-            with open(path, 'w') as handle:
-                handle.write(text)
-            self.log('ISA manifest rewritten (%s): %s' % (mode, path))
-            return path
-        except Exception as exc:  # pragma: no cover - diagnostics only
-            self.log('ISA manifest rewrite failed: %s' % exc)
-            return ''
 
     def route_play_error(self, params):
         reason = params.get('reason', '')

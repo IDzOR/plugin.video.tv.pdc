@@ -183,8 +183,8 @@
                     <constraints>
                         <options>
                             <option label="30246">original</option>
-                            <option label="30247">nosubs</option>
-                            <option label="30248">single720</option>
+                            <option label="30247">single720</option>
+                            <option label="30248">adaptive</option>
                         </options>
                     </constraints>
                     <dependencies>

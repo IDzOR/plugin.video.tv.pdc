@@ -18,7 +18,7 @@ from .cognito_srp import (
     hash_email,
     is_token_valid,
 )
-from .hls import parse_master_playlist, rewrite_master_playlist, select_variant
+from .hls import parse_master_playlist, select_variant
 from .client import (
     ACCESS_FILTER_ORDER,
     DEFAULT_UA,
@@ -66,6 +66,5 @@ __all__ = [
     'hash_email',
     'is_token_valid',
     'parse_master_playlist',
-    'rewrite_master_playlist',
     'select_variant',
 ]

@@ -31,7 +31,6 @@ from pdc_core import (  # noqa: E402
     hash_email,
     is_token_valid,
     parse_master_playlist,
-    rewrite_master_playlist,
     select_variant,
 )
 from pdc_core.client import normalize_video_item  # noqa: E402
@@ -428,30 +427,6 @@ class TestPlaybackAndCatalogClient(unittest.TestCase):
         self.assertEqual(sched[1]['tier'], 'paid')
         self.assertEqual(sched[2]['tier'], '')  # unlinked entry stays unknown
         self.assertFalse(sched[1]['is_country_allowed'])
-
-
-class RewriteMasterPlaylistTest(unittest.TestCase):
-    MASTER = (
-        '#EXTM3U\n#EXT-X-VERSION:5\n#EXT-X-INDEPENDENT-SEGMENTS\n\n'
-        '#EXT-X-MEDIA:TYPE=SUBTITLES,GROUP-ID="sub1",NAME="English",LANGUAGE="en",URI="subs.m3u8?x=1"\n'
-        '#EXT-X-STREAM-INF:BANDWIDTH=2546500,CODECS="mp4a.40.2,avc1.640020",RESOLUTION=1280x720,CLOSED-CAPTIONS=NONE,SUBTITLES="sub1"\n'
-        'https://cdn.example/720/rendition.m3u8?sig=a\n'
-        '#EXT-X-STREAM-INF:BANDWIDTH=4995100,CODECS="mp4a.40.2,avc1.64002a",RESOLUTION=1920x1080,CLOSED-CAPTIONS=NONE,SUBTITLES="sub1"\n'
-        'rel/1080.m3u8\n'
-    )
-
-    def test_drops_subtitles_and_makes_uris_absolute(self):
-        out = rewrite_master_playlist(self.MASTER, base_url='https://stream.example/pb.m3u8?token=t')
-        self.assertNotIn('SUBTITLES', out)
-        self.assertIn('CLOSED-CAPTIONS=NONE', out)
-        self.assertIn('https://stream.example/rel/1080.m3u8', out)
-        self.assertEqual(out.count('#EXT-X-STREAM-INF'), 2)
-        self.assertTrue(out.startswith('#EXTM3U\n#EXT-X-VERSION:5'))
-
-    def test_single_height(self):
-        out = rewrite_master_playlist(self.MASTER, base_url='https://stream.example/pb.m3u8', only_height=720)
-        self.assertEqual(out.count('#EXT-X-STREAM-INF'), 1)
-        self.assertIn('RESOLUTION=1280x720', out)
 
 
 if __name__ == '__main__':

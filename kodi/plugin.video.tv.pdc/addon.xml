@@ -27,8 +27,9 @@
         <platform>all</platform>
         <license>GPL-3.0-only</license>
         <website>https://www.pdc.tv/videos</website>
-        <news>v0.2.5 (test)
-- Fix: video did not start on Android with InputStream Adaptive (endless spinner). The "InputStream Adaptive" setting is now Automatic / Always / Never; Automatic uses the built-in player on Android.
+        <news>v0.2.5 (2026-12-15)
+- Fix: on Android, video did not start when InputStream Adaptive was used (endless spinner, only the timeline moved).
+- The "InputStream Adaptive" setting is now Automatic / Always / Never. Automatic (default) plays on Android with Kodi's built-in player and keeps InputStream Adaptive on other platforms.
 
 v0.2.4 (2026-12-11)
 - Packaging only: the add-on is now published in the XBMC-Kodi CZ/SK repository with automatic updates. No functional changes.

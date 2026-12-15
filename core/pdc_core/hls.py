@@ -119,4 +119,3 @@ def select_variant(variants, max_height=None):
     if candidates:
         return candidates[0]
     return ordered[-1]
-

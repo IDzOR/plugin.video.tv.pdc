@@ -255,6 +255,32 @@ class TestQueryBuilderAndParsers(unittest.TestCase):
         q_legacy_free = build_search_query(access_filter='free_only', account_tier='guest')
         self.assertIn('(accessData.entitlements:"free")', q_legacy_free)
 
+    def test_search_parts_of_words(self):
+        def clause(term):
+            return build_search_query(search_term=term, access_filter='all')
+
+        q = clause('Luke Litt')
+        self.assertIn('title:"Luke Litt"', q)
+        self.assertIn(') AND (title:*Litt*', q)
+        # diacritics, both apostrophes, short words
+        self.assertIn('title:*P\u00f6lz*', clause('P\u00f6lz'))
+        self.assertIn('title:*Polz*', clause('P\u00f6lz'))
+        self.assertIn('title:*O?Conn*', clause("O'Conn"))
+        self.assertIn('title:*O?Conn*', clause('O\u2019Conn'))
+        self.assertIn('title:de*', clause('de'))
+        # internal tag prefixes and player ids
+        self.assertNotIn('tagData.players:*', clause('Players'))
+        self.assertIn('tagData.searchTags:*Players*', clause('Players'))
+        self.assertNotIn('tagData.searchTags:*', clause('search'))
+        self.assertNotIn('tagData.players:*', clause('180'))
+        # Lucene syntax typed by the user stays inside quotes
+        parts = clause('nine-dart) OR *:* AND "x" \\ [a TO b]').split(' OR (', 1)[1].split(' AND (_exists_')[0]
+        for bad in ('"', '\\', '[', '-', ':*:', '**'):
+            self.assertNotIn(bad, parts)
+        # nothing searchable -> no search clause
+        for empty in ('', '  ', '"', "'", '***', '?!'):
+            self.assertNotIn('title:', clause(empty))
+
     def test_normalize_video_source_and_direct(self):
         search_hit = {
             'id': 'v1',

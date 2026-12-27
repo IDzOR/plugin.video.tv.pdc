@@ -5,6 +5,7 @@ from __future__ import absolute_import, division, unicode_literals
 import json
 import re
 import time
+import unicodedata
 
 from .cognito_srp import (
     CognitoSrpClient,
@@ -50,6 +51,7 @@ SORT_OPTIONS = {
 ACCESS_FILTER_ORDER = ['account', 'all', 'free', 'freemium', 'pdctv']
 
 _LUCENE_SPECIAL_RE = re.compile(r'([\+\-\&\|\!\(\)\{\}\[\]\^\"\~\*\?\:\\/])')
+_SEARCH_WORD_RE = re.compile(r"[\w']+", re.UNICODE)
 _TAG_PREFIXES = ('tag_searchTags_', 'tag_players_', 'tag_tournament_type_')
 
 
@@ -59,6 +61,34 @@ def escape_lucene_phrase(term):
     cleaned = cleaned.replace('\\', ' ').replace('"', ' ')
     cleaned = re.sub(r'\s+', ' ', cleaned).strip()
     return cleaned
+
+
+def build_search_clause(search_term):
+    """Lucene clause for user search: the exact phrase, or all words (or their parts) in any order."""
+    phrase = escape_lucene_phrase(search_term)
+    # Split like the search index does, so user punctuation never reaches the query syntax
+    words = [w.strip("'") for w in _SEARCH_WORD_RE.findall(phrase.replace('\u2019', "'"))]
+    words = [w for w in words if w]
+    if not words:
+        return ''
+
+    word_clauses = []
+    for word in words:
+        # The index does not fold diacritics and most titles are written without them
+        folded = ''.join(c for c in unicodedata.normalize('NFKD', word) if not unicodedata.combining(c))
+        variants = []
+        for w in ([word] if folded == word else [word, folded]):
+            # "?" matches both apostrophe types; 1-2 letters inside words would match nearly everything
+            pattern = ('*%s*' if len(w) > 2 else '%s*') % w.replace("'", '?')
+            variants.append('title:%s' % pattern)
+            for field, prefix in (('tagData.players', 'tag_players_'), ('tagData.searchTags', 'tag_searchtags_')):
+                # Parts of the internal tag prefix and numeric player ids would match unrelated videos
+                if w.lower() not in prefix and not (w.isdigit() and field == 'tagData.players'):
+                    variants.append('%s:%s' % (field, pattern))
+        word_clauses.append('(%s)' % ' OR '.join(variants))
+
+    exact = ' OR '.join('%s:"%s"' % (f, phrase) for f in ('title', 'tagData.players', 'tagData.searchTags'))
+    return '(%s OR (%s))' % (exact, ' AND '.join(word_clauses))
 
 
 def build_image_url(image_key, size='600x400'):
@@ -97,12 +127,9 @@ def build_search_query(
     if min_duration is not None:
         clauses.append('assetData.duration:>=%d' % int(min_duration))
     if search_term:
-        safe_term = escape_lucene_phrase(search_term)
-        if safe_term:
-            clauses.append(
-                '(title:"%s" OR tagData.players:"%s" OR tagData.searchTags:"%s")'
-                % (safe_term, safe_term, safe_term)
-            )
+        search_clause = build_search_clause(search_term)
+        if search_clause:
+            clauses.append(search_clause)
 
     # Apply entitlement access filter (new access_filter takes precedence over legacy hide_paid_mode)
     if access_filter is not None:
